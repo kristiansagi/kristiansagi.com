@@ -13,7 +13,7 @@ ShowBreadCrumbs: false
 
 ## Documentary
 
-### The Story of Codemagic (2025)
+### The Story of Codemagic (2019)
 A full-length documentary about building Codemagic, the CI/CD platform for mobile app developers, and its partnership with Google’s Flutter team.
 
 {{< youtube vI9hbJPjkdA >}}
