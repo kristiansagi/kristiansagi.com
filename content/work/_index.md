@@ -46,6 +46,13 @@ My focus was taking a Baltic-proven product international and building the found
 
 ***
 
+### GreenhouseCI
+#### Head of Business Development · 2016–2017
+
++ Led business development and partnerships for GreenhouseCI, a continuous-integration service for mobile apps.
+
+***
+
 ### Independent Advisor
 #### Growth Advisor and Executive Coach · 2015–2017
 

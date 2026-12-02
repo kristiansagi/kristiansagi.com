@@ -159,6 +159,11 @@ story = [
             "Advised leadership on scaling, product strategy, market positioning and investor relations.",
         ]),
     ]),
+    *job("GreenhouseCI  ·  Estonia", [
+        ("Head of Business Development", "2016–2017", [
+            "Led business development and partnerships for GreenhouseCI, a continuous-integration service for mobile apps.",
+        ]),
+    ]),
     *job("Playtech Mobile (Playtech plc)  ·  Estonia", [
         ("Co-Founder &amp; CTO, Mobile Division", "2005–2015", [
             "Built and scaled Playtech Mobile from inception to $120M in annual revenue across multiple "
