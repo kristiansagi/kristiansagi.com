@@ -96,18 +96,20 @@ def role_line(title, period):
 
 def job(org, roles):
     """roles: list of (title, period, [bullets])"""
-    flow = [Paragraph(org, S["org"])]
-    for title, period, items in roles:
+    flow = []
+    for i, (title, period, items) in enumerate(roles):
         block = [role_line(title, period)]
         if items:
             block.append(bullets(items))
+        if i == 0:
+            block.insert(0, Paragraph(org, S["org"]))  # keep the company name with its first role
         flow.append(KeepTogether(block))
     return flow
 
 
 story = [
     Paragraph("Kristian Sägi", S["name"]),
-    Paragraph("Chief Executive Officer, Entringo", S["tag"]),
+    Paragraph("Engineering Leader", S["tag"]),
     Paragraph(
         "Tallinn, Estonia  ·  "
         + LINK.format("mailto:kristian@kristiansagi.com", "kristian@kristiansagi.com") + "  ·  "
@@ -120,7 +122,7 @@ story = [
     h("Professional summary"),
     Paragraph(
         "Engineering leader with 30 years in software, from writing code to founding and running companies "
-        "and building large engineering teams. Currently CEO of Entringo. Co-founded "
+        "and building large engineering teams. Most recently CEO of Entringo. Co-founded "
         "Playtech Mobile and scaled it from inception to $120M in annual revenue, co-founded the globally used "
         "mobile CI/CD platform Codemagic, and built Dynatrace’s Tallinn engineering hub.",
         S["body"]),
@@ -133,12 +135,9 @@ story = [
     rule(14, 0),
     h("Professional experience"),
     *job("Entringo  ·  Tallinn, Estonia", [
-        ("Chief Executive Officer", "2026–Present", [
-            "Leading a Hansab Group company that builds ticketless ANPR parking, yard and traffic management "
+        ("Chief Executive Officer", "Apr–Nov 2026", [
+            "Led a Hansab Group company that builds ticketless ANPR parking, yard and traffic management "
             "systems on its own software and hardware.",
-            "Moving Tallinn Airport to fully ticketless, number-plate-based parking, unifying every parking product "
-            "(taxi lanes, rideshare, short and long term, VIP, tenant access) on one platform, delivered with Hansab Eesti.",
-            "Serving airports and businesses in 11 countries, including centralized parking management at Vilnius International Airport.",
         ]),
     ]),
     *job("Dynatrace Inc  ·  Tallinn, Estonia", [
@@ -252,7 +251,7 @@ doc = SimpleDocTemplate(
     str(OUT), pagesize=A4,
     leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=18 * mm,
     title="Kristian Sägi, Résumé", author="Kristian Sägi",
-    subject="Technology Leader & CEO", creator="kristiansagi.com",
+    subject="Engineering Leader", creator="kristiansagi.com",
     keywords="Kristian Sägi, CEO, Technology Leadership, Engineering Leadership",
 )
 doc.build(story, onFirstPage=footer, onLaterPages=footer)

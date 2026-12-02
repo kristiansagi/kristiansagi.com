@@ -107,4 +107,4 @@ Now I'm back, calm and ready for whatever comes next.
 
 {{< figure src="japan.webp" alt="A Japanese garden pond with a thatched pavilion and cherry blossoms under a grey sky" caption="A garden in Japan." >}}
 
-_Update, 2026: what came next is [Entringo](https://entringo.com/), where I'm now CEO._
+_Update, 2026: what came next was [Entringo](https://entringo.com/), which I led as CEO from April to November 2026._

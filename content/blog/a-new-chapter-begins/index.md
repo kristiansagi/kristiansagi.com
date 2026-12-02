@@ -48,4 +48,4 @@ People have asked me countless times what’s next, and to be honest, I don’t 
 
 That’s where I’ll put my energy for now, before I start on the next thing.
 
-_Update, 2026: today I lead [Entringo](https://entringo.com/) as CEO._
+_Update, 2026: from April to November 2026 I led [Entringo](https://entringo.com/) as CEO._

@@ -3,7 +3,7 @@ title: "Track Record"
 slug: "work"
 weight: 20
 draft: false
-seoDescription: "Track record of Kristian Sägi: CEO of Entringo, Director of Engineering at Dynatrace Tallinn, co-founder of Codemagic and Playtech Mobile, and the original Persona team."
+seoDescription: "Track record of Kristian Sägi: former CEO of Entringo, Director of Engineering at Dynatrace Tallinn, co-founder of Codemagic and Playtech Mobile, and the original Persona team."
 ---
 
 #### _Where I've worked and what we built._
@@ -11,11 +11,11 @@ seoDescription: "Track record of Kristian Sägi: CEO of Entringo, Director of En
 ---
 
 ### Entringo
-#### Chief Executive Officer · 2026
+#### Chief Executive Officer · Apr–Nov 2026
 
-Entringo is the smart-parking and vehicle-flow technology company within Hansab Group, a Baltic tech group backed by private equity fund BaltCap. It designs and builds ANPR-based ticketless parking systems in Estonia for airports, hospitals, park-and-ride networks and commercial properties.
+Entringo is the smart-parking and vehicle-flow technology company within Hansab Group, a Baltic tech group backed by private equity fund BaltCap. It designs and builds ANPR-based ticketless parking systems for airports, hospitals, park-and-ride networks and commercial properties.
 
-My focus: taking a Baltic-proven product international and building the foundations of a scalable export business.
+My focus was taking a Baltic-proven product international and building the foundations of a scalable export business.
 
 **What we delivered**
 
@@ -23,7 +23,6 @@ My focus: taking a Baltic-proven product international and building the foundati
 + Built a growing network of integration partners across Western and Southern Europe, extending Entringo's reach beyond the Baltics.
 + Strengthened Entringo's position with airports, hospitals and park-and-ride operators, building a pipeline for the next stage of growth.
 + Grew the business year on year while investing in the team and capabilities needed to scale.
-+ Aligned strategy and priorities with group leadership.
 
 ***
 
