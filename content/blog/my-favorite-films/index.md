@@ -146,7 +146,7 @@ and still be able to laugh when the universe makes no sense.
 
 ---
 
-<small>**See also:** documentaries I return to: [Free Solo](https://www.imdb.com/title/tt7775622/), [Meru](https://www.imdb.com/title/tt2545428/), [General Magic](https://www.imdb.com/title/tt6918466/), [Racing Extinction](https://www.imdb.com/title/tt1618448/).</small>
+{{< small >}}**See also:** documentaries I return to: [Free Solo](https://www.imdb.com/title/tt7775622/), [Meru](https://www.imdb.com/title/tt2545428/), [General Magic](https://www.imdb.com/title/tt6918466/), [Racing Extinction](https://www.imdb.com/title/tt1618448/).{{< /small >}}
 
 
 <!-- Full list of my favourite movies -->
