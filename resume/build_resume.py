@@ -142,7 +142,7 @@ story = [
     ]),
     *job("Dynatrace Inc  ·  Tallinn, Estonia", [
         ("Director of Engineering / Site Lead", "2022–2025", [
-            "Led and grew Dynatrace’s Tallinn engineering hub from 6 to 30+ people, establishing culture, "
+            "Led and grew Dynatrace’s Tallinn engineering hub from 10 to 30+ people, establishing culture, "
             "processes and a new office from the ground up.",
             "Directed delivery of high-performance monitoring products, aligning releases with global strategy.",
             "Led cross-functional engineering, product and operations teams across multiple countries.",

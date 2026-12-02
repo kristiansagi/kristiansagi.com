@@ -46,7 +46,7 @@ When something is stuck, I look at the team before I look at the plan. Who needs
 When a team is struggling, there's usually one problem nobody wants to name. At Nevercode we were up against better-funded competitors, exhausted and out of ideas. So we stopped, said it out loud and listened. A year later we signed a contract with Google. Until the biggest problem is on the table, everything else is noise.
 
 ### Lead leaders, not just teams
-An organization can't grow faster than its leaders. I set clear intent, meaning where we're going and why, and then let the people closest to the work decide how. Clarity before control. I give people the bigger role before they feel ready and stand behind them while they grow into it. At Dynatrace we started in a single room in a shared hub. By the time I left, the team had grown from 6 to more than 30 people and had its own building and a leadership bench that carried on without me. That's the real test.
+An organization can't grow faster than its leaders. I set clear intent, meaning where we're going and why, and then let the people closest to the work decide how. Clarity before control. I give people the bigger role before they feel ready and stand behind them while they grow into it. At Dynatrace we started in a single room in a shared hub. By the time I left, the team had grown from 10 to more than 30 people and had its own building and a leadership bench that carried on without me. That's the real test.
 
 ### Honest, kind and present
 I tell people the truth early and in private, and I make it clear I'm on their side. When we talk, the phone goes away and I listen. Often people already know the answer and need someone to think it through with.

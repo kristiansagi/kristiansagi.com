@@ -29,7 +29,7 @@ My focus was taking a Baltic-proven product international and building the found
 ### Dynatrace
 #### Director of Engineering and Site Lead, Tallinn · 2022–2025
 
-+ Led and grew the Tallinn team from 6 to more than 30 people after Dynatrace acquired it, with a new office, a hiring process and engineering practices built from scratch.
++ Led and grew the Tallinn team from 10 to more than 30 people after Dynatrace acquired it, with a new office, a hiring process and engineering practices built from scratch.
 + Ran delivery of monitoring products built together with teams in several other countries, in line with global product and architecture direction.
 + Worked with global leadership on portfolio strategy, hiring standards and how the site would grow.
 
