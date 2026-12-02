@@ -124,7 +124,7 @@ story = [
         "Engineering leader with 30 years in software, from writing code to founding and running companies "
         "and building large engineering teams. Most recently CEO of Entringo. Co-founded "
         "Playtech Mobile and scaled it from inception to $120M in annual revenue, co-founded the globally used "
-        "mobile CI/CD platform Codemagic, and built Dynatrace’s Tallinn engineering hub.",
+        "mobile CI/CD platform Codemagic, and led and grew Dynatrace’s Tallinn engineering hub.",
         S["body"]),
     Spacer(1, 4),
     Paragraph(
@@ -142,8 +142,8 @@ story = [
     ]),
     *job("Dynatrace Inc  ·  Tallinn, Estonia", [
         ("Director of Engineering / Site Lead", "2022–2025", [
-            "Scaled Dynatrace’s Tallinn engineering hub, tripling headcount and establishing culture, processes "
-            "and a new office from the ground up.",
+            "Led and grew Dynatrace’s Tallinn engineering hub from 6 to 30+ people, establishing culture, "
+            "processes and a new office from the ground up.",
             "Directed delivery of high-performance monitoring products, aligning releases with global strategy.",
             "Led cross-functional engineering, product and operations teams across multiple countries.",
             "Partnered with global leadership on portfolio strategy and long-term scaling plans.",

@@ -14,7 +14,6 @@ date: 2025-01-27
 ShowToc: true
 TocOpen: false
 hidden: false
-canonicalURL: "https://medium.com/into-the-wide-open/a-new-chapter-begins-6582516f80b2"
 
 tags: ["Career", "Leadership", "Dynatrace", "Change", "Mindfulness"]
 

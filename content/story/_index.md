@@ -3,26 +3,26 @@ title: "About"
 slug: "story"
 weight: 10
 draft: false
-seoDescription: "Kristian Sägi is an engineering leader and former CEO of Entringo. He co-founded Playtech Mobile ($120M annual revenue) and Codemagic, and built Dynatrace's engineering office in Tallinn."
+seoDescription: "Kristian Sägi is an engineering leader and former CEO of Entringo. He co-founded Playtech Mobile ($120M annual revenue) and Codemagic, and led and grew Dynatrace's engineering office in Tallinn."
 pageLang: en
 aliases: ["/now/"]
 alternates:
   et: /et/
 ---
 
-#### _Engineering Leader_
+## _Engineering Leader_
 
-Kristian Sägi is an engineering leader. From April to November 2026 he was chief executive officer of Entringo, a Hansab Group company that builds parking, yard and traffic management systems based on number plate recognition.
+I'm an engineering leader based in Tallinn. From April to November 2026 I was chief executive officer of Entringo, a Hansab Group company that builds parking, yard and traffic management systems based on number plate recognition.
 
-From 2022 to 2025 Kristian led Dynatrace’s engineering office in Tallinn as director of engineering and site lead, and headcount tripled under his leadership. In 2017 he co-founded Nevercode with Triin Agan. Working with Google’s Flutter team, Nevercode built the mobile CI/CD platform Codemagic. Kristian led product strategy until 2019 and served on the advisory board until 2022. Nevercode later took the name Codemagic and still runs today. Kristian has since made a full exit. Before Nevercode, from 2015 to 2017, Kristian advised growing companies and coached management-level leaders as an independent consultant.
+From 2022 to 2025 I led and grew Dynatrace’s engineering office in Tallinn as director of engineering and site lead, from 6 to more than 30 people. In 2017 I co-founded Nevercode with Triin Agan. Working with Google’s Flutter team, we built the mobile CI/CD platform Codemagic. I led product strategy until 2019 and served on the advisory board until 2022. Nevercode later took the name Codemagic and still runs today. I have since made a full exit. Before Nevercode, from 2015 to 2017, I advised growing companies and coached management-level leaders as an independent consultant.
 
-From 2005 to 2015 he was co-founder and chief technology officer of Playtech Mobile, the mobile division of Playtech plc, which he grew into an organization of more than 100 engineers and product managers with annual revenue of $120M. He began his career in 1996 as a software engineer on the team that built the first version of the HR and payroll system Persona, and later led development, sales and customer relations for the second version of Persona at Fujitsu Estonia.
+From 2005 to 2015 I was co-founder and chief technology officer of Playtech Mobile, the mobile division of Playtech plc. I grew it into an organization of more than 100 engineers and product managers with annual revenue of $120M. I began my career in 1996 as a software engineer on the team that built the first version of the HR and payroll system Persona, and later led development, sales and customer relations for the second version of Persona at Fujitsu Estonia.
 
-Kristian advises a few technology companies on engineering organizations and product, and mentors founders at the Ajujaht business idea competition and the ESA Business Incubation Centre Estonia. He holds a Bachelor of Science degree in Engineering Physics from the University of Tartu and lives in Tallinn.
+I advise a few technology companies on engineering organizations and product, and mentor founders at the Ajujaht business idea competition and the ESA Business Incubation Centre Estonia. I hold a Bachelor of Science degree in Engineering Physics from the University of Tartu.
 
 ### What's next
 
-Next, Kristian wants to lead engineering teams that build hardware and software together, where quality and craft matter. If that sounds like your team, [get in touch](/contact/).
+I want to lead engineering teams that build products where hardware and software meet, from mobile platforms to developer tools, where quality and craft matter. If that sounds like your team, [get in touch](/contact/).
 
 ### What colleagues say
 

@@ -12,7 +12,6 @@ type: post
 ShowToc: true
 TocOpen: false
 hidden: false
-canonicalURL: "https://medium.com/into-the-wide-open/the-quiet-operator-returns-from-stillness-to-leadership-ready-for-the-next-mission-1d5daffc113c"
 
 tags: ["Leadership", "Reflection", "Mindfulness", "Technology", "Personal Growth"]
 

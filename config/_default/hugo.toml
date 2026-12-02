@@ -7,6 +7,7 @@ enableRobotsTXT = true
   pagerSize = 10
 
 [params]
+  productionURL = "https://kristiansagi.com"
   defaultTheme = "auto"
   # I need to work on social media sharing first in order to enable it
   ShowShareButtons = false
@@ -52,7 +53,7 @@ subtitle = "Engineering Leader"
 
 
 # Sub title, not in the original theme
-notice = "Built Playtech Mobile from two people to more than 100 engineers. Co-founded Codemagic. Led Dynatrace's engineering site in Tallinn and ran Entringo as CEO."
+notice = "Built Playtech Mobile from two people to more than 100 engineers and product managers. Co-founded Codemagic. Led Dynatrace's engineering site in Tallinn and ran Entringo as CEO."
 
 # casual
 # imageUrl = "kristian-sagi.webp"
@@ -74,6 +75,10 @@ url = "/work/"
 [[params.profileMode.buttons]]
 name = "Values"
 url = "/values/"
+
+[[params.profileMode.buttons]]
+name = "Contact"
+url = "/contact/"
 
 # [[params.profileMode.buttons]]
 # name = "Download My Résumé (PDF)"

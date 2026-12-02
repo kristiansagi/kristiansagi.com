@@ -39,7 +39,7 @@ personal: true
 
 ---
 
-### note on light and shadow  
+## note on light and shadow  
 
 Some stories keep returning because they test what it means to stay human.  
 [Se7en](https://www.imdb.com/title/tt0114369/). [The Green Mile](https://www.imdb.com/title/tt0120689/). [The Shawshank Redemption](https://www.imdb.com/title/tt0111161/). [Apocalypse Now](https://www.imdb.com/title/tt0078788/). [Oppenheimer](https://www.imdb.com/title/tt15398776/). [Full Metal Jacket](https://www.imdb.com/title/tt0093058/). [The Sixth Sense](https://www.imdb.com/title/tt0167404/). [Shutter Island](https://www.imdb.com/title/tt1130884/).  
@@ -48,7 +48,7 @@ In these films the dark parts are what make the light matter.
 
 ---
 
-### note on intellect and ego  
+## note on intellect and ego  
 
 Brilliance without empathy burns fast.  
 [A Beautiful Mind](https://www.imdb.com/title/tt0268978/). [Good Will Hunting](https://www.imdb.com/title/tt0119217/). [Margin Call](https://www.imdb.com/title/tt1615147/). [Wall Street](https://www.imdb.com/title/tt0094291/). [Boiler Room](https://www.imdb.com/title/tt0181984/). [The Wolf of Wall Street](https://www.imdb.com/title/tt0993846/). [Steve Jobs](https://www.imdb.com/title/tt2080374/). [Casino](https://www.imdb.com/title/tt0112641/). [Memento](https://www.imdb.com/title/tt0209144/).  
@@ -60,7 +60,7 @@ A sharp mind on its own isn’t enough. You also have to know yourself.
 
 ---
 
-### note on imagination and distance  
+## note on imagination and distance  
 
 The kind of science fiction that stays with me isn’t about escape. It’s about how we see things.  
 [Interstellar](https://www.imdb.com/title/tt0816692/). [Arrival](https://www.imdb.com/title/tt2543164/). [Solaris](https://www.imdb.com/title/tt0069293/). [The Martian](https://www.imdb.com/title/tt3659388/).  
@@ -69,7 +69,7 @@ Curiosity in them looks a lot like courage.
 
 ---
 
-### note on stillness and grace  
+## note on stillness and grace  
 
 Some stories slow the world down.  
 [My Neighbor Totoro](https://www.imdb.com/title/tt0096283/). [Spirited Away](https://www.imdb.com/title/tt0245429/). [Princess Mononoke](https://www.imdb.com/title/tt0119698/). [WALL·E](https://www.imdb.com/title/tt0910970/). [Toy Story](https://www.imdb.com/title/tt0114709/). [Howl’s Moving Castle](https://www.imdb.com/title/tt0347149/). [Ratatouille](https://www.imdb.com/title/tt0382932/). [Monsters, Inc.](https://www.imdb.com/title/tt0198781/). [Hachi: A Dog’s Tale](https://www.imdb.com/title/tt1028532/). [Green Book](https://www.imdb.com/title/tt6966692/).  
@@ -78,7 +78,7 @@ They remind me that progress without compassion is just motion without meaning.
 
 ---
 
-### note on fire and precision  
+## note on fire and precision  
 
 Then there are the fast ones.  
 [Heat](https://www.imdb.com/title/tt0113277/). [Point Break](https://www.imdb.com/title/tt0102685/). [Gone in 60 Seconds](https://www.imdb.com/title/tt0187078/). [Ford v Ferrari](https://www.imdb.com/title/tt1950186/). [Lone Survivor](https://www.imdb.com/title/tt1091191/). [Black Hawk Down](https://www.imdb.com/title/tt0265086/). [Pulp Fiction](https://www.imdb.com/title/tt0110912/).  
@@ -97,7 +97,7 @@ Not a favourite film, but a favourite truth: discipline creates clarity.
 
 ---
 
-### note on discipline and focus  
+## note on discipline and focus  
 
 And then come the climbs.  
 [Free Solo](https://www.imdb.com/title/tt7775622/). [Meru](https://www.imdb.com/title/tt2545428/).  
@@ -112,7 +112,7 @@ Excellence is a moment, not a destination.
 
 ---
 
-### note on vision and failure  
+## note on vision and failure  
 
 [General Magic](https://www.imdb.com/title/tt6918466/) is a different kind of climb: a team that reached too high, too soon.  
 A company that failed publicly but planted the roots of modern technology.  
@@ -121,7 +121,7 @@ Their failure turned out to be a beginning.
 
 ---
 
-### note on illusion and truth  
+## note on illusion and truth  
 
 And finally, the question of identity.  
 [Being John Malkovich](https://www.imdb.com/title/tt0120601/). [The Truman Show](https://www.imdb.com/title/tt0120382/). [Now You See Me](https://www.imdb.com/title/tt1670345/). [Eternal Sunshine of the Spotless Mind](https://www.imdb.com/title/tt0338013/). [Dogtooth](https://www.imdb.com/title/tt1379182/). [The Man from Earth](https://www.imdb.com/title/tt0756683/). [Memento](https://www.imdb.com/title/tt0209144/). [Pulp Fiction](https://www.imdb.com/title/tt0110912/).  
@@ -130,7 +130,7 @@ They remind me that freedom begins with honesty, even when it’s uncomfortable.
 
 ---
 
-### note on the other notes  
+## note on the other notes  
 
 When I look at the entire shelf of films together, a pattern appears.  
 Light and shadow. Reason and wonder. Discipline and freedom.  

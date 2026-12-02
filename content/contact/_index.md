@@ -4,10 +4,14 @@ slug: "contact"
 weight: 50
 draft: false
 ShowCodeCopyButtons: true
-seoDescription: "Contact Kristian Sägi through an end-to-end encrypted form, by email, or verify his public PGP key."
+seoDescription: "Contact Kristian Sägi about senior engineering leadership roles: by email, through an end-to-end encrypted form, or with his public PGP key."
 ---
 
-Your message will be encrypted before it leaves your browser and only I can read it.
+I'm open to senior engineering leadership roles, especially leading teams that build products where hardware and software meet, from mobile platforms to developer tools.
+
+**Email:** [kristian@kristiansagi.com](mailto:kristian@kristiansagi.com)
+
+Or send a private message below. It is encrypted before it leaves your browser, and only I can read it.
 
 {{< secure-contact-form
      title="Send a private message"
@@ -17,9 +21,7 @@ Your message will be encrypted before it leaves your browser and only I can read
 
 ---
 
-## Prefer email instead?
-
-**Email me directly:** [kristian@kristiansagi.com](mailto:kristian@kristiansagi.com)
+## PGP key
 
 For verified communication, you can use my public PGP key:
 
