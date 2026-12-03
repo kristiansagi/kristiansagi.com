@@ -7,6 +7,10 @@ slug: "leaving-entringo"
 description: "What we did at Entringo, what I learned, and what's next."
 summary: "What we did at Entringo, what I learned, and what's next."
 tags: ["Career", "Leadership", "Entringo"]
+cover:
+  image: "cover.webp"
+  alt: "A raised parking barrier beside a wooden boardwalk through a misty bog at sunrise"
+  relative: true
 ShowToc: true
 ShowReadingTime: true
 TocOpen: false
