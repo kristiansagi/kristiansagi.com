@@ -10,7 +10,7 @@ tags: ["Career", "Leadership", "Entringo"]
 ShowToc: true
 ShowReadingTime: true
 TocOpen: false
-draft: false
+draft: true
 hidden: false
 canonicalURL: ""
 ---
