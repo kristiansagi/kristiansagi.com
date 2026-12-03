@@ -1,7 +1,7 @@
 ---
 title: "Leaving Entringo"
 type: post
-date: 2026-12-03
+date: 2026-11-24
 author: Kristian Sägi
 slug: "leaving-entringo"
 description: "What we did at Entringo, what I learned, and what's next."
