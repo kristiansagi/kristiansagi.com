@@ -23,8 +23,8 @@ The site is focused on:
 ## Key Features
 
 - **Static site with Hugo**
-  - Uses Hugo (extended, **v0.171.0+**; PaperMod requires ≥ 0.158) and a customized variant of the **PaperMod** theme (git submodule, pinned to upstream `master` @ `1181196`)
-  - Cloudflare Pages must have `HUGO_VERSION=0.171.0` set (Production and Preview)
+  - Uses Hugo (extended, **v0.171.2+**; PaperMod requires ≥ 0.158) and a customized variant of the **PaperMod** theme (git submodule, pinned to upstream `master` @ `1181196`)
+  - Cloudflare Pages must have `HUGO_VERSION=0.171.2` set (Production and Preview)
   - Simple content-first structure: `content/`, `layouts/`, `assets/`, `static/`
 
 - **Custom typography**
