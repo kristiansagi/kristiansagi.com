@@ -1,12 +1,12 @@
 ---
-title: "Kristian Sägi | Engineering Leader"
-description: "Engineering leader in Tallinn, Estonia. Co-founded Playtech Mobile and Codemagic, led and grew Dynatrace's engineering office in Tallinn and was CEO of Entringo."
+title: "Kristian Sägi | Technology Leader"
+description: "Technology leader in Tallinn, Estonia. Co-founded Playtech Mobile and Codemagic, led and grew Dynatrace's engineering office in Tallinn and was CEO of Entringo."
 images:
   - "https://kristiansagi.com/og/kristian-sagi-1200x630.jpg"  # use JPG for OG previews
 
 cover:
   image: "/og/kristian-sagi-1200x630.jpg"     # local path served by Hugo
-  alt: "Kristian Sägi, Engineering Leader"
+  alt: "Kristian Sägi, Technology Leader"
   hidden: true
 ---
 <!--

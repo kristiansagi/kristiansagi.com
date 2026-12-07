@@ -18,7 +18,7 @@ def font(name, size):
 def banner(w, h, name, size1, size2, right):
     img = Image.new("RGB", (w * SS, h * SS), BG)
     d = ImageDraw.Draw(img)
-    lines = [("Engineering leader.", font("Inter-Regular.ttf", size1), INK, 0),
+    lines = [("Technology leader.", font("Inter-Regular.ttf", size1), INK, 0),
              ("kristiansagi.com", font("Inter-Medium.ttf", size2), BLUE, int(size1 * 0.55))]
     hs = [f.getbbox(t)[3] for t, f, _, _ in lines]
     total = sum(hs) + sum(g * SS for *_, g in lines)

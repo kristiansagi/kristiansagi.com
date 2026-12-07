@@ -17,8 +17,8 @@ enableRobotsTXT = true
   # PaperMod site-wide OG defaults
 
   # ---- Meta / SEO ----
-  description = "Kristian Sägi is an engineering leader and a co-founder of Playtech Mobile and Codemagic. Most recently he was CEO of Entringo."
-  homeTitle = "Kristian Sägi | Engineering Leader"
+  description = "Kristian Sägi is a technology leader and a co-founder of Playtech Mobile and Codemagic. Most recently he was CEO of Entringo."
+  homeTitle = "Kristian Sägi | Technology Leader"
   keywords = [
     "Kristian Sägi",
     "Kristian Sagi",
@@ -48,7 +48,7 @@ site_key     = "0x4AAAAAAB_59oz2MfQ9JLVO"
 
 [params.profileMode]
 enabled = true
-subtitle = "Engineering Leader"
+subtitle = "Technology Leader"
 
 
 

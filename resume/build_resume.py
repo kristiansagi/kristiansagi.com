@@ -109,7 +109,7 @@ def job(org, roles):
 
 story = [
     Paragraph("Kristian Sägi", S["name"]),
-    Paragraph("Engineering Leader", S["tag"]),
+    Paragraph("Technology Leader", S["tag"]),
     Paragraph(
         "Tallinn, Estonia  ·  "
         + LINK.format("mailto:kristian@kristiansagi.com", "kristian@kristiansagi.com") + "  ·  "
@@ -121,7 +121,7 @@ story = [
 
     h("Professional summary"),
     Paragraph(
-        "Engineering leader with 30 years in software, from writing code to founding and running companies "
+        "Technology leader with 30 years in software, from writing code to founding and running companies "
         "and building large engineering teams. Most recently CEO of Entringo. Co-founded "
         "Playtech Mobile and scaled it from inception to $120M in annual revenue, co-founded the globally used "
         "mobile CI/CD platform Codemagic, and led and grew Dynatrace’s Tallinn engineering hub.",
@@ -256,7 +256,7 @@ doc = SimpleDocTemplate(
     str(OUT), pagesize=A4,
     leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=18 * mm,
     title="Kristian Sägi, Résumé", author="Kristian Sägi",
-    subject="Engineering Leader", creator="kristiansagi.com",
+    subject="Technology Leader", creator="kristiansagi.com",
     keywords="Kristian Sägi, CEO, Technology Leadership, Engineering Leadership",
 )
 doc.build(story, onFirstPage=footer, onLaterPages=footer)

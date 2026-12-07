@@ -32,7 +32,7 @@ img.paste(photo, (px, py), mask)
 x = px + D + 70 * SS
 lines = [
     ("Kristian Sägi", font("InterDisplay-SemiBold.ttf", 72), INK, 0),
-    ("Engineering Leader", font("Inter-Regular.ttf", 32), INK, 22),
+    ("Technology Leader", font("Inter-Regular.ttf", 32), INK, 22),
     ("kristiansagi.com", font("Inter-Medium.ttf", 24), BLUE, 34),
 ]
 heights = [f.getbbox(t)[3] for t, f, _, _ in lines]

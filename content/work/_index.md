@@ -31,7 +31,7 @@ Entringo, part of Hansab Group, develops vehicle flow systems: ticketless parkin
 #### Advisory Board · 2019–2022
 
 + Co-founded Nevercode and created Codemagic, a CI/CD service for mobile apps built in partnership with Google's Flutter team. Developers around the world use it today.
-+ Owned product strategy and led the product and engineering teams through early growth and funding.
++ Raised funding with my co-founder, owned product strategy and led the product and engineering teams through early growth.
 + Stayed on the advisory board until 2022, advising on scaling, positioning and investor relations.
 + Nevercode later took the name Codemagic and still runs today.
 
@@ -57,6 +57,7 @@ Entringo, part of Hansab Group, develops vehicle flow systems: ticketless parkin
 
 + Grew the mobile division from two people to an organization of more than 100 engineers and product managers.
 + Revenue went from zero to $120M a year across several regulated international markets.
++ Built the division as a business inside a listed company and owned its product strategy and architecture.
 + Our systems were revenue-critical and ran around the clock for more than 100 clients.
 + Introduced agile delivery and moved releases from quarterly to monthly.
 
@@ -67,6 +68,15 @@ Entringo, part of Hansab Group, develops vehicle flow systems: ticketless parkin
 #### Product Manager for Persona · 1998–2004
 
 + One of the original engineers who wrote the first version of **Persona**, the HR and payroll software still in daily use 30 years later. Later led the team that built Persona V2.
+
+***
+
+### Board and Advisory
+
++ **Codemagic (Nevercode):** member of the advisory board, 2019–2022, advising on scaling, positioning and investor relations.
++ **Estonian Business Angels Network (EstBAN):** member, 2015–2018.
++ **Ajujaht** business idea competition and **ESA Business Incubation Centre Estonia:** mentor to founders.
++ Advises a few technology companies on engineering organizations and product.
 
 ***
 

@@ -4,10 +4,10 @@ slug: "contact"
 weight: 50
 draft: false
 ShowCodeCopyButtons: true
-seoDescription: "Contact Kristian Sägi about senior engineering leadership roles: by email, through an end-to-end encrypted form, or with his public PGP key."
+seoDescription: "Contact Kristian Sägi about CEO, CTO, engineering leadership and board roles: by email, through an end-to-end encrypted form, or with his public PGP key."
 ---
 
-I'm open to senior engineering leadership roles, especially leading teams that build products where hardware and software meet, from mobile platforms to developer tools.
+I'm open to CEO, CTO and senior engineering leadership roles, and to board positions, in technology companies that build products where hardware and software meet, from mobile platforms to developer tools.
 
 **Email:** [kristian@kristiansagi.com](mailto:kristian@kristiansagi.com)
 

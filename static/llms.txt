@@ -1,10 +1,10 @@
 # Kristian Sägi
 
-> Kristian Sägi is an engineering leader in Tallinn, Estonia. Most recently he was CEO of Entringo, a Hansab Group company that builds vehicle flow systems (ticketless ANPR parking, yard and traffic management) from its own software and purpose-built hardware. He co-founded Playtech Mobile and scaled it to $120M in annual revenue, co-founded the mobile CI/CD platform Codemagic, and led and grew Dynatrace's Tallinn engineering hub.
+> Kristian Sägi is a technology leader in Tallinn, Estonia. Most recently he was CEO of Entringo, a Hansab Group company that builds vehicle flow systems (ticketless ANPR parking, yard and traffic management) from its own software and purpose-built hardware. He co-founded Playtech Mobile and scaled it to $120M in annual revenue, co-founded the mobile CI/CD platform Codemagic, and led and grew Dynatrace's Tallinn engineering hub.
 
 Key facts:
 
-- Looking for: senior engineering leadership roles, leading teams that build products where hardware and software meet, from mobile platforms to developer tools.
+- Looking for: CEO, CTO, senior engineering leadership and board roles in technology companies that build products where hardware and software meet, from mobile platforms to developer tools.
 - Entringo (Hansab Group), Chief Executive Officer (April–November 2026).
 - Dynatrace, Director of Engineering / Site Lead, Tallinn (2022–2025): led and grew the Tallinn engineering lab from 10 to 30+ people after the acquisition of the local team.
 - Nevercode / Codemagic, Co-Founder & Head of Product Strategy (2017–2019), then Advisory Board member (2019–2022): created Codemagic, a CI/CD platform for Flutter and mobile apps, in partnership with Google's Flutter team.
