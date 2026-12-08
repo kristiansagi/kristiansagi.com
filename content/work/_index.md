@@ -76,6 +76,7 @@ Entringo, part of Hansab Group, develops vehicle flow systems: ticketless parkin
 + **Codemagic (Nevercode):** member of the advisory board, 2019–2022, advising on scaling, positioning and investor relations.
 + **Estonian Business Angels Network (EstBAN):** member, 2015–2018.
 + **Ajujaht** business idea competition and **ESA Business Incubation Centre Estonia:** mentor to founders.
++ **Prototron Fund:** startup mentor since 2016.
 + Advises a few technology companies on engineering organizations and product.
 
 ***

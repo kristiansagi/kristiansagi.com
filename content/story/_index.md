@@ -18,7 +18,7 @@ From 2022 to 2025 I led and grew Dynatrace’s engineering office in Tallinn as 
 
 From 2005 to 2015 I was co-founder and chief technology officer of Playtech Mobile, the mobile division of Playtech plc. I grew it into an organization of more than 100 engineers and product managers with annual revenue of $120M. I began my career in 1996 as a software engineer on the team that built the first version of the HR and payroll system Persona, and later led development, sales and customer relations for the second version of Persona at Fujitsu Estonia.
 
-I advise a few technology companies on engineering organizations and product, and mentor founders at the Ajujaht business idea competition and the ESA Business Incubation Centre Estonia. I hold a Bachelor of Science degree in Engineering Physics from the University of Tartu.
+I advise a few technology companies on engineering organizations and product, and mentor founders at the Ajujaht business idea competition, the Prototron Fund and the ESA Business Incubation Centre Estonia. I hold a Bachelor of Science degree in Engineering Physics from the University of Tartu.
 
 ### What's next
 
