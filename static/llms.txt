@@ -4,7 +4,7 @@
 
 Key facts:
 
-- Looking for: CEO, CTO, senior engineering leadership and board roles in technology companies that build products where hardware and software meet, from mobile platforms to developer tools.
+- Looking for: senior technology leadership roles (Director, Senior Director or VP of Engineering, CTO, CEO) in product companies where hardware and software come together. Open to relocation.
 - Entringo (Hansab Group), Chief Executive Officer (April–November 2026).
 - Dynatrace, Director of Engineering / Site Lead, Tallinn (2022–2025): led and grew the Tallinn engineering lab from 10 to 30+ people after the acquisition of the local team.
 - Nevercode / Codemagic, Co-Founder & Head of Product Strategy (2017–2019), then Advisory Board member (2019–2022): created Codemagic, a CI/CD platform for Flutter and mobile apps, in partnership with Google's Flutter team.

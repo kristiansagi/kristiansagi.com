@@ -22,7 +22,7 @@ I advise a few technology companies on engineering organizations and product, an
 
 ### What's next
 
-I want to lead technology companies and engineering organizations that build products where hardware and software meet, from mobile platforms to developer tools, where quality and craft matter. I'm open to CEO, CTO and senior engineering leadership roles, and to board positions. If that sounds like your company, [get in touch](/contact/).
+I want to lead product companies and engineering organizations where hardware and software come together, and where quality and craft matter. I'm open to engineering leadership, CTO and CEO roles, and to relocation. If that sounds like your company, [get in touch](/contact/).
 
 ### What colleagues say
 
