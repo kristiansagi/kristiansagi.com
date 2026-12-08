@@ -43,7 +43,7 @@ Kristian on äriideede konkursi Ajujaht mentor ja nõustab idufirmasid mitmesugu
 
 **Foto**
 
-[Portreefoto (JPG, 1024 × 1024 px)](/press/kristian-sagi-headshot.jpg)
+[Portreefoto (JPG, 1254 × 1254 px)](/press/kristian-sagi-headshot.jpg)
 
 ---
 

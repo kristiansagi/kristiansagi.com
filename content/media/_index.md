@@ -82,7 +82,7 @@ Kristian is a mentor at the Ajujaht business idea competition and advises startu
 
 {{< /panel >}}
 
-[Download headshot (JPG, 1024 × 1024)](/press/kristian-sagi-headshot.jpg)
+[Download headshot (JPG, 1254 × 1254)](/press/kristian-sagi-headshot.jpg)
 
 Write to [kristian@kristiansagi.com](mailto:kristian@kristiansagi.com) or use the [encrypted contact form](/contact/).
 
