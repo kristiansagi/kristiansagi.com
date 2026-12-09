@@ -8,7 +8,7 @@ seoDescription: "Track record of Kristian Sägi: former CEO of Entringo, Directo
 
 ## _Where I've worked and what we built._
 
-30 years in software, from engineer to CEO. Co-founded Playtech Mobile and grew it to more than 100 engineers and product managers and $120M a year in revenue. Co-founded Nevercode and created Codemagic, launched with Google at Flutter Live and now trusted by more than 150,000 developers. Built Dynatrace's Tallinn R&D lab from 10 to more than 30 people and into its own 3,000 m² building.
+30 years in software, from engineer to CEO. Co-founded Playtech Mobile and grew it to more than 100 people across engineering, QA, design and product, and to $120M a year in revenue. Co-founded Nevercode and created Codemagic, launched with Google at Flutter Live and now trusted by more than 150,000 developers. Built Dynatrace's Tallinn R&D lab from 10 to more than 30 people and into its own 3,000 m² building.
 
 ---
 
@@ -55,8 +55,10 @@ Entringo, part of Hansab Group, develops vehicle flow systems: ticketless parkin
 ### Playtech Mobile (Playtech plc)
 #### Co-Founder and CTO, Mobile Division · 2005–2015
 
-+ Grew the mobile division from two people to an organization of more than 100 engineers and product managers.
-+ Revenue went from zero to $120M a year across several regulated international markets.
++ Grew the mobile division from two people to an organization of more than 100 people: software engineers, QA, designers, and project and product managers.
++ Revenue went from zero to $120M a year, in regulated international markets with certification requirements.
++ Owned the whole product: the apps, backend, servers, scalability and observability, and also deployment, DevOps and customer support.
++ Started on around 200 different phone models on J2ME, BlackBerry and HTML5, then moved with the market to iOS and Android.
 + Built the division as a business inside a listed company and owned its product strategy and architecture.
 + Our systems were revenue-critical and ran around the clock for more than 100 clients.
 

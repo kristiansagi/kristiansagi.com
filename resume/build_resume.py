@@ -162,11 +162,12 @@ story = [
     ]),
     *job("Playtech Mobile (Playtech plc)  ·  Estonia", [
         ("Co-Founder &amp; CTO, Mobile Division", "2005–2015", [
-            "Built and scaled Playtech Mobile from inception to $120M in annual revenue across multiple "
-            "regulated international markets.",
-            "Built and led an organization of 100+ engineers and product managers across distributed teams.",
+            "Built and scaled Playtech Mobile from inception to $120M in annual revenue, in regulated "
+            "international markets with certification requirements.",
+            "Built and led an organization of 100+ people across engineering, QA, design and product.",
+            "Owned the full stack: apps for ~200 device models (J2ME, BlackBerry, HTML5, later iOS and Android), "
+            "backend, infrastructure, scalability and observability, plus deployment, DevOps and support.",
             "Delivered product strategy, architecture and execution for 100+ clients globally.",
-            "Introduced an agile delivery model across the division.",
         ]),
         ("Product Manager, Bingo Network", "2004–2005", [
             "Managed 24/7 global operations across multiple regulated markets; directed product enhancements "

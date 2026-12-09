@@ -12,7 +12,7 @@ alternates:
 
 ## _Technology Leader_
 
-I build products and the engineering organizations behind them, and I've done it from both sides: as a founder and as a leader inside listed companies. In 30 years I co-founded Playtech Mobile and grew it to more than 100 engineers and product managers and $120M a year in revenue, co-founded Codemagic, now trusted by more than 150,000 developers, built Dynatrace's R&D lab in Tallinn and, most recently, ran Entringo as CEO. Whatever the setting, I care about the same three things: the right product, a strong team and a business that works.
+I build products and the engineering organizations behind them, and I've done it from both sides: as a founder and as a leader inside listed companies. In 30 years I co-founded Playtech Mobile and grew it to more than 100 people and $120M a year in revenue, co-founded Codemagic, now trusted by more than 150,000 developers, built Dynatrace's R&D lab in Tallinn and, most recently, ran Entringo as CEO. Whatever the setting, I care about the same three things: the right product, a strong team and a business that works.
 
 ### Why hardware and software
 
@@ -22,7 +22,7 @@ I studied engineering physics, and the products that interest me most are the on
 
 I began in 1996 as a software engineer on the team that built the first version of Persona, the HR and payroll system, and later led its development, sales and customer relations at Fujitsu Estonia.
 
-From 2005 to 2015 I was co-founder and CTO of Playtech Mobile, the mobile division of Playtech plc, and grew it from two people to more than 100 engineers and product managers and $120M in annual revenue.
+From 2005 to 2015 I was co-founder and CTO of Playtech Mobile, the mobile division of Playtech plc, and grew it from two people to more than 100 people across engineering, QA, design and product, and to $120M in annual revenue. We started on around 200 different phones and owned everything from the apps to the servers, operations and support.
 
 After two years advising growing companies and coaching leaders, I co-founded Nevercode with Triin Agan in 2017 and was its CTO. We built Codemagic, the first CI/CD platform for Flutter apps, and launched it with Google at Flutter Live in London in 2018.
 
