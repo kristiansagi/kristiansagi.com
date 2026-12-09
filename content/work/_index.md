@@ -8,6 +8,8 @@ seoDescription: "Track record of Kristian Sägi: former CEO of Entringo, Directo
 
 ## _Where I've worked and what we built._
 
+30 years in software, from engineer to CEO. Co-founded Playtech Mobile and grew it to more than 100 engineers and product managers and $120M a year in revenue. Co-founded Nevercode and created Codemagic in partnership with Google's Flutter team. Grew Dynatrace's engineering site in Tallinn from 10 to more than 30 people.
+
 ---
 
 ### Entringo
@@ -21,7 +23,8 @@ Entringo, part of Hansab Group, develops vehicle flow systems: ticketless parkin
 #### Director of Engineering and Site Lead, Tallinn · 2022–2025
 
 + Led and grew the Tallinn team from 10 to more than 30 people after Dynatrace acquired it, with a new office, a hiring process and engineering practices built from scratch.
-+ Ran delivery of monitoring products built together with teams in several other countries, in line with global product and architecture direction.
++ Owned delivery of monitoring products from Tallinn, working with engineering teams in several other countries and with global product and architecture leads.
++ Built a leadership bench in Tallinn that carried on running the site after I left.
 + Worked with global leadership on portfolio strategy, hiring standards and how the site would grow.
 
 ***
@@ -30,10 +33,9 @@ Entringo, part of Hansab Group, develops vehicle flow systems: ticketless parkin
 #### Co-Founder and Head of Product Strategy · 2017–2019
 #### Advisory Board · 2019–2022
 
-+ Co-founded Nevercode and created Codemagic, a CI/CD service for mobile apps built in partnership with Google's Flutter team. Developers around the world use it today.
++ Co-founded Nevercode and created Codemagic, a CI/CD service for mobile apps built in partnership with Google's Flutter team. Developers around the world use it today, and Nevercode later took the name Codemagic.
 + Raised funding with my co-founder, owned product strategy and led the product and engineering teams through early growth.
-+ Stayed on the advisory board until 2022, advising on scaling, positioning and investor relations.
-+ Nevercode later took the name Codemagic and still runs today.
++ Stayed on the advisory board until 2022 (see Board and Advisory below).
 
 ***
 
@@ -48,7 +50,6 @@ Entringo, part of Hansab Group, develops vehicle flow systems: ticketless parkin
 #### Growth Advisor and Executive Coach · 2015–2017
 
 + Advised smaller companies on growth and coached management-level leaders (Skandinaviska Enskilda Banken, BNP Paribas) as an independent consultant.
-+ Member of the Estonian Business Angels Network (EstBAN), 2015–2018.
 
 ***
 
@@ -59,7 +60,6 @@ Entringo, part of Hansab Group, develops vehicle flow systems: ticketless parkin
 + Revenue went from zero to $120M a year across several regulated international markets.
 + Built the division as a business inside a listed company and owned its product strategy and architecture.
 + Our systems were revenue-critical and ran around the clock for more than 100 clients.
-+ Introduced agile delivery and moved releases from quarterly to monthly.
 
 ***
 
@@ -68,6 +68,11 @@ Entringo, part of Hansab Group, develops vehicle flow systems: ticketless parkin
 #### Product Manager for Persona · 1998–2004
 
 + One of the original engineers who wrote the first version of **Persona**, the HR and payroll software still in daily use 30 years later. Later led the team that built Persona V2.
+
+***
+
+### Education
+#### BSc in Engineering Physics, University of Tartu
 
 ***
 
