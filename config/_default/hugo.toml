@@ -60,6 +60,8 @@ notice = "Built Playtech Mobile from two people to more than 100 engineers and p
 
 # suit
 imageUrl = "kristian-sagi-profile.webp"
+# photo with the background removed (macOS Vision), for the home page band
+heroImageUrl = "kristian-sagi-cutout.webp"
 imageTitle = "Kristian Sägi"
 imageWidth = 240
 imageHeight = 240

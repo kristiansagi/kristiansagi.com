@@ -673,93 +673,152 @@ body:has(.main .profile) .main {
   .post-content .testimonial blockquote { font-size: 16px; }
 }
 
-/* ---- Home: apple.com/leadership layout ----------------------------------
-   Photo sits at the bottom of a full-width light band (its edges fade into
-   the band), then name, title and text are left-aligned below, like
-   apple.com/leadership/<name>/. The band stays light in dark mode too,
-   because the photo itself has a light grey studio background. */
+/* ---- Home: apple.com/leadership layout -----------------------------------
+   Measured from apple.com/leadership/john-ternus/ (large >=1069px, medium
+   735-1068px, small <=734px): container 980 / 692 / 87.5%, band gradient
+   #eaeaea -> #fafafa, name SF Pro Display 40/34/28 px weight 500, title SF Pro
+   Display 32/28/24 px weight 300, text SF Pro Text 17/26 px, colour #333.
+   The photo is a cut-out (background removed), so it sits straight on
+   Apple's band gradient with sharp shoulders. Text is one block, no columns. */
 body:has(.main .profile--apple) .main { justify-content: flex-start; }
 
 .main .profile.profile--apple {
   display: block;
   min-height: 0;
-  padding: 0 0 clamp(24px, 5svh, 56px);
+  padding: 0 0 80px;
   text-align: left;
 }
 
-.profile--apple .profile-hero {
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
-  height: clamp(260px, 44svh, 440px);
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  overflow: hidden;
-  /* matches the photo's own studio backdrop: lighter behind the head, darker at the edges */
-  background:
-    radial-gradient(ellipse 38% 95% at 50% 42%, #e8eaee 0%, #e0e1e6 55%, rgba(224,225,230,0) 100%),
-    linear-gradient(180deg, #d9dadf 0%, #dfe0e5 100%);
+.profile--apple .kp-container {
+  width: 980px;
+  max-width: 100%;
+  margin: 0 auto;
 }
 
-.profile--apple .profile-hero img {
-  width: auto;
-  height: 100%;
+/* full-bleed band out of PaperMod's narrow .main */
+.profile--apple .kp-hero {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  background: linear-gradient(180deg, #eaeaea 0%, #fafafa 100%);
+  overflow: hidden;
+}
+
+.profile--apple .kp-hero-inner {
+  position: relative;
+  height: 398px;            /* 62px gap above the 336px photo */
+}
+
+.profile--apple .kp-headlines {
+  position: relative;
+  z-index: 1;
+  width: 490px;
+  padding-top: 156px;       /* name 94px below the photo's top edge */
+}
+
+.profile--apple .kp-name,
+.profile--apple .kp-title {
+  font-family: var(--font-display);
+  color: #333333;            /* stays dark: the band is light in both themes */
+  margin: 0;
+}
+
+.profile--apple .kp-name {
+  font-size: 40px;
+  line-height: 1.05;
+  font-weight: 500;
+  letter-spacing: 0.008em;
+  margin-bottom: 11px;
+}
+
+.profile--apple .kp-title {
+  font-size: 32px;
+  line-height: 1.09375;
+  font-weight: 300;
+  letter-spacing: 0.011em;
+}
+
+.profile--apple .kp-photo {
+  position: absolute;
+  bottom: 0;
+  left: 457px;              /* centre where Apple's photo centre sits (625/980) */
+  width: 336px;
+  height: 336px;
   max-width: none;
   margin: 0;
   border-radius: 0;
   box-shadow: none;
-  /* soften the square photo's edges into the band (sides and top only) */
-  -webkit-mask-image:
-    linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%),
-    linear-gradient(180deg, transparent 0, #000 12%);
-  -webkit-mask-composite: source-in;
-          mask-image:
-    linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%),
-    linear-gradient(180deg, transparent 0, #000 12%);
-          mask-composite: intersect;
+  transform: none;          /* PaperMod scales .profile img to 0.85 on phones */
 }
 
-.profile--apple .profile_inner {
-  align-items: flex-start;
-  gap: 0;
-  padding-top: clamp(28px, 5svh, 48px);
+.profile--apple .kp-body {
+  width: 100vw;
+  max-width: none;
+  margin-left: calc(50% - 50vw);
+  padding: 40px calc((100vw - 980px) / 2) 0;
 }
 
-.profile--apple .profile_inner h1 {
-  font-size: 40px;
-  font-weight: 600;
-  line-height: 1.1;
-  letter-spacing: 0;
-  margin: 0 0 6px;
-}
+.profile--apple .kp-column { width: 100%; max-width: 692px; }
 
-.profile--apple .profile_inner > span:first-of-type {
-  font-size: 28px;
-  font-weight: 300;
-  line-height: 1.14;
-  letter-spacing: 0.007em;
-  padding: 0;
-}
-
-.profile--apple .profile-notice {
+.profile--apple .kp-text {
   font-family: var(--font-family);
-  font-size: 19px;
-  line-height: 1.42;
-  letter-spacing: 0.012em;
-  color: var(--apple-text);
-  text-align: left;
-  margin: 28px 0 0;
+  font-size: 17px;
+  line-height: 1.52947;
+  font-weight: 400;
+  letter-spacing: -0.021em;
+  color: #333333;
+  margin: 12px 0 0;
 }
+:root[data-theme="dark"] .profile--apple .kp-text { color: var(--apple-text); }
 
-.profile--apple .social-icons { margin-top: 24px; }
+.profile--apple .social-icons { margin-top: 24px; padding: 0; }
 .profile--apple .social-icons a:first-child { padding-left: 0; }
 .profile--apple .buttons { justify-content: flex-start; margin-top: 24px; }
 
-@media (max-width: 768px) {
-  .profile--apple .profile-hero { height: clamp(220px, 36svh, 320px); }
-  .profile--apple .profile_inner { padding-top: 24px; }
-  .profile--apple .profile_inner h1 { font-size: 32px; }
-  .profile--apple .profile_inner > span:first-of-type { font-size: 24px; }
-  .profile--apple .profile-notice { font-size: 17px; margin-top: 20px; }
-  .profile--apple .buttons { justify-content: flex-start; }
+/* medium: 735-1068px */
+@media (max-width: 1068px) {
+  .profile--apple .kp-container { width: 692px; }
+  .profile--apple .kp-hero-inner { height: 371px; }     /* 58px gap above the 313px photo */
+  .profile--apple .kp-headlines { width: 346px; padding-top: 141px; }
+  .profile--apple .kp-name { font-size: 34px; line-height: 1.08824; letter-spacing: 0.01em; }
+  .profile--apple .kp-title { font-size: 28px; line-height: 1.10722; letter-spacing: 0.012em; }
+  .profile--apple .kp-photo { width: 313px; height: 313px; left: 336px; }
+  .profile--apple .kp-body { padding: 36px calc((100vw - 692px) / 2) 0; }
 }
+
+/* small: <=734px — name and title move below the band, photo centred */
+@media (max-width: 734px) {
+  .profile--apple .kp-container { width: 87.5%; }
+  .profile--apple .kp-hero-inner { width: 100%; height: auto; display: flex; flex-direction: column; }
+  .profile--apple .kp-hero { overflow: visible; background: none; }
+  .profile--apple .kp-photo {
+    position: static;
+    order: 1;
+    width: 220px;
+    height: 220px;
+    flex-shrink: 0;
+    margin: 0 auto;
+  }
+  .profile--apple .kp-hero-inner::before {
+    content: "";
+    order: 0;
+    display: block;
+    height: 36px;
+  }
+  /* the band sits behind the photo only (36px gap + 220px photo) */
+  .profile--apple .kp-hero-inner {
+    background: linear-gradient(180deg, #eaeaea 0%, #fafafa 100%) top / 100% 256px no-repeat;
+  }
+  .profile--apple .kp-headlines {
+    order: 2;
+    width: 87.5%;
+    margin: 0 auto;
+    padding-top: 40px;
+  }
+  .profile--apple .kp-name { font-size: 28px; line-height: 1.10722; letter-spacing: 0.012em; margin-bottom: 11px; }
+  .profile--apple .kp-title { font-size: 24px; line-height: 1.16667; letter-spacing: 0.015em; color: #333333; }
+  :root[data-theme="dark"] .profile--apple .kp-name,
+  :root[data-theme="dark"] .profile--apple .kp-title { color: var(--apple-text); }
+  .profile--apple .kp-body { width: 87.5vw; margin-left: calc(50% - 43.75vw); padding: 15px 0 0; }
+  .profile--apple .kp-column { width: 100%; }
+}
+
