@@ -150,18 +150,14 @@ story = [
         ]),
     ]),
     *job("Nevercode Ltd / Codemagic  ·  London and Tallinn", [
-        ("Co-Founder &amp; Head of Product Strategy", "2017–2019", [
-            "Co-founded and scaled Codemagic, a CI/CD platform for mobile developers now used globally.",
-            "Defined and executed product strategy, achieving recognition in the Google Flutter ecosystem.",
-            "Led engineering and product teams through early-stage growth and funding.",
+        ("Co-Founder &amp; CTO", "2017–2019", [
+            "Co-founded Nevercode from its predecessor GreenhouseCI and created Codemagic, the first CI/CD "
+            "service for Flutter apps, launched with Google at Flutter Live in London (December 2018).",
+            "Raised $1.5M from London-based Venrex; Seedcamp alumnus. Became a contracted Google partner for Flutter.",
+            "Led engineering and product teams through early-stage growth. Codemagic is now trusted by 150,000+ developers.",
         ]),
         ("Advisory Board Member", "2019–2022", [
             "Advised leadership on scaling, product strategy, market positioning and investor relations.",
-        ]),
-    ]),
-    *job("GreenhouseCI  ·  Estonia", [
-        ("Head of Business Development", "2016–2017", [
-            "Led business development and partnerships for GreenhouseCI, a continuous-integration service for mobile apps.",
         ]),
     ]),
     *job("Playtech Mobile (Playtech plc)  ·  Estonia", [
@@ -170,7 +166,7 @@ story = [
             "regulated international markets.",
             "Built and led an organization of 100+ engineers and product managers across distributed teams.",
             "Delivered product strategy, architecture and execution for 100+ clients globally.",
-            "Introduced an agile delivery model, moving release cycles from quarterly to monthly.",
+            "Introduced an agile delivery model across the division.",
         ]),
         ("Product Manager, Bingo Network", "2004–2005", [
             "Managed 24/7 global operations across multiple regulated markets; directed product enhancements "

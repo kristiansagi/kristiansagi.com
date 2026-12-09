@@ -8,7 +8,7 @@ seoDescription: "Track record of Kristian Sägi: former CEO of Entringo, Directo
 
 ## _Where I've worked and what we built._
 
-30 years in software, from engineer to CEO. Co-founded Playtech Mobile and grew it to more than 100 engineers and product managers and $120M a year in revenue. Co-founded Nevercode and created Codemagic in partnership with Google's Flutter team. Grew Dynatrace's engineering site in Tallinn from 10 to more than 30 people.
+30 years in software, from engineer to CEO. Co-founded Playtech Mobile and grew it to more than 100 engineers and product managers and $120M a year in revenue. Co-founded Nevercode and created Codemagic, launched with Google at Flutter Live and now trusted by more than 150,000 developers. Grew Dynatrace's engineering site in Tallinn from 10 to more than 30 people.
 
 ---
 
@@ -30,19 +30,16 @@ Entringo, part of Hansab Group, develops vehicle flow systems: ticketless parkin
 ***
 
 ### Nevercode / Codemagic
-#### Co-Founder and Head of Product Strategy · 2017–2019
+#### Co-Founder and CTO · 2017–2019
+#### Head of Business Development, GreenhouseCI · 2016–2017
 #### Advisory Board · 2019–2022
 
-+ Co-founded Nevercode and created Codemagic, a CI/CD service for mobile apps built in partnership with Google's Flutter team. Developers around the world use it today, and Nevercode later took the name Codemagic.
-+ Raised funding with my co-founder, owned product strategy and led the product and engineering teams through early growth.
++ Joined GreenhouseCI, a mobile CI service born at Mobi Lab in Tartu, in 2016 and co-founded Nevercode from it in 2017 ([announcement](https://blog.codemagic.io/nevercode-partners-with-google-and-launches-a-dedicated-ci-cd-tool-for-flutter-apps/)).
++ Created Codemagic, the first CI/CD service built for Flutter apps. We launched it with Google at Flutter Live in London in December 2018, alongside Flutter 1.0.
++ Raised $1.5M from London-based Venrex. Nevercode is a Seedcamp alumnus.
++ Nevercode became a contracted Google partner, triaging issues in the Flutter GitHub repositories.
++ Today Codemagic is trusted by more than 150,000 developers and has run more than 25 million builds, for customers including Toyota, Schneider Electric and Boston Consulting Group. Nevercode later took the name Codemagic.
 + Stayed on the advisory board until 2022 (see Board and Advisory below).
-
-***
-
-### GreenhouseCI
-#### Head of Business Development · 2016–2017
-
-+ Led business development and partnerships for GreenhouseCI, a continuous-integration service for mobile apps.
 
 ***
 
