@@ -167,7 +167,7 @@ story = [
             "Built and led an organization of 100+ people across engineering, QA, design and product.",
             "Owned the full stack: apps for ~200 device models (J2ME, BlackBerry, HTML5, later iOS and Android), "
             "backend, infrastructure, scalability and observability, plus deployment, DevOps and support.",
-            "Delivered product strategy, architecture and execution for 100+ clients globally.",
+            "Delivered product strategy and architecture for 100+ clients; moved releases from quarterly to monthly.",
         ]),
         ("Product Manager, Bingo Network", "2004–2005", [
             "Managed 24/7 global operations across multiple regulated markets; directed product enhancements "

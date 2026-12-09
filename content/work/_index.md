@@ -60,6 +60,7 @@ Entringo, part of Hansab Group, develops vehicle flow systems: ticketless parkin
 + Owned the whole product: the apps, backend, servers, scalability and observability, and also deployment, DevOps and customer support.
 + Started on around 200 different phone models on J2ME, BlackBerry and HTML5, then moved with the market to iOS and Android.
 + Built the division as a business inside a listed company and owned its product strategy and architecture.
++ Moved delivery from quarterly to monthly releases with an agile operating model.
 + Our systems were revenue-critical and ran around the clock for more than 100 clients.
 
 ***
