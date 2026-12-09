@@ -1,7 +1,7 @@
 ---
-title: "A New Chapter Begins"
-description: "Walking away from a great job isn’t easy. Sometimes saying no is the only way to make room for what matters."
-summary: "Walking away from a great job isn’t easy. Sometimes saying no is the only way to make room for what matters."
+title: "Why I Left When Things Were Going Well"
+description: "After tripling Dynatrace's Tallinn lab and moving into our own building, I realized I do my best work building something new, not running what's already built."
+summary: "After tripling Dynatrace's Tallinn lab and moving into our own building, I realized I do my best work building something new, not running what's already built."
 
 type: post
 author: "Kristian Sägi"
