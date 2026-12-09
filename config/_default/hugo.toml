@@ -53,7 +53,11 @@ subtitle = "Technology Leader"
 
 
 # Sub title, not in the original theme
-notice = "Built Playtech Mobile from two people to more than 100 engineers and product managers. Co-founded Codemagic. Led Dynatrace's engineering site in Tallinn and ran Entringo as CEO. Based in Tallinn, open to relocation."
+notice = """I build products and the engineering organizations behind them, where hardware and software come together.
+
+Co-founded Playtech Mobile and grew it from two people to more than 100 engineers and product managers and $120M a year in revenue. Co-founded Nevercode and created Codemagic, launched with Google and now used by more than 150,000 developers. Built Dynatrace's Tallinn R&D lab from 10 to more than 30 people, then ran Entringo as CEO.
+
+Open to senior technology leadership roles, from VP of Engineering to CTO and CEO. Based in Tallinn, open to relocation."""
 
 # casual
 # imageUrl = "kristian-sagi.webp"
@@ -62,7 +66,7 @@ notice = "Built Playtech Mobile from two people to more than 100 engineers and p
 imageUrl = "kristian-sagi-profile.webp"
 # photo with the background removed (macOS Vision), for the home page band
 heroImageUrl = "kristian-sagi-cutout.webp"
-imageTitle = "Kristian Sägi"
+imageTitle = "Portrait of Kristian Sägi"
 imageWidth = 240
 imageHeight = 240
 
@@ -77,6 +81,11 @@ url = "/work/"
 [[params.profileMode.buttons]]
 name = "Values"
 url = "/values/"
+
+[[params.profileMode.buttons]]
+name = "Résumé"
+url = "/kristian-sagi-resume.pdf"
+download = "Kristian-Sagi-Resume.pdf"
 
 [[params.profileMode.buttons]]
 name = "Contact"

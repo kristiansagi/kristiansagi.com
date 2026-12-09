@@ -23,14 +23,17 @@
     <div class="kp-container kp-body">
         <div class="kp-column">
             {{- with .notice }}
+            {{- range split . "\n\n" }}
             <p class="kp-text">{{ . | markdownify }}</p>
+            {{- end }}
             {{- end }}
 
             {{- partial "social_icons.html" -}}
             {{- with .buttons }}
             <div class="buttons">
                 {{- range . }}
-                <a class="button" href="{{ trim .url " " }}" rel="noopener" title="{{ .name }}">
+                <a class="button" href="{{ trim .url " " }}" rel="noopener" title="{{ .name }}"
+                    {{- with .download }} download="{{ . }}" type="application/pdf"{{ end }}>
                     <span class="button-inner">
                         {{ .name }}
                         {{- if (findRE "://" .url) }}&nbsp;
