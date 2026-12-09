@@ -7,7 +7,7 @@ draft: false
 seoDescription: "What Kristian Sägi believes about leading: people first, hiring that sets the bar, the right product made right, engineering run as part of the business, hardware and software as one product, and a pace people can keep."
 ---
 
-## _What I've learned about building products and the organizations behind them, mostly by getting it wrong first._
+## _What I've learned about building products, hardware and software, and the organizations behind them, mostly by getting it wrong first._
 
 ---
 
@@ -16,11 +16,11 @@ seoDescription: "What Kristian Sägi believes about leading: people first, hirin
 ### People first
 A title makes you a manager. The people you work with decide whether you're a leader. My job is to help people do the best work of their careers. That means knowing them as whole people, with a life outside work and plans for what comes next. When we talk, the phone goes away and I listen. Often people already know the answer and need someone to think it through with.
 
-### Trust, told straight
+### Trust and the truth
 Nothing else on this page works without trust. People need to know I'll keep my word, keep their confidences and back them when it counts. I tell people the truth early and in private, and I make it clear I'm on their side. When a project fails, that's on me, not the team. Owning it is how trust gets built.
 
 ### Hiring sets the bar
-The most important decisions I make are who joins and who leads. I hire people who raise the level of the team, and I take the time to get it right, because a wrong hire costs a year. Caring about people also means acting when something isn't working: clear expectations, honest feedback, real support, and a decision if nothing changes. Keeping someone in the wrong role is unfair to them and to everyone around them. That includes the brilliant jerk who makes everyone else worse. The team always wins that trade.
+The most important decisions I make are who joins and who leads. I hire people who make the team better than it was before they joined, and I take the time to get it right, because a wrong hire costs a year. Caring about people also means acting when something isn't working: clear expectations, honest feedback, real support, and a decision if nothing changes. Keeping someone in the wrong role is unfair to them and to everyone around them. That includes the brilliant jerk who makes everyone else worse. The team always wins that trade.
 
 ---
 
@@ -45,10 +45,10 @@ I started as a software engineer in 1996 and still stay technical enough to judg
 ### Lead leaders, not just teams
 An organization can't grow faster than its leaders. I set clear intent, meaning where we're going and why, and let the people closest to the work decide how. I give people the bigger role before they feel ready and stand behind them while they grow into it. At Dynatrace we started in a single room in a shared hub. By the time I left, the team had grown from 10 to more than 30 people and had its own building and a leadership bench that carried on without me. That's the real test.
 
-Much of the work happens where nobody reports to you, with peers, partners and the people you report to. I earn that influence the same way: clear intent, no surprises, and doing what I said I would.
+A lot of the work happens where nobody reports to you, with peers, partners and the people you report to. I earn that influence the same way: a clear why, no surprises, and doing what I said I would.
 
 ### Name the real problem
-When something is stuck, I look at the team before the plan. Who needs to talk to whom? Who's missing? Where has trust worn thin? Usually there's also one problem nobody wants to name. At Nevercode we were up against better-funded competitors, exhausted and out of ideas. So we stopped, said it out loud and listened. A year later we signed a contract with Google. Until the biggest problem is on the table, everything else is noise.
+When something is stuck, I look at the team before the plan. Who needs to talk to whom? Who's missing? Where has trust worn thin? Usually there's also one problem nobody wants to name. At Nevercode we were up against better-funded competitors and running out of ideas. So we stopped, said it out loud and listened. A year later we signed a contract with Google. Until the biggest problem is on the table, everything else is noise.
 
 ---
 
