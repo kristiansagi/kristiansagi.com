@@ -8,7 +8,7 @@ seoDescription: "Track record of Kristian Sägi: former CEO of Entringo, Directo
 
 ## _Where I've worked and what we built._
 
-30 years in software, from engineer to CEO. Co-founded Playtech Mobile and grew it to more than 100 engineers and product managers and $120M a year in revenue. Co-founded Nevercode and created Codemagic, launched with Google at Flutter Live and now trusted by more than 150,000 developers. Grew Dynatrace's engineering site in Tallinn from 10 to more than 30 people.
+30 years in software, from engineer to CEO. Co-founded Playtech Mobile and grew it to more than 100 engineers and product managers and $120M a year in revenue. Co-founded Nevercode and created Codemagic, launched with Google at Flutter Live and now trusted by more than 150,000 developers. Built Dynatrace's Tallinn R&D lab from 10 to more than 30 people and into its own 3,000 m² building.
 
 ---
 
@@ -20,12 +20,14 @@ Entringo, part of Hansab Group, develops vehicle flow systems: ticketless parkin
 ***
 
 ### Dynatrace
-#### Director of Engineering and Site Lead, Tallinn · 2022–2025
+#### Director of Engineering and Head of Tallinn Lab · 2022–2025
 
-+ Led and grew the Tallinn team from 10 to more than 30 people after Dynatrace acquired it, with a new office, a hiring process and engineering practices built from scratch.
-+ Owned delivery of monitoring products from Tallinn, working with engineering teams in several other countries and with global product and architecture leads.
-+ Built a leadership bench in Tallinn that carried on running the site after I left.
++ Took over Dynatrace's Tallinn R&D lab in 2022, after Dynatrace (NYSE: DT) entered Estonia by acquiring SpectX, and grew it from 10 to more than 30 people.
++ Built the site from the ground up: a hiring process, engineering practices and a 3,000 m² lab in a historic telecommunications building, opened in March 2024.
++ The team worked on the next generation of the Dynatrace platform and on application security, together with teams in several other countries and global product and architecture leads.
 + Worked with global leadership on portfolio strategy, hiring standards and how the site would grow.
++ Built a leadership bench in Tallinn that carried on running the site after I left.
++ Opened the lab to the local tech community for meetups and events.
 
 ***
 

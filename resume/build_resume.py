@@ -141,11 +141,11 @@ story = [
         ]),
     ]),
     *job("Dynatrace Inc  ·  Tallinn, Estonia", [
-        ("Director of Engineering / Site Lead", "2022–2025", [
+        ("Director of Engineering / Head of Tallinn Lab", "2022–2025", [
             "Led and grew Dynatrace’s Tallinn engineering hub from 10 to 30+ people, establishing culture, "
             "processes and a new office from the ground up.",
-            "Directed delivery of high-performance monitoring products, aligning releases with global strategy.",
-            "Led cross-functional engineering, product and operations teams across multiple countries.",
+            "Took over the lab after Dynatrace acquired SpectX; opened a 3,000 m² lab in a historic building in March 2024.",
+            "Delivered the next generation of the Dynatrace platform and application security with teams across multiple countries.",
             "Partnered with global leadership on portfolio strategy and long-term scaling plans.",
         ]),
     ]),

@@ -6,7 +6,7 @@ Key facts:
 
 - Looking for: senior technology leadership roles (Director, Senior Director or VP of Engineering, CTO, CEO) in product companies where hardware and software come together. Open to relocation.
 - Entringo (Hansab Group), Chief Executive Officer (April–November 2026).
-- Dynatrace, Director of Engineering / Site Lead, Tallinn (2022–2025): led and grew the Tallinn engineering lab from 10 to 30+ people after the acquisition of the local team.
+- Dynatrace (NYSE: DT), Director of Engineering and Head of Tallinn Lab (2022–2025): took over the Tallinn R&D lab after Dynatrace acquired SpectX, grew it from 10 to 30+ people and opened a 3,000 m² lab in a historic telecommunications building in March 2024. The lab worked on the next generation of the Dynatrace platform and application security.
 - Nevercode / Codemagic, Co-Founder & CTO (2017–2019; before that Head of Business Development at its predecessor GreenhouseCI, 2016–2017), then Advisory Board member (2019–2022): created Codemagic, the first CI/CD service for Flutter apps, launched with Google at Flutter Live in London in December 2018. Nevercode raised $1.5M from Venrex and is a Seedcamp alumnus. Codemagic is now trusted by more than 150,000 developers.
 - Playtech Mobile (Playtech plc), Co-Founder & CTO, Mobile Division (2005–2015): grew the division from inception to $120M in annual revenue and an organization of 100+ engineers and product managers.
 - Early career (1996–2004): software engineer on the original team that built Persona, an HR and payroll system still in daily use, and later product manager for Persona at Fujitsu Estonia.
