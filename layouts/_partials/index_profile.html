@@ -1,6 +1,7 @@
-<div class="profile">
+<div class="profile profile--apple">
     {{- with site.Params.profileMode }}
-    <div class="profile_inner">
+    {{- /* apple.com/leadership layout: photo in a light band, then name, title and text left-aligned */ -}}
+    <div class="profile-hero">
         {{- if .imageUrl -}}
         {{- $img := "" }}
         {{- if not (urls.Parse .imageUrl).IsAbs }}
@@ -27,6 +28,8 @@
             height="{{ .imageHeight | default 150 }}" width="{{ .imageWidth | default 150 }}" />
         {{- end }}
         {{- end }}
+    </div>
+    <div class="profile_inner">
         <h1>{{ .title | default site.Title | markdownify }}</h1>
         <span>{{ .subtitle | markdownify }}</span>
         {{- with .notice }}
