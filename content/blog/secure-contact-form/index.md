@@ -4,6 +4,7 @@ type: post
 date: 2025-11-10
 author: Kristian Sägi
 description: "How I spent a weekend building an encrypted contact form with Hugo, Cloudflare Workers and OpenPGP.js."
+summary: "Why I still build things myself: a weekend spent on an encrypted contact form, because trust is easier to earn when you can see how it works."
 tags: ["Hugo", "Cloudflare", "OpenPGP", "Resend", "Security", "Weekend Project", "Personal Site"]
 cover:
   image: "cover.webp"
