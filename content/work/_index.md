@@ -15,7 +15,9 @@ seoDescription: "Track record of Kristian Sägi: former CEO of Entringo, Directo
 ### Entringo
 #### Chief Executive Officer · Apr–Nov 2026
 
-Entringo, part of Hansab Group, develops vehicle flow systems: ticketless parking based on number plate recognition, and yard and traffic management, on its own software and hardware.
+Entringo, part of Hansab Group, develops integrated systems for parking, vehicle access and traffic management. Its solutions combine number plate recognition, access control equipment, payment terminals and software, connecting physical infrastructure with the digital systems used to operate parking facilities and vehicle yards.
+
+As CEO, I led the business across its product, commercial and operational activities, working closely with the team and the wider group. The role broadened my experience from software-led products to technology businesses where hardware, software, deployment and ongoing service must work together as one.
 
 ***
 
