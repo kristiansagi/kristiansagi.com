@@ -15,7 +15,7 @@
             {{- with (.heroImageUrl | default .imageUrl) }}
             <img class="kp-photo" draggable="false" src="{{ . | absURL }}"
                 alt="{{ $.Site.Params.profileMode.imageTitle | default "profile image" }}"
-                width="1254" height="1254" fetchpriority="high" />
+                width="1254" height="1070" fetchpriority="high" />
             {{- end }}
         </div>
     </section>
