@@ -48,7 +48,7 @@ site_key     = "0x4AAAAAAB_59oz2MfQ9JLVO"
 
 [params.profileMode]
 enabled = true
-subtitle = "Engineering leader. Hardware and software, one product."
+subtitle = "Engineering leader.\nHardware and software, one&nbsp;product."
 
 
 

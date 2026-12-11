@@ -10,7 +10,7 @@
         <div class="kp-container kp-hero-inner">
             <div class="kp-headlines">
                 <h1 class="kp-name">{{ .title | default site.Title | markdownify }}</h1>
-                <h2 class="kp-title">{{ .subtitle | markdownify }}</h2>
+                <h2 class="kp-title">{{ delimit (apply (split .subtitle "\n") "markdownify" ".") "<br>" | safeHTML }}</h2>
             </div>
             {{- with (.heroImageUrl | default .imageUrl) }}
             <img class="kp-photo" draggable="false" src="{{ . | absURL }}"

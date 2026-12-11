@@ -718,7 +718,8 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
 .profile--apple .kp-headlines {
   position: relative;
   z-index: 1;
-  flex: 0 0 auto;
+  flex: 0 1 auto;           /* may shrink and wrap, never push past the band */
+  min-width: 0;
   text-align: left;
   padding-top: 156px;       /* name 94px below the photo's top edge */
 }
