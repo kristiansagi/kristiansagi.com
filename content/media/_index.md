@@ -84,7 +84,7 @@ Kristian is a mentor at the Ajujaht business idea competition and the Prototron 
 
 {{< /panel >}}
 
-[Download headshot (JPG, 1254 × 1254)](/press/kristian-sagi-headshot.jpg)
+[Download headshot (JPG, 1254 × 1254)](/press/kristian-sagi-headshot-2026.jpg)
 
 Write to [kristian@kristiansagi.com](mailto:kristian@kristiansagi.com) or use the [encrypted contact form](/contact/).
 
