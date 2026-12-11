@@ -136,8 +136,9 @@ story = [
     h("Professional experience"),
     *job("Entringo  ·  Tallinn, Estonia", [
         ("Chief Executive Officer", "Apr–Nov 2026", [
-            "Led a Hansab Group company that builds ticketless ANPR parking, yard and traffic management "
-            "systems on its own software and hardware.",
+            "Led product, commercial and operations at a Hansab Group company building integrated parking, "
+            "vehicle access and traffic management systems, where hardware, software, deployment and service "
+            "work as one.",
         ]),
     ]),
     *job("Dynatrace Inc  ·  Tallinn, Estonia", [
