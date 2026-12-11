@@ -210,11 +210,11 @@ story = [
 ]
 
 skills = [
-    ["Leadership &amp; Strategy", "Technology &amp; Delivery", "Growth &amp; Partnerships"],
-    ["Executive Leadership (CEO)", "Software Architecture", "Business Development"],
-    ["P&amp;L Leadership", "DevTools &amp; CI/CD", "Partner Ecosystems"],
-    ["Product Management", "Cloud Platforms &amp; SDK Integration", "Ecosystem Development"],
-    ["Cross-Functional Leadership", "Agile Delivery at Scale", "Mentoring &amp; Coaching"],
+    ["Engineering Leadership", "Product &amp; Technology", "Business &amp; Scale"],
+    ["Organization Design &amp; Scaling", "Hardware–Software Systems", "P&amp;L &amp; Business Ownership"],
+    ["Leading Leaders &amp; Hiring", "Product Strategy &amp; Architecture", "Regulated Markets &amp; Certification"],
+    ["Global &amp; Distributed Teams", "Mobile Platforms (iOS, Android)", "Google &amp; Client Partnerships"],
+    ["Mentoring &amp; Executive Coaching", "DevTools, CI/CD &amp; Delivery", "Company Building"],
 ]
 table = Table(
     [[Paragraph(c, S["cellh" if r == 0 else "cell"]) for c in row] for r, row in enumerate(skills)],
