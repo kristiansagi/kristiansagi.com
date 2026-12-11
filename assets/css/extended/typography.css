@@ -708,7 +708,7 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
 
 .profile--apple .kp-hero-inner {
   position: relative;
-  height: 349px;            /* 62px gap above the 336×287 photo */
+  height: 351px;            /* 62px gap above the 336×289 photo */
   display: flex;
   justify-content: center;  /* name + photo pair centred on the page */
   align-items: flex-start;
@@ -750,7 +750,7 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
   align-self: flex-end;
   flex: 0 0 auto;
   width: 336px;
-  height: 287px;            /* cropped where the shoulders meet the band's bottom edge */
+  height: 289px;            /* cropped where the shoulders meet the band's bottom edge */
   max-width: none;
   margin: 0;
   border-radius: 0;
@@ -808,12 +808,12 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
 /* medium: 735-1068px */
 @media (max-width: 1068px) {
   .profile--apple .kp-container { width: 692px; }
-  .profile--apple .kp-hero-inner { height: 325px; }     /* 58px gap above the 313×267 photo */
+  .profile--apple .kp-hero-inner { height: 328px; }     /* 58px gap above the 313×270 photo */
   .profile--apple .kp-hero-inner { gap: 48px; }
   .profile--apple .kp-headlines { padding-top: 141px; }
   .profile--apple .kp-name { font-size: 34px; line-height: 1.08824; letter-spacing: 0.01em; }
   .profile--apple .kp-title { font-size: 28px; line-height: 1.10722; letter-spacing: 0.012em; }
-  .profile--apple .kp-photo { width: 313px; height: 267px; }
+  .profile--apple .kp-photo { width: 313px; height: 270px; }
   .profile--apple .kp-body { padding: 36px 0 0; }
 }
 
@@ -826,7 +826,7 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
     position: static;
     order: 1;
     width: 220px;
-    height: 188px;
+    height: 189px;
     flex-shrink: 0;
     align-self: center;
     margin: 0 auto;
@@ -837,9 +837,9 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
     display: block;
     height: 36px;
   }
-  /* the band sits behind the photo only (36px gap + 188px photo) */
+  /* the band sits behind the photo only (36px gap + 189px photo) */
   .profile--apple .kp-hero-inner {
-    background: linear-gradient(180deg, #eaeaea 0%, #fafafa 100%) top / 100% 224px no-repeat;
+    background: linear-gradient(180deg, #eaeaea 0%, #fafafa 100%) top / 100% 225px no-repeat;
   }
   .profile--apple .kp-headlines {
     order: 2;
