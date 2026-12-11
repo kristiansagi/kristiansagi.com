@@ -7,6 +7,7 @@ enableRobotsTXT = true
   pagerSize = 10
 
 [params]
+  productionURL = "https://kristiansagi.com"
   defaultTheme = "auto"
   # I need to work on social media sharing first in order to enable it
   ShowShareButtons = false
@@ -16,8 +17,8 @@ enableRobotsTXT = true
   # PaperMod site-wide OG defaults
 
   # ---- Meta / SEO ----
-  description = "Kristian Sägi is the CEO of Entringo and a co-founder of Playtech Mobile and Codemagic."
-  homeTitle = "Kristian Sägi | Engineering Leader, CEO of Entringo"
+  description = "Kristian Sägi is a technology leader and a co-founder of Playtech Mobile and Codemagic. Most recently he was CEO of Entringo."
+  homeTitle = "Kristian Sägi | Technology Leader"
   keywords = [
     "Kristian Sägi",
     "Kristian Sagi",
@@ -47,19 +48,25 @@ site_key     = "0x4AAAAAAB_59oz2MfQ9JLVO"
 
 [params.profileMode]
 enabled = true
-subtitle = "Chief Executive Officer, Entringo"
+subtitle = "Engineering leader.\nHardware and software, one&nbsp;product."
 
 
 
 # Sub title, not in the original theme
-notice = "Built Playtech Mobile from two people to more than 100 engineers. Co-founded Codemagic. Led Dynatrace's engineering site in Tallinn."
+notice = """I build products and the engineering organizations behind them.
+
+Co-founded Playtech Mobile and grew it from two people to more than 100 people across engineering, QA, design and product, and to $120M a year in revenue. Co-founded Nevercode and created Codemagic, launched with Google and now used by more than 150,000 developers. Built Dynatrace's Tallinn R&D lab from 10 to more than 30 people, then ran Entringo as CEO.
+
+Open to senior technology leadership roles, from VP of Engineering to CTO and CEO. Based in Tallinn, open to relocation."""
 
 # casual
 # imageUrl = "kristian-sagi.webp"
 
 # suit
-imageUrl = "kristian-sagi-profile-suit1.webp"
-imageTitle = "Kristian Sägi"
+imageUrl = "kristian-sagi-profile.webp"
+# photo with the background removed (macOS Vision), for the home page band
+heroImageUrl = "kristian-sagi-cutout.webp"
+imageTitle = "Portrait of Kristian Sägi"
 imageWidth = 240
 imageHeight = 240
 
@@ -74,6 +81,15 @@ url = "/work/"
 [[params.profileMode.buttons]]
 name = "Values"
 url = "/values/"
+
+[[params.profileMode.buttons]]
+name = "Résumé"
+url = "/kristian-sagi-resume.pdf"
+download = "Kristian-Sagi-Resume.pdf"
+
+[[params.profileMode.buttons]]
+name = "Contact"
+url = "/contact/"
 
 # [[params.profileMode.buttons]]
 # name = "Download My Résumé (PDF)"

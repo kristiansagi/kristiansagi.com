@@ -12,7 +12,6 @@ type: post
 ShowToc: true
 TocOpen: false
 hidden: false
-canonicalURL: "https://medium.com/into-the-wide-open/how-i-lost-weight-and-gained-my-life-back-81052cab7b39"
 
 tags: ["Health", "Nutrition", "Weight Loss", "Longevity", "Discipline", "Alcohol-Free"]
 

@@ -1,7 +1,7 @@
 ---
-title: "A New Chapter Begins"
-description: "Walking away from a great job isn’t easy. Sometimes saying no is the only way to make room for what matters."
-summary: "Walking away from a great job isn’t easy. Sometimes saying no is the only way to make room for what matters."
+title: "Why I Left When Things Were Going Well"
+description: "After tripling Dynatrace's Tallinn lab and moving into our own building, I realized I do my best work building something new, not running what's already built."
+summary: "After tripling Dynatrace's Tallinn lab and moving into our own building, I realized I do my best work building something new, not running what's already built."
 
 type: post
 author: "Kristian Sägi"
@@ -14,7 +14,6 @@ date: 2025-01-27
 ShowToc: true
 TocOpen: false
 hidden: false
-canonicalURL: "https://medium.com/into-the-wide-open/a-new-chapter-begins-6582516f80b2"
 
 tags: ["Career", "Leadership", "Dynatrace", "Change", "Mindfulness"]
 
@@ -48,4 +47,4 @@ People have asked me countless times what’s next, and to be honest, I don’t 
 
 That’s where I’ll put my energy for now, before I start on the next thing.
 
-_Update, 2026: today I lead [Entringo](https://entringo.com/) as CEO._
+_Update, 2026: from April to November 2026 I led [Entringo](https://entringo.com/) as CEO._

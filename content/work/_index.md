@@ -3,47 +3,47 @@ title: "Track Record"
 slug: "work"
 weight: 20
 draft: false
-seoDescription: "Track record of Kristian Sägi: CEO of Entringo, Director of Engineering at Dynatrace Tallinn, co-founder of Codemagic and Playtech Mobile, and the original Persona team."
+seoDescription: "Track record of Kristian Sägi: former CEO of Entringo, Director of Engineering at Dynatrace Tallinn, co-founder of Codemagic and Playtech Mobile, and the original Persona team."
 ---
 
-#### _Where I've worked and what we built._
+## _Where I've worked and what we built._
+
+30 years in software, from engineer to CEO. Co-founded Playtech Mobile and grew it to more than 100 people across engineering, QA, design and product, and to $120M a year in revenue. Co-founded Nevercode and created Codemagic, launched with Google at Flutter Live and now trusted by more than 150,000 developers. Built Dynatrace's Tallinn R&D lab from 10 to more than 30 people and into its own 3,000 m² building.
 
 ---
 
 ### Entringo
-#### Chief Executive Officer · 2026
+#### Chief Executive Officer · Apr–Nov 2026
 
-Entringo is the smart-parking and vehicle-flow technology company within Hansab Group, a Baltic tech group backed by private equity fund BaltCap. It designs and builds ANPR-based ticketless parking systems in Estonia for airports, hospitals, park-and-ride networks and commercial properties.
+Entringo, part of Hansab Group, develops integrated systems for parking, vehicle access and traffic management. Its solutions combine number plate recognition, access control equipment, payment terminals and software, connecting physical infrastructure with the digital systems used to operate parking facilities and vehicle yards.
 
-My focus: taking a Baltic-proven product international and building the foundations of a scalable export business.
-
-**What we delivered**
-
-+ Accelerated international growth by expanding our focus to customers and partners across Europe.
-+ Built a growing network of integration partners across Western and Southern Europe, extending Entringo's reach beyond the Baltics.
-+ Strengthened Entringo's position with airports, hospitals and park-and-ride operators, building a pipeline for the next stage of growth.
-+ Grew the business year on year while investing in the team and capabilities needed to scale.
-+ Aligned strategy and priorities with group leadership.
+As CEO, I led the business across its product, commercial and operational activities, working closely with the team and the wider group. The role broadened my experience from software-led products to technology businesses where hardware, software, deployment and ongoing service must work together as one.
 
 ***
 
 ### Dynatrace
-#### Director of Engineering and Site Lead, Tallinn · 2022–2025
+#### Director of Engineering and Head of Tallinn Lab · 2022–2025
 
-+ Took over the Tallinn team after Dynatrace acquired it and tripled its headcount, with a new office, a hiring process and engineering practices built from scratch.
-+ Ran delivery of monitoring products built together with teams in several other countries, in line with global product and architecture direction.
++ Took over Dynatrace's Tallinn R&D lab in 2022, after Dynatrace (NYSE: DT) entered Estonia by acquiring SpectX, and grew it from 10 to more than 30 people.
++ Built the site from the ground up: a hiring process, engineering practices and a 3,000 m² lab in a historic telecommunications building, opened in March 2024.
++ The team worked on the next generation of the Dynatrace platform and on application security, together with teams in several other countries and global product and architecture leads.
 + Worked with global leadership on portfolio strategy, hiring standards and how the site would grow.
++ Built a leadership bench in Tallinn that carried on running the site after I left.
++ Opened the lab to the local tech community for meetups and events.
 
 ***
 
 ### Nevercode / Codemagic
-#### Co-Founder and Head of Product Strategy · 2017–2019
+#### Co-Founder and CTO · 2017–2019
+#### Head of Business Development, GreenhouseCI · 2016–2017
 #### Advisory Board · 2019–2022
 
-+ Co-founded Nevercode and created Codemagic, a CI/CD service for mobile apps built in partnership with Google's Flutter team. Developers around the world use it today.
-+ Owned product strategy and led the product and engineering teams through early growth and funding.
-+ Stayed on the advisory board until 2022, advising on scaling, positioning and investor relations.
-+ Nevercode later took the name Codemagic and still runs today. I have since made a full exit and moved on.
++ Joined GreenhouseCI, a mobile CI service born at Mobi Lab in Tartu, in 2016 and co-founded Nevercode from it in 2017 ([announcement](https://blog.codemagic.io/nevercode-partners-with-google-and-launches-a-dedicated-ci-cd-tool-for-flutter-apps/)).
++ Created Codemagic, the first CI/CD service built for Flutter apps. We launched it with Google at Flutter Live in London in December 2018, alongside Flutter 1.0.
++ Raised $1.5M from London-based Venrex. Nevercode is a Seedcamp alumnus.
++ Nevercode became a contracted Google partner, triaging issues in the Flutter GitHub repositories.
++ Today Codemagic is trusted by more than 150,000 developers and has run more than 25 million builds, for customers including Toyota, Schneider Electric and Boston Consulting Group. Nevercode later took the name Codemagic.
++ Stayed on the advisory board until 2022 (see Board and Advisory below).
 
 ***
 
@@ -51,17 +51,19 @@ My focus: taking a Baltic-proven product international and building the foundati
 #### Growth Advisor and Executive Coach · 2015–2017
 
 + Advised smaller companies on growth and coached management-level leaders (Skandinaviska Enskilda Banken, BNP Paribas) as an independent consultant.
-+ Member of the Estonian Business Angels Network (EstBAN), 2015–2018.
 
 ***
 
 ### Playtech Mobile (Playtech plc)
 #### Co-Founder and CTO, Mobile Division · 2005–2015
 
-+ Grew the mobile division from two people to an organization of more than 100 engineers and product managers.
-+ Revenue went from zero to $120M a year across several regulated international markets.
++ Grew the mobile division from two people to an organization of more than 100 people: software engineers, QA, designers, and project and product managers.
++ Revenue went from zero to $120M a year, in regulated international markets with certification requirements.
++ Owned the whole product: the apps, backend, servers, scalability and observability, and also deployment, DevOps and customer support.
++ Started on around 200 different phone models on J2ME, BlackBerry and HTML5, then moved with the market to iOS and Android.
++ Built the division as a business inside a listed company and owned its product strategy and architecture.
++ Moved delivery from quarterly to monthly releases with an agile operating model.
 + Our systems were revenue-critical and ran around the clock for more than 100 clients.
-+ Introduced agile delivery and moved releases from quarterly to monthly.
 
 ***
 
@@ -70,6 +72,21 @@ My focus: taking a Baltic-proven product international and building the foundati
 #### Product Manager for Persona · 1998–2004
 
 + One of the original engineers who wrote the first version of **Persona**, the HR and payroll software still in daily use 30 years later. Later led the team that built Persona V2.
+
+***
+
+### Education
+#### BSc in Engineering Physics, University of Tartu
+
+***
+
+### Board and Advisory
+
++ **Codemagic (Nevercode):** member of the advisory board, 2019–2022, advising on scaling, positioning and investor relations.
++ **Estonian Business Angels Network (EstBAN):** member, 2015–2018.
++ **Ajujaht** business idea competition and **ESA Business Incubation Centre Estonia:** mentor to founders.
++ **Prototron Fund:** startup mentor since 2016.
++ Advises a few technology companies on engineering organizations and product.
 
 ***
 

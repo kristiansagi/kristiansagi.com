@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 FONTS = ROOT / "resume" / "fonts"
 OUT = ROOT / "static" / "og" / "kristian-sagi-1200x630.jpg"
-PHOTO = ROOT / "static" / "kristian-sagi-profile-suit1.webp"
+PHOTO = ROOT / "static" / "kristian-sagi-profile.webp"
 
 W, H, SS = 1200, 630, 2                      # render at 2x, then downscale for crisp edges
 BG, INK, MUTED, BLUE = "#f5f5f7", "#1d1d1f", "#6e6e73", "#0066cc"
@@ -32,7 +32,7 @@ img.paste(photo, (px, py), mask)
 x = px + D + 70 * SS
 lines = [
     ("Kristian Sägi", font("InterDisplay-SemiBold.ttf", 72), INK, 0),
-    ("Chief Executive Officer, Entringo", font("Inter-Regular.ttf", 32), INK, 22),
+    ("Technology Leader", font("Inter-Regular.ttf", 32), INK, 22),
     ("kristiansagi.com", font("Inter-Medium.ttf", 24), BLUE, 34),
 ]
 heights = [f.getbbox(t)[3] for t, f, _, _ in lines]

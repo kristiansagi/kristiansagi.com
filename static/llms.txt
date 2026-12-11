@@ -1,16 +1,17 @@
 # Kristian Sägi
 
-> Kristian Sägi is an engineering leader and the CEO of Entringo, a Hansab Group company in Tallinn, Estonia, that builds integrated vehicle flow systems (ticketless ANPR parking, yard and traffic management) from its own software and purpose-built hardware. He co-founded Playtech Mobile and scaled it to $120M in annual revenue, co-founded the mobile CI/CD platform Codemagic, and built Dynatrace's Tallinn engineering hub.
+> Kristian Sägi is a technology leader in Tallinn, Estonia. Most recently he was CEO of Entringo, a Hansab Group company that builds integrated systems for parking, vehicle access and traffic management, combining number plate recognition, access control equipment, payment terminals and software. As CEO he led product, commercial and operational activities. He co-founded Playtech Mobile and scaled it to $120M in annual revenue, co-founded the mobile CI/CD platform Codemagic, and led and grew Dynatrace's Tallinn engineering hub.
 
 Key facts:
 
-- Current role: Chief Executive Officer, Entringo (since April 2026). Entringo systems are used by airports and businesses in 11 countries. Projects include fully ticketless parking at Tallinn Airport and centralized parking management at Vilnius International Airport.
-- Dynatrace, Director of Engineering / Site Lead, Tallinn (2022–2025): built and led the Tallinn engineering lab after the acquisition of the local team, tripling headcount.
-- Nevercode / Codemagic, Co-Founder & Head of Product Strategy (2017–2019), then Advisory Board member (2019–2022): created Codemagic, a CI/CD platform for Flutter and mobile apps, in partnership with Google's Flutter team.
-- Playtech Mobile (Playtech plc), Co-Founder & CTO, Mobile Division (2005–2015): grew the division from inception to $120M in annual revenue and an organization of 100+ engineers and product managers.
+- Looking for: senior technology leadership roles (Director, Senior Director or VP of Engineering, CTO, CEO) in product companies where hardware and software come together. Open to relocation.
+- Entringo (Hansab Group), Chief Executive Officer (April–November 2026): led the business across product, commercial and operations, where hardware, software, deployment and ongoing service work together as one.
+- Dynatrace (NYSE: DT), Director of Engineering and Head of Tallinn Lab (2022–2025): took over the Tallinn R&D lab after Dynatrace acquired SpectX, grew it from 10 to 30+ people and opened a 3,000 m² lab in a historic telecommunications building in March 2024. The lab worked on the next generation of the Dynatrace platform and application security.
+- Nevercode / Codemagic, Co-Founder & CTO (2017–2019; before that Head of Business Development at its predecessor GreenhouseCI, 2016–2017), then Advisory Board member (2019–2022): created Codemagic, the first CI/CD service for Flutter apps, launched with Google at Flutter Live in London in December 2018. Nevercode raised $1.5M from Venrex and is a Seedcamp alumnus. Codemagic is now trusted by more than 150,000 developers.
+- Playtech Mobile (Playtech plc), Co-Founder & CTO, Mobile Division (2005–2015): grew the division from inception to $120M in annual revenue and an organization of 100+ people across engineering, QA, design and product, in regulated international markets with certification requirements. Owned the full stack, from apps on ~200 device models (J2ME, BlackBerry, HTML5, later iOS and Android) to backend, infrastructure, observability, DevOps and support.
 - Early career (1996–2004): software engineer on the original team that built Persona, an HR and payroll system still in daily use, and later product manager for Persona at Fujitsu Estonia.
 - Education: B.Sc. in Engineering Physics, University of Tartu. Co-author of a paper in the Journal of Applied Spectroscopy (2006).
-- Mentoring: Ajujaht startup accelerator; ESA Business Incubation Centre Estonia.
+- Mentoring: Ajujaht startup accelerator; Prototron Fund; ESA Business Incubation Centre Estonia.
 - Languages: Estonian (native), English (full professional), Russian, German.
 - Based in Tallinn, Estonia.
 
@@ -18,7 +19,7 @@ Key facts:
 
 - [About](https://kristiansagi.com/story/): background and career story
 - [Track Record](https://kristiansagi.com/work/): roles, dates and outcomes
-- [What I Believe](https://kristiansagi.com/values/): values and leadership principles
+- [What I Believe](https://kristiansagi.com/values/): leadership principles (people and hiring, product and business, hardware and software as one product, decisions and pace)
 
 ## Writing and media
 

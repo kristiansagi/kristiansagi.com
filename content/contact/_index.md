@@ -4,10 +4,14 @@ slug: "contact"
 weight: 50
 draft: false
 ShowCodeCopyButtons: true
-seoDescription: "Contact Kristian Sägi through an end-to-end encrypted form, by email, or verify his public PGP key."
+seoDescription: "Contact Kristian Sägi about engineering leadership, CTO and CEO roles: by email, through an end-to-end encrypted form, or with his public PGP key."
 ---
 
-Your message will be encrypted before it leaves your browser and only I can read it.
+I'm open to senior technology leadership roles, from Director, Senior Director or VP of Engineering to CTO, and to CEO and management board roles, in product companies where hardware and software come together. I'm based in Tallinn and open to relocation.
+
+**Email:** [kristian@kristiansagi.com](mailto:kristian@kristiansagi.com)
+
+Or send a private message below. It is encrypted before it leaves your browser, and only I can read it.
 
 {{< secure-contact-form
      title="Send a private message"
@@ -17,9 +21,7 @@ Your message will be encrypted before it leaves your browser and only I can read
 
 ---
 
-## Prefer email instead?
-
-**Email me directly:** [kristian@kristiansagi.com](mailto:kristian@kristiansagi.com)
+## PGP key
 
 For verified communication, you can use my public PGP key:
 

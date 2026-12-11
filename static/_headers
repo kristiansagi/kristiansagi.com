@@ -26,3 +26,7 @@ https://staging.kristiansagi.com/*
 
 https://:project.pages.dev/*
   X-Robots-Tag: noindex, nofollow
+
+# Résumé: download instead of opening in the browser
+/kristian-sagi-resume.pdf
+  Content-Disposition: attachment; filename="Kristian-Sagi-Resume.pdf"

@@ -96,20 +96,22 @@ def role_line(title, period):
 
 def job(org, roles):
     """roles: list of (title, period, [bullets])"""
-    flow = [Paragraph(org, S["org"])]
-    for title, period, items in roles:
+    flow = []
+    for i, (title, period, items) in enumerate(roles):
         block = [role_line(title, period)]
         if items:
             block.append(bullets(items))
+        if i == 0:
+            block.insert(0, Paragraph(org, S["org"]))  # keep the company name with its first role
         flow.append(KeepTogether(block))
     return flow
 
 
 story = [
     Paragraph("Kristian Sägi", S["name"]),
-    Paragraph("Chief Executive Officer, Entringo", S["tag"]),
+    Paragraph("Technology Leader", S["tag"]),
     Paragraph(
-        "Tallinn, Estonia  ·  "
+        "Tallinn, Estonia (open to relocation)  ·  "
         + LINK.format("mailto:kristian@kristiansagi.com", "kristian@kristiansagi.com") + "  ·  "
         + LINK.format("https://kristiansagi.com", "kristiansagi.com") + "  ·  "
         + LINK.format("https://www.linkedin.com/in/kristiansagi/", "linkedin.com/in/kristiansagi"),
@@ -119,10 +121,10 @@ story = [
 
     h("Professional summary"),
     Paragraph(
-        "Engineering leader with 30 years in software, from writing code to founding and running companies "
-        "and building large engineering teams. Currently CEO of Entringo. Co-founded "
+        "Technology leader with 30 years in software, from writing code to founding and running companies "
+        "and building large engineering teams. Most recently CEO of Entringo. Co-founded "
         "Playtech Mobile and scaled it from inception to $120M in annual revenue, co-founded the globally used "
-        "mobile CI/CD platform Codemagic, and built Dynatrace’s Tallinn engineering hub.",
+        "mobile CI/CD platform Codemagic, and led and grew Dynatrace’s Tallinn engineering hub.",
         S["body"]),
     Spacer(1, 4),
     Paragraph(
@@ -133,28 +135,27 @@ story = [
     rule(14, 0),
     h("Professional experience"),
     *job("Entringo  ·  Tallinn, Estonia", [
-        ("Chief Executive Officer", "2026–Present", [
-            "Leading a Hansab Group company that builds ticketless ANPR parking, yard and traffic management "
-            "systems on its own software and hardware.",
-            "Moving Tallinn Airport to fully ticketless, number-plate-based parking, unifying every parking product "
-            "(taxi lanes, rideshare, short and long term, VIP, tenant access) on one platform, delivered with Hansab Eesti.",
-            "Serving airports and businesses in 11 countries, including centralized parking management at Vilnius International Airport.",
+        ("Chief Executive Officer", "Apr–Nov 2026", [
+            "Led product, commercial and operations at a Hansab Group company building integrated parking, "
+            "vehicle access and traffic management systems, where hardware, software, deployment and service "
+            "work as one.",
         ]),
     ]),
     *job("Dynatrace Inc  ·  Tallinn, Estonia", [
-        ("Director of Engineering / Site Lead", "2022–2025", [
-            "Scaled Dynatrace’s Tallinn engineering hub, tripling headcount and establishing culture, processes "
-            "and a new office from the ground up.",
-            "Directed delivery of high-performance monitoring products, aligning releases with global strategy.",
-            "Led cross-functional engineering, product and operations teams across multiple countries.",
+        ("Director of Engineering / Head of Tallinn Lab", "2022–2025", [
+            "Led and grew Dynatrace’s Tallinn engineering hub from 10 to 30+ people, establishing culture, "
+            "processes and a new office from the ground up.",
+            "Took over the lab after Dynatrace acquired SpectX; opened a 3,000 m² lab in a historic building in March 2024.",
+            "Delivered the next generation of the Dynatrace platform and application security with teams across multiple countries.",
             "Partnered with global leadership on portfolio strategy and long-term scaling plans.",
         ]),
     ]),
     *job("Nevercode Ltd / Codemagic  ·  London and Tallinn", [
-        ("Co-Founder &amp; Head of Product Strategy", "2017–2019", [
-            "Co-founded and scaled Codemagic, a CI/CD platform for mobile developers now used globally.",
-            "Defined and executed product strategy, achieving recognition in the Google Flutter ecosystem.",
-            "Led engineering and product teams through early-stage growth and funding.",
+        ("Co-Founder &amp; CTO", "2017–2019", [
+            "Co-founded Nevercode from its predecessor GreenhouseCI and created Codemagic, the first CI/CD "
+            "service for Flutter apps, launched with Google at Flutter Live in London (December 2018).",
+            "Raised $1.5M from London-based Venrex; Seedcamp alumnus. Became a contracted Google partner for Flutter.",
+            "Led engineering and product teams through early-stage growth. Codemagic is now trusted by 150,000+ developers.",
         ]),
         ("Advisory Board Member", "2019–2022", [
             "Advised leadership on scaling, product strategy, market positioning and investor relations.",
@@ -162,11 +163,12 @@ story = [
     ]),
     *job("Playtech Mobile (Playtech plc)  ·  Estonia", [
         ("Co-Founder &amp; CTO, Mobile Division", "2005–2015", [
-            "Built and scaled Playtech Mobile from inception to $120M in annual revenue across multiple "
-            "regulated international markets.",
-            "Built and led an organization of 100+ engineers and product managers across distributed teams.",
-            "Delivered product strategy, architecture and execution for 100+ clients globally.",
-            "Introduced an agile delivery model, moving release cycles from quarterly to monthly.",
+            "Built and scaled Playtech Mobile from inception to $120M in annual revenue, in regulated "
+            "international markets with certification requirements.",
+            "Built and led an organization of 100+ people across engineering, QA, design and product.",
+            "Owned the full stack: apps for ~200 device models (J2ME, BlackBerry, HTML5, later iOS and Android), "
+            "backend, infrastructure, scalability and observability, plus deployment, DevOps and support.",
+            "Delivered product strategy and architecture for 100+ clients; moved releases from quarterly to monthly.",
         ]),
         ("Product Manager, Bingo Network", "2004–2005", [
             "Managed 24/7 global operations across multiple regulated markets; directed product enhancements "
@@ -208,11 +210,11 @@ story = [
 ]
 
 skills = [
-    ["Leadership &amp; Strategy", "Technology &amp; Delivery", "Growth &amp; Partnerships"],
-    ["Executive Leadership (CEO)", "Software Architecture", "Business Development"],
-    ["P&amp;L Leadership", "DevTools &amp; CI/CD", "Partner Ecosystems"],
-    ["Product Management", "Cloud Platforms &amp; SDK Integration", "Ecosystem Development"],
-    ["Cross-Functional Leadership", "Agile Delivery at Scale", "Mentoring &amp; Coaching"],
+    ["Engineering Leadership", "Product &amp; Technology", "Business &amp; Scale"],
+    ["Organization Design &amp; Scaling", "Hardware–Software Systems", "P&amp;L &amp; Business Ownership"],
+    ["Leading Leaders &amp; Hiring", "Product Strategy &amp; Architecture", "Regulated Markets &amp; Certification"],
+    ["Global &amp; Distributed Teams", "Mobile Platforms (iOS, Android)", "Google &amp; Client Partnerships"],
+    ["Mentoring &amp; Executive Coaching", "DevTools, CI/CD &amp; Delivery", "Company Building"],
 ]
 table = Table(
     [[Paragraph(c, S["cellh" if r == 0 else "cell"]) for c in row] for r, row in enumerate(skills)],
@@ -252,7 +254,7 @@ doc = SimpleDocTemplate(
     str(OUT), pagesize=A4,
     leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=18 * mm,
     title="Kristian Sägi, Résumé", author="Kristian Sägi",
-    subject="Technology Leader & CEO", creator="kristiansagi.com",
+    subject="Technology Leader", creator="kristiansagi.com",
     keywords="Kristian Sägi, CEO, Technology Leadership, Engineering Leadership",
 )
 doc.build(story, onFirstPage=footer, onLaterPages=footer)

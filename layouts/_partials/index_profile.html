@@ -1,62 +1,55 @@
-<div class="profile">
+{{- /*
+  Home page in the layout of apple.com/leadership/<name>/:
+  a full-width light band with the name and title on the left and the photo
+  sitting on the band's bottom edge, then the text in a column below.
+  Below 735px the name and title move under the band, as on apple.com.
+*/ -}}
+<div class="profile profile--apple">
     {{- with site.Params.profileMode }}
-    <div class="profile_inner">
-        {{- if .imageUrl -}}
-        {{- $img := "" }}
-        {{- if not (urls.Parse .imageUrl).IsAbs }}
-            {{- $img = resources.Get .imageUrl }}
-        {{- end }}
-        {{- if $img }}
-            {{- $processableFormats := (slice "jpg" "jpeg" "png" "tif" "bmp" "gif" "webp") -}}
-            {{- $prod := (hugo.IsProduction | or (eq site.Params.env "production")) }}
-            {{- if and (in $processableFormats $img.MediaType.SubType) (eq $prod true)}}
-                {{- if (not (and (not .imageHeight) (not .imageWidth))) }}
-                    {{- $img = $img.Resize (printf "%dx%d" .imageWidth .imageHeight) }}
-                {{- else if .imageHeight }}
-                    {{- $img = $img.Resize (printf "x%d" .imageHeight) }}
-                {{ else if .imageWidth }}
-                    {{- $img = $img.Resize (printf "%dx" .imageWidth) }}
-                {{ else }}
-                    {{- $img = $img.Resize "150x150" }}
-                {{- end }}
-            {{- end }}
-            <img draggable="false" src="{{ $img.Permalink }}" alt="{{ .imageTitle | default "profile image" }}" title="{{ .imageTitle }}"
-                height="{{ .imageHeight | default 150 }}" width="{{ .imageWidth | default 150 }}" />
-        {{- else }}
-        <img draggable="false" src="{{ .imageUrl | absURL }}" alt="{{ .imageTitle | default "profile image" }}" title="{{ .imageTitle }}"
-            height="{{ .imageHeight | default 150 }}" width="{{ .imageWidth | default 150 }}" />
-        {{- end }}
-        {{- end }}
-        <h1>{{ .title | default site.Title | markdownify }}</h1>
-        <span>{{ .subtitle | markdownify }}</span>
-        {{- with .notice }}
-        <span>
-            <p class="profile-notice">
-            {{ . | markdownify }}
-            </p>
-        </span>
-        {{- end }}
-
-        {{- partial "social_icons.html" -}}
-        {{- with .buttons }}
-        <div class="buttons">
-            {{- range . }}
-            <a class="button" href="{{ trim .url " " }}" rel="noopener" title="{{ .name }}">
-                <span class="button-inner">
-                    {{ .name }}
-                    {{- if (findRE "://" .url) }}&nbsp;
-                    <svg fill="none" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round"
-                        stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24" height="14" width="14">
-                        <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path>
-                        <path d="M15 3h6v6"></path>
-                        <path d="M10 14L21 3"></path>
-                    </svg>
-                    {{- end }}
-                </span>
-            </a>
+    <section class="kp-hero">
+        <div class="kp-container kp-hero-inner">
+            <div class="kp-headlines">
+                <h1 class="kp-name">{{ .title | default site.Title | markdownify }}</h1>
+                <h2 class="kp-title">{{ delimit (apply (split .subtitle "\n") "markdownify" ".") "<br>" | safeHTML }}</h2>
+            </div>
+            {{- with (.heroImageUrl | default .imageUrl) }}
+            <img class="kp-photo" draggable="false" src="{{ . | absURL }}"
+                alt="{{ $.Site.Params.profileMode.imageTitle | default "profile image" }}"
+                width="1254" height="1254" fetchpriority="high" />
             {{- end }}
         </div>
-        {{- end }}
+    </section>
+
+    <div class="kp-container kp-body">
+        <div class="kp-column">
+            {{- with .notice }}
+            {{- range split . "\n\n" }}
+            <p class="kp-text">{{ . | markdownify }}</p>
+            {{- end }}
+            {{- end }}
+
+            {{- partial "social_icons.html" -}}
+            {{- with .buttons }}
+            <div class="buttons">
+                {{- range . }}
+                <a class="button" href="{{ trim .url " " }}" rel="noopener" title="{{ .name }}"
+                    {{- with .download }} download="{{ . }}" type="application/pdf"{{ end }}>
+                    <span class="button-inner">
+                        {{ .name }}
+                        {{- if (findRE "://" .url) }}&nbsp;
+                        <svg fill="none" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24" height="14" width="14">
+                            <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path>
+                            <path d="M15 3h6v6"></path>
+                            <path d="M10 14L21 3"></path>
+                        </svg>
+                        {{- end }}
+                    </span>
+                </a>
+                {{- end }}
+            </div>
+            {{- end }}
+        </div>
     </div>
-    {{- end}}
+    {{- end }}
 </div>

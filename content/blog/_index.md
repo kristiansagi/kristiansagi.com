@@ -1,7 +1,7 @@
 ---
 title: "Perspectives"
 subtitle: "Notes on leadership, building companies and a few personal things."
-description: "Essays on engineering leadership, building companies and long-term thinking."
+description: "Notes on engineering leadership, building companies and what I've learned along the way."
 ShowBreadCrumbs: false
 showReadingTime: true
 ShowToc: false
