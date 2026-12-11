@@ -57,8 +57,8 @@ When something is stuck, I look at the team before the plan. Who needs to talk t
 ### Debate, decide, look back
 I want every view on the table, especially the uncomfortable ones. Then I decide, and we move together. Calls that can be undone get made quickly and shipped early, because Playtech taught me that waiting costs more than a wrong call. Architecture, key hires and anything a customer can't easily undo get the time, depth and craft they deserve. Every project ends with a short review: what worked, what didn't, what we'll change. I want people to try hard things that might fail. No blame, only lessons.
 
-### A pace people can keep
-Sometimes you do everything right and it still goes wrong. You're allowed to be frustrated. Then we drive on, and I try to be the calmest person in the room, because teams follow calm, not charisma. Calm needs rest. Tired people make bad decisions, and I'm no exception; I learned that the hard way. A team at a pace it can sustain gets more done in a year than one that sprints and burns out, and that includes the people leading it.
+### Built to go the distance
+A team at a pace it can sustain gets more done in a year than one that sprints and burns out, and that includes the people leading it. Sometimes you do everything right and it still goes wrong. You're allowed to be frustrated. Then we drive on, and I try to be the calmest person in the room, because teams follow calm, not charisma. Calm needs rest. Tired people make bad decisions, and I'm no exception; I learned that the hard way.
 
 ---
 
