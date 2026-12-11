@@ -31,9 +31,16 @@
 {{- $person := dict
   "@context" "https://schema.org"
   "@type" "Person"
+  "@id" ("#person" | absURL)
   "name" "Kristian Sägi"
   "url" ("" | absURL)
-  "image" ("kristian-sagi-profile-2026.webp" | absURL)
+  "image" (dict
+    "@type" "ImageObject"
+    "url" ("press/kristian-sagi-headshot-2026.jpg" | absURL)
+    "contentUrl" ("press/kristian-sagi-headshot-2026.jpg" | absURL)
+    "width" 1254
+    "height" 1254
+    "caption" "Official portrait of Kristian Sägi")
   "jobTitle" "Technology Leader"
   "description" "Technology leader. Co-founder of Playtech Mobile and Codemagic, former CEO of Entringo."
   "alumniOf" (dict "@type" "CollegeOrUniversity" "name" "University of Tartu")
@@ -41,5 +48,17 @@
   "knowsAbout" (slice "Engineering leadership" "Software architecture" "Product strategy" "Scaling engineering organizations" "Hardware and software products")
   "sameAs" (slice "https://www.linkedin.com/in/kristiansagi/" "https://x.com/kristiansagi" "https://www.crunchbase.com/person/kristian-sagi")
 }}
+{{- $profile := dict
+  "@context" "https://schema.org"
+  "@type" "ProfilePage"
+  "url" ("" | absURL)
+  "name" "Kristian Sägi"
+  "mainEntity" (dict "@id" ("#person" | absURL))
+}}
 <script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+<script type="application/ld+json">{{ $profile | jsonify | safeJS }}</script>
+{{- with .Params.cover.alt }}
+<meta property="og:image:alt" content="{{ . }}">
+<meta name="twitter:image:alt" content="{{ . }}">
+{{- end }}
 {{- end }}

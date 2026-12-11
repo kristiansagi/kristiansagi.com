@@ -6,7 +6,7 @@ images:
 
 cover:
   image: "/og/kristian-sagi-2026-1200x630.jpg"     # local path served by Hugo
-  alt: "Kristian Sägi, Technology Leader"
+  alt: "Official portrait of Kristian Sägi, Technology Leader"
   hidden: true
 ---
 <!--
