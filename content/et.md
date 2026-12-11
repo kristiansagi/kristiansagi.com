@@ -45,7 +45,7 @@ Kristian on äriideede konkursi Ajujaht ja Prototroni fondi mentor ning nõustab
 
 **Foto**
 
-[Portreefoto (JPG, 1254 × 1254 px)](/press/kristian-sagi-headshot.jpg)
+[Portreefoto (JPG, 1254 × 1254 px)](/press/kristian-sagi-headshot-2026.jpg)
 
 ---
 

@@ -31,7 +31,7 @@ enableRobotsTXT = true
   ]
 
   # global opengraph settings (PaperMod supports these)
-  images = ["https://kristiansagi.com/og/kristian-sagi-1200x630.jpg"]
+  images = ["https://kristiansagi.com/og/kristian-sagi-2026-1200x630.jpg"]
   title = "Kristian Sägi"
 
   # end of site-wide OG defaults
@@ -63,9 +63,9 @@ Open to senior technology leadership roles, from VP of Engineering to CTO and CE
 # imageUrl = "kristian-sagi.webp"
 
 # suit
-imageUrl = "kristian-sagi-profile.webp"
+imageUrl = "kristian-sagi-profile-2026.webp"
 # photo with the background removed (macOS Vision), for the home page band
-heroImageUrl = "kristian-sagi-cutout.webp"
+heroImageUrl = "kristian-sagi-portrait-2026b.webp"
 imageTitle = "Portrait of Kristian Sägi"
 imageWidth = 240
 imageHeight = 240

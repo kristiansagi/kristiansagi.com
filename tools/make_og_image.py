@@ -1,4 +1,4 @@
-"""Builds static/og/kristian-sagi-1200x630.jpg (the share image used when kristiansagi.com
+"""Builds static/og/kristian-sagi-2026-1200x630.jpg (the share image used when kristiansagi.com
 is posted on LinkedIn, X, Slack etc.). Apple-style: light grey, round portrait, Inter.
 
     python tools/make_og_image.py      (needs Pillow)
@@ -8,8 +8,9 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 FONTS = ROOT / "resume" / "fonts"
-OUT = ROOT / "static" / "og" / "kristian-sagi-1200x630.jpg"
-PHOTO = ROOT / "static" / "kristian-sagi-profile.webp"
+OUT = ROOT / "static" / "og" / "kristian-sagi-2026-1200x630.jpg"
+PHOTO = ROOT / "static" / "kristian-sagi-profile-2026.webp"
+CROP = (105, 90, 1115, 1100)                 # square around the face in the 1254px photo
 
 W, H, SS = 1200, 630, 2                      # render at 2x, then downscale for crisp edges
 BG, INK, MUTED, BLUE = "#f5f5f7", "#1d1d1f", "#6e6e73", "#0066cc"
@@ -22,7 +23,7 @@ d = ImageDraw.Draw(img)
 
 # Round portrait, left
 D = 300 * SS
-photo = Image.open(PHOTO).convert("RGB").resize((D, D), Image.LANCZOS)
+photo = Image.open(PHOTO).convert("RGB").crop(CROP).resize((D, D), Image.LANCZOS)
 mask = Image.new("L", (D, D), 0)
 ImageDraw.Draw(mask).ellipse((0, 0, D - 1, D - 1), fill=255)
 px, py = 120 * SS, (H * SS - D) // 2
