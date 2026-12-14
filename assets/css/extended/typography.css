@@ -83,6 +83,52 @@
   --border: #424245;
 }
 
+/* ---- Page widths --------------------------------------------------------- */
+/* Measured on apple.com: text pages like /legal/…/giftcards/, essays like a
+   newsroom article. Widths step at two points, they don't stretch:
+                  page     pages          essays         h1
+     1069px up    980      817, 17/25     653, 19/27     48/52
+     735-1068px   692      577, 17/25     577, 17/25     40/44
+     up to 734px  87.5%    87.5%, 17/25   87.5%, 17/25   32/36
+   Nav and footer are up to 980px wide, 22px from the edge (16px up to 833px). */
+:root {
+  --text-width: 817px;
+  --text-size: 17px;
+  --text-line: 1.47059;
+  --text-spacing: -0.022em;
+  --nav-width: 980px;
+  --edge: 22px;
+}
+@media (min-width: 1069px) {
+  .essay { --text-width: 653px; --text-size: 19px; --text-line: 1.42108; --text-spacing: 0.012em; }
+}
+@media (max-width: 1068px) {
+  :root { --text-width: 577px; }
+}
+@media (max-width: 833px) {
+  :root { --edge: 16px; }
+}
+@media (max-width: 734px) {
+  :root { --text-width: 87.5%; }
+}
+.main {
+  width: var(--text-width);
+  max-width: none;
+  padding: 24px 0;
+}
+.main > .post-content,
+.post-single .post-content {
+  font-size: var(--text-size);
+  line-height: var(--text-line);
+  letter-spacing: var(--text-spacing);
+}
+/* The contact form lines up with the text around it */
+.post-content .pm-card { max-width: none; }
+/* No single word left alone on the last line */
+.page-header h1,
+.post-title,
+.post-description { text-wrap: balance; }
+
 /* ---- Base --------------------------------------------------------------- */
 body {
   font-family: var(--font-family);
@@ -125,6 +171,10 @@ h1, h2, h3, h4, h5, h6 {
 .nav,
 .header-nav {
   line-height: 44px;
+}
+.header-nav {
+  max-width: calc(var(--nav-width) + var(--edge) * 2);
+  padding: 0 var(--edge);
 }
 
 .logo a {
@@ -214,10 +264,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 .search-open .search-panel { visibility: visible; clip-path: inset(0); transition-delay: 0s; }
 .search-inner {
-  max-width: calc(var(--nav-width) + var(--gap) * 2);
+  max-width: calc(var(--nav-width) + var(--edge) * 2);
   min-height: 340px;
   margin: auto;
-  padding: 32px var(--gap) 64px;
+  padding: 32px var(--edge) 64px;
   opacity: 0;
   transform: translateY(-6px);
   transition: opacity 0.2s ease, transform 0.32s ease;
@@ -293,14 +343,14 @@ h1, h2, h3, h4, h5, h6 {
 @media (max-width: 768px) {
   .header-nav { justify-content: flex-start; }
   .header-nav .logo { margin-inline-end: auto; }
-  .header #menu-trigger { order: 1; margin-inline-start: 0; }
+  .header #menu-trigger { order: 1; margin-inline: 0; }
   .search-toggle { width: 44px; margin: 0; }
   .search-toggle .search-icon { width: 19px; height: 19px; }
 
   .search-open { overflow: hidden; }                    /* not on body: that would unstick the header */
   .search-panel { top: 0; height: 100vh; height: 100dvh; max-height: none; }
   .search-inner { min-height: 0; padding: 54px 36px 40px; }
-  .search-close { position: absolute; top: 0; inset-inline-end: 12px; display: flex; padding: 12px; color: var(--apple-nav-link); }
+  .search-close { position: absolute; top: 0; inset-inline-end: 4px; display: flex; padding: 12px; color: var(--apple-nav-link); }
   /* Field and cross stay put while a long result list scrolls under them */
   .search-form {
     position: sticky;
@@ -424,22 +474,23 @@ body:has(.main .profile) .main {
 .buttons .button:not(:first-child):hover { background: var(--apple-link); color: #ffffff; }
 
 /* ---- Articles: width and rhythm (kept from the previous lexend.css) ---- */
-.post-single .post-content {
-  max-width: 70ch;
-  margin: 0 auto;
-  padding-top: 0.5rem;
-  font-size: 19px;
-  line-height: 1.58;
-  letter-spacing: -0.012em;
-}
+.post-single .post-content { padding-top: 0.5rem; }
 
 .post-single .post-content p { margin: 0 0 1.3em; }
 
 .page-header h1,
 .post-title {
-  font-size: clamp(32px, 5vw, 48px);
-  line-height: 1.08;
-  letter-spacing: -0.025em;
+  font-size: 48px;
+  line-height: 1.08349;
+  letter-spacing: -0.003em;
+}
+@media (max-width: 1068px) {
+  .page-header h1,
+  .post-title { font-size: 40px; line-height: 1.1; letter-spacing: 0; }
+}
+@media (max-width: 734px) {
+  .page-header h1,
+  .post-title { font-size: 32px; line-height: 1.125; letter-spacing: 0.004em; }
 }
 
 .post-single .post-content h1 {
@@ -680,7 +731,7 @@ body:has(.main .profile) .main {
   max-width: none;
   width: 100%;
   margin: 0;
-  padding: 12px max(22px, calc((100% - 980px) / 2)) env(safe-area-inset-bottom);
+  padding: 12px max(var(--edge), calc((100% - var(--nav-width)) / 2)) env(safe-area-inset-bottom);
   font-size: 12px;
   line-height: 16px;
   letter-spacing: -0.01em;
@@ -728,7 +779,6 @@ body:has(.main .profile) .main {
   }
 }
 @media (max-width: 833px) {
-  .footer { padding-inline: 16px; }
   .footer-inner {
     grid-template: "languages" "copyright" "links" / 1fr;
     row-gap: 8px;
@@ -740,8 +790,6 @@ body:has(.main .profile) .main {
 
 /* ---- Small screens ------------------------------------------------------- */
 @media (max-width: 768px) {
-  .post-single .post-content { font-size: 17px; }
-
   /* Hero scales with the visible screen height so it fits on short phones */
   .main .profile { padding: clamp(8px, 3svh, 32px) 0; }
   .profile img {
