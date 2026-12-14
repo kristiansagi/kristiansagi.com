@@ -16,10 +16,10 @@
 {{- $json := $index | jsonify (dict "noHTMLEscape" true) | resources.FromString "assets/search-index.json" | fingerprint }}
 <div id="search-panel" class="search-panel" role="search" data-index="{{ $json.RelPermalink }}" inert>
     <div class="search-inner">
-        <button type="button" class="search-close" aria-label="Close search">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"></path></svg>
-        </button>
         <form class="search-form">
+            <button type="button" class="search-close" aria-label="Close search">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"></path></svg>
+            </button>
             {{ partial "search_icon.html" . }}
             <input id="search-input" type="text" inputmode="search" enterkeyhint="search" placeholder="Search {{ (urls.Parse site.Params.productionURL).Host }}" aria-label="Search {{ (urls.Parse site.Params.productionURL).Host }}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
             <button type="button" class="search-clear" aria-label="Clear search" hidden>
