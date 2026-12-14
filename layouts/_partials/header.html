@@ -107,5 +107,10 @@
             </li>
             {{- end }}
         </ul>
+        <button type="button" id="search-toggle" class="search-toggle" aria-label="Search" aria-expanded="false" aria-controls="search-panel">
+            {{- partial "search_icon.html" . -}}
+        </button>
     </nav>
+    {{- partialCached "search.html" . }}
 </header>
+<div class="search-curtain" aria-hidden="true"></div>

@@ -135,6 +135,36 @@ url = "https://x.com/kristiansagi"
 #    url = "/contact/"
 #    weight = 50
 
-# Footer: copyright · Contact (apple.com-style quiet footer link)
-[params.footer]
-  text = "[Contact](/contact/) · [Media](/media/) · [Eesti keeles](/et/)"
+  # Footer links (layouts/_partials/footer.html); English | Eesti is added there
+  [[menu.footer]]
+    name = "Contact"
+    url = "/contact/"
+    weight = 10
+  [[menu.footer]]
+    name = "Media"
+    url = "/media/"
+    weight = 20
+
+  # Quick links in the search panel (layouts/_partials/search.html)
+  [[menu.quicklinks]]
+    name = "Track Record"
+    url = "/work/"
+    weight = 10
+  [[menu.quicklinks]]
+    name = "What I Believe"
+    url = "/values/"
+    weight = 20
+  [[menu.quicklinks]]
+    name = "Perspectives"
+    url = "/blog/"
+    weight = 30
+  [[menu.quicklinks]]
+    name = "Résumé"
+    url = "/kristian-sagi-resume.pdf"
+    weight = 40
+    [menu.quicklinks.params]
+      download = "Kristian-Sagi-Resume.pdf"
+  [[menu.quicklinks]]
+    name = "Contact"
+    url = "/contact/"
+    weight = 50

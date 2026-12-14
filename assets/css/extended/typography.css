@@ -39,8 +39,11 @@
   --apple-nav-bg: rgba(255, 255, 255, 0.8);
   --apple-nav-link: rgba(0, 0, 0, 0.8);
   --apple-footer-text: rgba(0, 0, 0, 0.56);
-  --apple-footer-link: rgba(0, 0, 0, 0.8);
+  --apple-footer-link: rgba(0, 0, 0, 0.72);
+  --apple-footer-pipe: rgba(0, 0, 0, 0.48);
   --apple-hairline: #d2d2d7;
+  --apple-panel: #fafafc;
+  --apple-curtain: rgba(232, 232, 237, 0.4);
 
   /* PaperMod variables */
   --header-height: 44px;
@@ -65,7 +68,10 @@
   --apple-nav-link: rgba(255, 255, 255, 0.8);
   --apple-footer-text: rgba(255, 255, 255, 0.56);
   --apple-footer-link: rgba(255, 255, 255, 0.8);
+  --apple-footer-pipe: rgba(255, 255, 255, 0.48);
   --apple-hairline: #424245;
+  --apple-panel: #161617;
+  --apple-curtain: rgba(0, 0, 0, 0.4);
 
   --theme: var(--apple-bg);
   --entry: #1d1d1f;
@@ -174,6 +180,136 @@ h1, h2, h3, h4, h5, h6 {
   }
   .header ul.menu li a:has(.active) { color: var(--apple-subtle); }
   #menu-trigger { color: var(--apple-nav-link); font-size: 24px; }
+}
+
+/* ---- Search -------------------------------------------------------------- */
+/* apple.com search: magnifier at the end of the nav; the panel drops down under
+   it and the page behind blurs. On phones the panel fills the screen. */
+.header-nav .menu { margin-inline: auto 0; }
+.search-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: var(--header-height);
+  margin-inline-end: -8px;
+  color: var(--apple-nav-link);
+}
+.search-toggle:hover { color: var(--apple-text); }
+.search-toggle .search-icon { width: 16px; height: 16px; }
+
+.search-panel {
+  position: absolute;
+  top: 100%;
+  inset-inline: 0;
+  max-height: calc(100vh - var(--header-height));
+  max-height: calc(100dvh - var(--header-height));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--apple-panel);
+  color: var(--apple-text);
+  visibility: hidden;
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 0.32s cubic-bezier(0.4, 0, 0.6, 1), visibility 0s 0.32s;
+}
+.search-open .search-panel { visibility: visible; clip-path: inset(0); transition-delay: 0s; }
+.search-inner {
+  max-width: calc(var(--nav-width) + var(--gap) * 2);
+  min-height: 340px;
+  margin: auto;
+  padding: 32px var(--gap) 64px;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 0.2s ease, transform 0.32s ease;
+}
+.search-open .search-inner { opacity: 1; transform: none; transition-delay: 0.1s; }
+.search-open .header {
+  background: var(--apple-panel);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.search-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 99;
+  background: var(--apple-curtain);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.32s ease, visibility 0s 0.32s;
+}
+.search-open .search-curtain { opacity: 1; visibility: visible; transition-delay: 0s; }
+.search-open .top-link { visibility: hidden; }
+
+.search-close { display: none; }
+.search-form { display: flex; align-items: center; gap: 10px; color: var(--apple-subtle); }
+.search-form .search-icon { flex: none; width: 20px; height: 20px; }
+#search-input {
+  flex: 1;
+  min-width: 0;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: none;
+  color: var(--apple-text);
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.009em;
+}
+#search-input::placeholder { color: var(--apple-subtle); opacity: 1; }
+.search-clear { display: flex; padding: 8px; margin-inline-end: -8px; color: var(--apple-subtle); }
+.search-clear[hidden] { display: none; }
+
+.search-heading { margin: 32px 0 8px; font-size: 12px; line-height: 16px; color: var(--apple-subtle); overflow-wrap: anywhere; }
+.search-list { margin: 0; padding: 0; list-style: none; }
+.header .search-list a {
+  position: relative;
+  display: block;
+  margin-inline: -8px;
+  padding: 6px 8px 6px 30px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: -0.01em;
+  color: var(--apple-text);
+}
+.header .search-list a::before { content: "→"; position: absolute; inset-inline-start: 8px; font-weight: 400; color: var(--apple-subtle); }
+.header .search-list a:hover,
+.header .search-list a:focus-visible { background: rgba(128, 128, 136, 0.14); outline: none; }
+.search-snippet {
+  display: block;
+  overflow: hidden;
+  max-width: 720px;
+  font-weight: 400;
+  color: var(--apple-subtle);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .header-nav { justify-content: flex-start; }
+  .header-nav .logo { margin-inline-end: auto; }
+  .header #menu-trigger { order: 1; margin-inline-start: 0; }
+  .search-toggle { width: 44px; margin: 0; }
+  .search-toggle .search-icon { width: 19px; height: 19px; }
+
+  .search-open { overflow: hidden; }                    /* not on body: that would unstick the header */
+  .search-panel { top: 0; height: 100vh; height: 100dvh; max-height: none; }
+  .search-inner { min-height: 0; padding: 54px 36px 40px; }
+  .search-close { position: absolute; top: 0; inset-inline-end: 12px; display: flex; padding: 12px; color: var(--apple-nav-link); }
+  .search-form { gap: 12px; }
+  .search-form .search-icon { width: 24px; height: 24px; }
+  #search-input { font-size: 28px; }
+  .search-heading { margin: 40px 0 8px; font-size: 17px; line-height: 21px; }
+  .header .search-list a { padding: 8px 8px 8px 36px; font-size: 17px; line-height: 24px; }
+  .search-snippet { font-size: 14px; line-height: 20px; white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .search-panel, .search-inner, .search-curtain { transition: none !important; }
 }
 
 /* ---- Home hero (profile mode) ------------------------------------------- */
@@ -525,21 +661,73 @@ body:has(.main .profile) .main {
 .entry-footer { font-size: 12px; }
 
 /* ---- Footer -------------------------------------------------------------- */
-/* apple.com footer: full-width light-grey band, 12px text at 56% opacity */
+/* apple.com footer: full-width light-grey band, hairline, 12px text. Same three
+   layouts and breakpoints as Apple's:
+     1024px and up   copyright  links                 languages
+     834-1023px      copyright                        languages
+                     links
+     up to 833px     languages / copyright / links, all on the left */
 .footer {
   max-width: none;
   width: 100%;
   margin: 0;
-  padding: 17px max(22px, calc((100% - 980px) / 2));
+  padding: 12px max(22px, calc((100% - 980px) / 2)) env(safe-area-inset-bottom);
   font-size: 12px;
-  line-height: 1.33;
+  line-height: 16px;
   letter-spacing: -0.01em;
   color: var(--apple-footer-text);
   background: var(--apple-surface);
   border-top: none;
+  text-align: start;
 }
-.footer a { color: var(--apple-footer-link); text-decoration: none; border-bottom: none; }
+.footer-inner {
+  display: grid;
+  grid-template: "copyright links languages" / auto 1fr auto;
+  column-gap: 30px;
+  padding: 18px 0 19px;
+  border-top: 1px solid var(--apple-hairline);
+}
+.footer .footer-copyright { grid-area: copyright; margin: 0; white-space: normal; }
+.footer-links { grid-area: links; }
+.footer-languages { grid-area: languages; }
+.footer-list { display: flex; flex-wrap: wrap; column-gap: 18px; margin: 0; padding: 0; list-style: none; }
+.footer-list li { position: relative; }
+.footer-list li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  inset-inline-end: -9px;
+  width: 1px;
+  height: 10px;
+  background: var(--apple-footer-pipe);
+}
+/* 24px tall tap target around the 16px line */
+.footer a {
+  display: block;
+  margin-block: -4px;
+  padding-block: 4px;
+  color: var(--apple-footer-link);
+  text-decoration: none;
+  border-bottom: none;
+}
 .footer a:hover { text-decoration: underline; }
+
+@media (max-width: 1023px) {
+  .footer-inner {
+    grid-template: "copyright languages" "links links" / 1fr auto;
+    row-gap: 4px;
+  }
+}
+@media (max-width: 833px) {
+  .footer { padding-inline: 16px; }
+  .footer-inner {
+    grid-template: "languages" "copyright" "links" / 1fr;
+    row-gap: 8px;
+    padding: 17px 0;
+  }
+  .footer-languages { margin-bottom: 9px; }
+  .footer-list { row-gap: 8px; }
+}
 
 /* ---- Small screens ------------------------------------------------------- */
 @media (max-width: 768px) {
@@ -570,12 +758,6 @@ body:has(.main .profile) .main {
   }
   .buttons .button { font-size: 16px; margin: 0; }
   .buttons .button:first-child { padding: 10px 18px; }
-
-  .footer {
-    font-size: 11px;
-    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
-    line-height: 1.5;
-  }
 }
 
 /* Short desktop/laptop windows */
@@ -595,7 +777,6 @@ body:has(.main .profile) .main {
   .buttons { margin-top: 8px; }
   .buttons .button { font-size: 15px; }
   .buttons .button:first-child { padding: 8px 16px; }
-  .footer { padding-top: 8px; padding-bottom: calc(8px + env(safe-area-inset-bottom)); }
 }
 
 /* ---- Perspectives: Start here / More essays / Personal ------------------- */

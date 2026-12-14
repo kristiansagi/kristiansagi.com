@@ -1,19 +1,27 @@
+{{- /* Site override, apple.com-style: hairline, then copyright | links ... languages.
+       Links: [[menu.footer]] in hugo.toml. English opens the home page,
+       Eesti the Estonian media page; pageLang in front matter marks the current one. */ -}}
 {{- if not (.Param "hideFooter") }}
+{{- $lang := .Params.pageLang | default "en" }}
 <footer class="footer">
-    {{- if not site.Params.footer.hideCopyright }}
-        {{- if site.Copyright }}
-        <span>{{ site.Copyright | markdownify }}</span>
-        {{- else }}
-        <span>&copy; {{ now.Year }} <a href="{{ "" | absLangURL }}">{{ site.Title }}</a></span>
+    <div class="footer-inner">
+        <span class="footer-copyright">Copyright &copy; {{ now.Year }} {{ site.Title }}. All rights reserved.</span>
+        {{- with site.Menus.footer }}
+        <nav class="footer-links" aria-label="Footer">
+            <ul class="footer-list">
+                {{- range . }}
+                <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+                {{- end }}
+            </ul>
+        </nav>
         {{- end }}
-    {{- end }}
-
-    {{- with site.Params.footer.text }}
-        {{- print " · "}}
-        {{ . | markdownify }}
-    {{- end }}
-
-    {{- /* Site override: "Powered by Hugo & PaperMod" credit removed (apple.com-style footer). PaperMod is credited in README.md. */ -}}
+        <nav class="footer-languages" aria-label="Language">
+            <ul class="footer-list">
+                <li><a href="{{ "/" | relURL }}" lang="en" hreflang="en"{{ if eq $lang "en" }} aria-current="true"{{ end }}>English</a></li>
+                <li><a href="{{ "/et/" | relURL }}" lang="et" hreflang="et"{{ if eq $lang "et" }} aria-current="true"{{ end }}>Eesti</a></li>
+            </ul>
+        </nav>
+    </div>
 </footer>
 {{- end }}
 
