@@ -84,23 +84,18 @@
 }
 
 /* ---- Page widths --------------------------------------------------------- */
-/* Measured on apple.com: text pages like /legal/…/giftcards/, essays like a
-   newsroom article. Widths step at two points, they don't stretch:
-                  page     pages          essays         h1
-     1069px up    980      817, 17/25     653, 19/27     48/52
-     735-1068px   692      577, 17/25     577, 17/25     40/44
-     up to 734px  87.5%    87.5%, 17/25   87.5%, 17/25   32/36
-   Nav and footer are up to 980px wide, 22px from the edge (16px up to 833px). */
+/* Measured on apple.com (/legal/…/giftcards/). One text column for the whole
+   site, home and essays included. It steps at two points, it doesn't stretch:
+                  page     text     h1
+     1069px up    980      817      48/52
+     735-1068px   692      577      40/44
+     up to 734px  87.5%    87.5%    32/36
+   Text is 17/25 throughout. Nav and footer are up to 980px wide, 22px from the
+   edge (16px up to 833px). */
 :root {
   --text-width: 817px;
-  --text-size: 17px;
-  --text-line: 1.47059;
-  --text-spacing: -0.022em;
   --nav-width: 980px;
   --edge: 22px;
-}
-@media (min-width: 1069px) {
-  .essay { --text-width: 653px; --text-size: 19px; --text-line: 1.42108; --text-spacing: 0.012em; }
 }
 @media (max-width: 1068px) {
   :root { --text-width: 577px; }
@@ -118,9 +113,9 @@
 }
 .main > .post-content,
 .post-single .post-content {
-  font-size: var(--text-size);
-  line-height: var(--text-line);
-  letter-spacing: var(--text-spacing);
+  font-size: 17px;
+  line-height: 1.47059;
+  letter-spacing: -0.022em;
 }
 /* The contact form lines up with the text around it */
 .post-content .pm-card { max-width: none; }
@@ -1003,24 +998,25 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
   padding: 40px 0 0;
 }
 
-.profile--apple .kp-column { width: calc(100% - 48px); max-width: 692px; margin: 0 auto; text-align: center; }
+.profile--apple .kp-column { width: var(--text-width); margin: 0 auto; text-align: center; }
 
 .profile--apple .kp-text {
   font-family: var(--font-family);
   font-size: 17px;
-  line-height: 1.52947;
+  line-height: 1.47059;
   font-weight: 400;
-  letter-spacing: -0.021em;
+  letter-spacing: -0.022em;
   color: #333333;
   margin: 12px 0 0;
+  text-wrap: pretty;         /* no single word on the last line */
 }
 :root[data-theme="dark"] .profile--apple .kp-text { color: var(--apple-text); }
 
 .profile--apple .social-icons { margin-top: 24px; padding: 0; justify-content: center; text-align: center; }
 
 /* Buttons: apple.com pills (44px tall, 17/20px text, 17px apart), all as wide as
-   the longest label needs. Their size never changes, only the number per row:
-   4, then 2 + 2, then one under another. */
+   the longest label needs. 4 per row, then 2 + 2, then one under another.
+   On medium screens they are 132px, so the row is exactly as wide as the text. */
 .profile--apple .buttons {
   display: grid;
   grid-template-columns: repeat(4, 148px);
@@ -1039,8 +1035,11 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
   line-height: 20px;
   white-space: nowrap;
 }
+@media (max-width: 1068px) {
+  .profile--apple .buttons { grid-template-columns: repeat(4, 132px); gap: 16px; }
+}
 @media (max-width: 734px) {
-  .profile--apple .buttons { grid-template-columns: repeat(2, 148px); }
+  .profile--apple .buttons { grid-template-columns: repeat(2, 148px); gap: 17px; }
 }
 @media (max-width: 480px) {
   .profile--apple .buttons { grid-template-columns: 148px; gap: 14px; }
