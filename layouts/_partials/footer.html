@@ -1,8 +1,8 @@
 {{- /* Site override, apple.com-style: hairline, then copyright | links ... languages.
-       Links: [[menu.footer]] in hugo.toml. Languages: pageLang / alternates in front matter. */ -}}
+       Links: [[menu.footer]] in hugo.toml. English opens the home page,
+       Eesti the Estonian media page; pageLang in front matter marks the current one. */ -}}
 {{- if not (.Param "hideFooter") }}
 {{- $lang := .Params.pageLang | default "en" }}
-{{- $alt := .Params.alternates | default dict }}
 <footer class="footer">
     <div class="footer-inner">
         <span class="footer-copyright">Copyright &copy; {{ now.Year }} {{ site.Title }}. All rights reserved.</span>
@@ -17,8 +17,8 @@
         {{- end }}
         <nav class="footer-languages" aria-label="Language">
             <ul class="footer-list">
-                <li><a href="{{ cond (eq $lang "en") .RelPermalink ($alt.en | default "/") }}" lang="en" hreflang="en"{{ if eq $lang "en" }} aria-current="true"{{ end }}>English</a></li>
-                <li><a href="{{ cond (eq $lang "et") .RelPermalink ($alt.et | default "/et/") }}" lang="et" hreflang="et"{{ if eq $lang "et" }} aria-current="true"{{ end }}>Eesti</a></li>
+                <li><a href="{{ "/" | relURL }}" lang="en" hreflang="en"{{ if eq $lang "en" }} aria-current="true"{{ end }}>English</a></li>
+                <li><a href="{{ "/et/" | relURL }}" lang="et" hreflang="et"{{ if eq $lang "et" }} aria-current="true"{{ end }}>Eesti</a></li>
             </ul>
         </nav>
     </div>

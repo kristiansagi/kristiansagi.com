@@ -25,8 +25,8 @@
     <main class="main">
         {{- block "main" . }}{{ end }}
     </main>
-    {{- /* Site override: not cached, the English | Eesti links differ per page */}}
-    {{ partial "footer.html" . -}}
+    {{- /* Site override: pageLang added to the cache key, the footer marks the current language */}}
+    {{ partialCached "footer.html" . .Layout .Kind (.Param "hideFooter") (.Param "ShowCodeCopyButtons") .Params.pageLang -}}
 </body>
 
 </html>
