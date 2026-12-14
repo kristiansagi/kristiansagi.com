@@ -135,6 +135,12 @@ url = "https://x.com/kristiansagi"
 #    url = "/contact/"
 #    weight = 50
 
-# Footer: copyright · Contact (apple.com-style quiet footer link)
-[params.footer]
-  text = "[Contact](/contact/) · [Media](/media/) · [Eesti keeles](/et/)"
+  # Footer links (layouts/_partials/footer.html); English | Eesti is added there
+  [[menu.footer]]
+    name = "Contact"
+    url = "/contact/"
+    weight = 10
+  [[menu.footer]]
+    name = "Media"
+    url = "/media/"
+    weight = 20
