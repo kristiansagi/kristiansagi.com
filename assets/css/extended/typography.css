@@ -1017,7 +1017,34 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
 :root[data-theme="dark"] .profile--apple .kp-text { color: var(--apple-text); }
 
 .profile--apple .social-icons { margin-top: 24px; padding: 0; justify-content: center; text-align: center; }
-.profile--apple .buttons { width: 100%; max-width: none; justify-content: center; margin-top: 24px; }
+
+/* Buttons: apple.com pills (44px tall, 17/20px text, 17px apart), all as wide as
+   the longest label needs. Their size never changes, only the number per row:
+   4, then 2 + 2, then one under another. */
+.profile--apple .buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 148px);
+  justify-content: center;
+  gap: 17px;
+  max-width: none;
+  margin-top: 28px;
+}
+.profile--apple .buttons .button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0;
+  font-size: 17px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+@media (max-width: 734px) {
+  .profile--apple .buttons { grid-template-columns: repeat(2, 148px); }
+}
+@media (max-width: 480px) {
+  .profile--apple .buttons { grid-template-columns: 148px; gap: 14px; }
+}
 
 /* Dark theme on the home page: only the header and footer go dark; the
    content between them stays white (light palette scoped to .main, with a
