@@ -1,8 +1,8 @@
 {{- /*
   Home page in the layout of apple.com/leadership/<name>/:
   a full-width light band with the name and title on the left and the photo
-  sitting on the band's bottom edge, then the text in a column below.
-  Below 735px the name and title move under the band, as on apple.com.
+  sitting on the band's bottom edge, then the text in two columns with the
+  social icons after it, and the buttons centred below. Below 735px the name and title move under the band, as on apple.com.
 */ -}}
 <div class="profile profile--apple">
     {{- with site.Params.profileMode }}
@@ -21,15 +21,20 @@
     </section>
 
     <div class="kp-container kp-body">
-        <div class="kp-column">
-            {{- with .notice }}
-            {{- range split . "\n\n" }}
-            <p class="kp-text">{{ . | markdownify }}</p>
-            {{- end }}
-            {{- end }}
-
-            {{- partial "social_icons.html" -}}
-            {{- with .buttons }}
+        <div class="kp-columns">
+            <div class="kp-column">
+                {{- range split .notice "\n\n" }}
+                <p class="kp-text">{{ . | markdownify }}</p>
+                {{- end }}
+            </div>
+            <div class="kp-column">
+                {{- range split .noticeRight "\n\n" }}
+                <p class="kp-text">{{ . | markdownify }}</p>
+                {{- end }}
+                {{- partial "social_icons.html" -}}
+            </div>
+        </div>
+        {{- with .buttons }}
             <div class="buttons">
                 {{- range . }}
                 <a class="button" href="{{ trim .url " " }}" rel="noopener" title="{{ .name }}"
@@ -48,8 +53,7 @@
                 </a>
                 {{- end }}
             </div>
-            {{- end }}
-        </div>
+        {{- end }}
     </div>
     {{- end }}
 </div>

@@ -83,6 +83,47 @@
   --border: #424245;
 }
 
+/* ---- Page widths --------------------------------------------------------- */
+/* Measured on apple.com (/legal/…/giftcards/). One text column for the whole
+   site, essays included; only the home page has two columns. It steps at two points, it doesn't stretch:
+                  page     text     h1
+     1069px up    980      817      48/52
+     735-1068px   692      577      40/44
+     up to 734px  87.5%    87.5%    32/36
+   Text is 17/25 throughout. Nav and footer are up to 980px wide, 22px from the
+   edge (16px up to 833px). */
+:root {
+  --text-width: 817px;
+  --nav-width: 980px;
+  --edge: 22px;
+}
+@media (max-width: 1068px) {
+  :root { --text-width: 577px; }
+}
+@media (max-width: 833px) {
+  :root { --edge: 16px; }
+}
+@media (max-width: 734px) {
+  :root { --text-width: 87.5%; }
+}
+.main {
+  width: var(--text-width);
+  max-width: none;
+  padding: 24px 0;
+}
+.main > .post-content,
+.post-single .post-content {
+  font-size: 17px;
+  line-height: 1.47059;
+  letter-spacing: -0.022em;
+}
+/* The contact form lines up with the text around it */
+.post-content .pm-card { max-width: none; }
+/* No single word left alone on the last line */
+.page-header h1,
+.post-title,
+.post-description { text-wrap: balance; }
+
 /* ---- Base --------------------------------------------------------------- */
 body {
   font-family: var(--font-family);
@@ -125,6 +166,10 @@ h1, h2, h3, h4, h5, h6 {
 .nav,
 .header-nav {
   line-height: 44px;
+}
+.header-nav {
+  max-width: calc(var(--nav-width) + var(--edge) * 2);
+  padding: 0 var(--edge);
 }
 
 .logo a {
@@ -214,10 +259,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 .search-open .search-panel { visibility: visible; clip-path: inset(0); transition-delay: 0s; }
 .search-inner {
-  max-width: calc(var(--nav-width) + var(--gap) * 2);
+  max-width: calc(var(--nav-width) + var(--edge) * 2);
   min-height: 340px;
   margin: auto;
-  padding: 32px var(--gap) 64px;
+  padding: 32px var(--edge) 64px;
   opacity: 0;
   transform: translateY(-6px);
   transition: opacity 0.2s ease, transform 0.32s ease;
@@ -293,14 +338,14 @@ h1, h2, h3, h4, h5, h6 {
 @media (max-width: 768px) {
   .header-nav { justify-content: flex-start; }
   .header-nav .logo { margin-inline-end: auto; }
-  .header #menu-trigger { order: 1; margin-inline-start: 0; }
+  .header #menu-trigger { order: 1; margin-inline: 0; }
   .search-toggle { width: 44px; margin: 0; }
   .search-toggle .search-icon { width: 19px; height: 19px; }
 
   .search-open { overflow: hidden; }                    /* not on body: that would unstick the header */
   .search-panel { top: 0; height: 100vh; height: 100dvh; max-height: none; }
   .search-inner { min-height: 0; padding: 54px 36px 40px; }
-  .search-close { position: absolute; top: 0; inset-inline-end: 12px; display: flex; padding: 12px; color: var(--apple-nav-link); }
+  .search-close { position: absolute; top: 0; inset-inline-end: 4px; display: flex; padding: 12px; color: var(--apple-nav-link); }
   /* Field and cross stay put while a long result list scrolls under them */
   .search-form {
     position: sticky;
@@ -424,22 +469,23 @@ body:has(.main .profile) .main {
 .buttons .button:not(:first-child):hover { background: var(--apple-link); color: #ffffff; }
 
 /* ---- Articles: width and rhythm (kept from the previous lexend.css) ---- */
-.post-single .post-content {
-  max-width: 70ch;
-  margin: 0 auto;
-  padding-top: 0.5rem;
-  font-size: 19px;
-  line-height: 1.58;
-  letter-spacing: -0.012em;
-}
+.post-single .post-content { padding-top: 0.5rem; }
 
 .post-single .post-content p { margin: 0 0 1.3em; }
 
 .page-header h1,
 .post-title {
-  font-size: clamp(32px, 5vw, 48px);
-  line-height: 1.08;
-  letter-spacing: -0.025em;
+  font-size: 48px;
+  line-height: 1.08349;
+  letter-spacing: -0.003em;
+}
+@media (max-width: 1068px) {
+  .page-header h1,
+  .post-title { font-size: 40px; line-height: 1.1; letter-spacing: 0; }
+}
+@media (max-width: 734px) {
+  .page-header h1,
+  .post-title { font-size: 32px; line-height: 1.125; letter-spacing: 0.004em; }
 }
 
 .post-single .post-content h1 {
@@ -680,7 +726,7 @@ body:has(.main .profile) .main {
   max-width: none;
   width: 100%;
   margin: 0;
-  padding: 12px max(22px, calc((100% - 980px) / 2)) env(safe-area-inset-bottom);
+  padding: 12px max(var(--edge), calc((100% - var(--nav-width)) / 2)) env(safe-area-inset-bottom);
   font-size: 12px;
   line-height: 16px;
   letter-spacing: -0.01em;
@@ -728,7 +774,6 @@ body:has(.main .profile) .main {
   }
 }
 @media (max-width: 833px) {
-  .footer { padding-inline: 16px; }
   .footer-inner {
     grid-template: "languages" "copyright" "links" / 1fr;
     row-gap: 8px;
@@ -740,8 +785,6 @@ body:has(.main .profile) .main {
 
 /* ---- Small screens ------------------------------------------------------- */
 @media (max-width: 768px) {
-  .post-single .post-content { font-size: 17px; }
-
   /* Hero scales with the visible screen height so it fits on short phones */
   .main .profile { padding: clamp(8px, 3svh, 32px) 0; }
   .profile img {
@@ -871,8 +914,7 @@ body:has(.main .profile) .main {
    #eaeaea -> #fafafa, name SF Pro Display 40/34/28 px weight 500, title SF Pro
    Display 32/28/24 px weight 300, text SF Pro Text 17/26 px, colour #333.
    The photo is a cut-out (background removed), so it sits straight on
-   Apple's band gradient with sharp shoulders. Unlike Apple, the name + photo
-   pair, the text, icons and buttons are all centred on the page. */
+   Apple's band gradient with sharp shoulders. */
 body:has(.main .profile--apple) .main { justify-content: flex-start; }
 
 .main .profile.profile--apple {
@@ -948,28 +990,60 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
   transform: none;          /* PaperMod scales .profile img to 0.85 on phones */
 }
 
-.profile--apple .kp-container.kp-body {
-  width: 100vw;
-  max-width: none;
-  margin-left: calc(50% - 50vw);
-  padding: 40px 0 0;
-}
+.profile--apple .kp-body { padding: 52px 0 0; }
 
-.profile--apple .kp-column { width: calc(100% - 48px); max-width: 692px; margin: 0 auto; text-align: center; }
+/* Two text columns, each 5/12 of the page with 1/12 between them, starting at
+   the same left edge as the name (apple.com/leadership/craig-federighi/) */
+.profile--apple .kp-columns {
+  display: grid;
+  grid-template-columns: repeat(2, 41.6667%);
+  column-gap: 8.3333%;
+  text-align: left;
+}
 
 .profile--apple .kp-text {
   font-family: var(--font-family);
   font-size: 17px;
-  line-height: 1.52947;
+  line-height: 1.47059;
   font-weight: 400;
-  letter-spacing: -0.021em;
+  letter-spacing: -0.022em;
   color: #333333;
   margin: 12px 0 0;
+  text-wrap: pretty;         /* no single word on the last line */
 }
 :root[data-theme="dark"] .profile--apple .kp-text { color: var(--apple-text); }
 
-.profile--apple .social-icons { margin-top: 24px; padding: 0; justify-content: center; text-align: center; }
-.profile--apple .buttons { width: 100%; max-width: none; justify-content: center; margin-top: 24px; }
+.profile--apple .social-icons { display: flex; gap: 20px; justify-content: flex-start; margin-top: 20px; padding: 0; }
+.profile--apple .social-icons a { display: block; margin: -9px; padding: 9px; }   /* 44px tap target */
+.profile--apple .social-icons svg { display: block; margin: 0; }
+
+/* Buttons: apple.com pills (44px tall, 17/20px text, 17px apart), all as wide as
+   the longest label needs. Their size never changes, only the number per row:
+   4, then 2 + 2, then one under another. Always centred on the page. */
+.profile--apple .buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 148px);
+  justify-content: center;
+  gap: 17px;
+  max-width: none;
+  margin-top: 48px;
+}
+.profile--apple .buttons .button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0;
+  font-size: 17px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+@media (max-width: 734px) {
+  .profile--apple .buttons { grid-template-columns: repeat(2, 148px); margin-top: 40px; }
+}
+@media (max-width: 480px) {
+  .profile--apple .buttons { grid-template-columns: 148px; gap: 14px; }
+}
 
 /* Dark theme on the home page: only the header and footer go dark; the
    content between them stays white (light palette scoped to .main, with a
@@ -1004,7 +1078,7 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
   .profile--apple .kp-name { font-size: 34px; line-height: 1.08824; letter-spacing: 0.01em; }
   .profile--apple .kp-title { font-size: 28px; line-height: 1.10722; letter-spacing: 0.012em; }
   .profile--apple .kp-photo { width: 362px; height: auto; }
-  .profile--apple .kp-body { padding: 36px 0 0; }
+  .profile--apple .kp-body { padding: 48px 0 0; }
 }
 
 /* small: <=734px — name and title move below the band, photo centred */
@@ -1035,14 +1109,13 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
     order: 2;
     width: 87.5%;
     margin: 0 auto;
-    text-align: center;
     padding-top: 40px;
   }
   .profile--apple .kp-name { font-size: 28px; line-height: 1.10722; letter-spacing: 0.012em; margin-bottom: 11px; }
   .profile--apple .kp-title { font-size: 24px; line-height: 1.16667; letter-spacing: 0.015em; color: #333333; }
   :root[data-theme="dark"] .profile--apple .kp-name,
   :root[data-theme="dark"] .profile--apple .kp-title { color: var(--apple-text); }
-  .profile--apple .kp-container.kp-body { width: 87.5vw; margin-left: calc(50% - 43.75vw); padding: 15px 0 0; }
-  .profile--apple .kp-column { width: 100%; }
+  .profile--apple .kp-body { padding: 15px 0 0; }
+  .profile--apple .kp-columns { grid-template-columns: 100%; }
 }
 
