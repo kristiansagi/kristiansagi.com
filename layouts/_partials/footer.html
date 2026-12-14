@@ -7,7 +7,7 @@
     <div class="footer-inner">
         <span class="footer-copyright">Copyright &copy; {{ now.Year }} {{ site.Title }}. All rights reserved.</span>
         {{- with site.Menus.footer }}
-        <nav aria-label="Footer">
+        <nav class="footer-links" aria-label="Footer">
             <ul class="footer-list">
                 {{- range . }}
                 <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>

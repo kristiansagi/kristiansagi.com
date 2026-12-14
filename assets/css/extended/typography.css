@@ -39,7 +39,8 @@
   --apple-nav-bg: rgba(255, 255, 255, 0.8);
   --apple-nav-link: rgba(0, 0, 0, 0.8);
   --apple-footer-text: rgba(0, 0, 0, 0.56);
-  --apple-footer-link: rgba(0, 0, 0, 0.8);
+  --apple-footer-link: rgba(0, 0, 0, 0.72);
+  --apple-footer-pipe: rgba(0, 0, 0, 0.48);
   --apple-hairline: #d2d2d7;
 
   /* PaperMod variables */
@@ -65,6 +66,7 @@
   --apple-nav-link: rgba(255, 255, 255, 0.8);
   --apple-footer-text: rgba(255, 255, 255, 0.56);
   --apple-footer-link: rgba(255, 255, 255, 0.8);
+  --apple-footer-pipe: rgba(255, 255, 255, 0.48);
   --apple-hairline: #424245;
 
   --theme: var(--apple-bg);
@@ -525,40 +527,73 @@ body:has(.main .profile) .main {
 .entry-footer { font-size: 12px; }
 
 /* ---- Footer -------------------------------------------------------------- */
-/* apple.com footer: full-width light-grey band, hairline, then one row:
-   copyright, links split by thin bars, languages on the right */
+/* apple.com footer: full-width light-grey band, hairline, 12px text. Same three
+   layouts and breakpoints as Apple's:
+     1024px and up   copyright  links                 languages
+     834-1023px      copyright                        languages
+                     links
+     up to 833px     languages / copyright / links, all on the left */
 .footer {
   max-width: none;
   width: 100%;
   margin: 0;
-  padding: 12px max(22px, calc((100% - 980px) / 2)) 0;
+  padding: 12px max(22px, calc((100% - 980px) / 2)) env(safe-area-inset-bottom);
   font-size: 12px;
-  line-height: 1.33;
+  line-height: 16px;
   letter-spacing: -0.01em;
   color: var(--apple-footer-text);
   background: var(--apple-surface);
   border-top: none;
-  text-align: left;
+  text-align: start;
 }
 .footer-inner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 8px 30px;
-  padding: 17px 0 21px;
+  display: grid;
+  grid-template: "copyright links languages" / auto 1fr auto;
+  column-gap: 30px;
+  padding: 18px 0 19px;
   border-top: 1px solid var(--apple-hairline);
 }
-.footer .footer-copyright { margin: 0; white-space: normal; }
-.footer-list { display: flex; flex-wrap: wrap; row-gap: 4px; margin: 0; padding: 0; list-style: none; }
-.footer-list li { line-height: 1.1; }
-.footer-list li + li {
-  margin-inline-start: 10px;
-  padding-inline-start: 10px;
-  border-inline-start: 1px solid var(--apple-hairline);
+.footer .footer-copyright { grid-area: copyright; margin: 0; white-space: normal; }
+.footer-links { grid-area: links; }
+.footer-languages { grid-area: languages; }
+.footer-list { display: flex; flex-wrap: wrap; column-gap: 18px; margin: 0; padding: 0; list-style: none; }
+.footer-list li { position: relative; }
+.footer-list li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  inset-inline-end: -9px;
+  width: 1px;
+  height: 10px;
+  background: var(--apple-footer-pipe);
 }
-.footer-languages { margin-inline-start: auto; }
-.footer a { color: var(--apple-footer-link); text-decoration: none; border-bottom: none; }
+/* 24px tall tap target around the 16px line */
+.footer a {
+  display: block;
+  margin-block: -4px;
+  padding-block: 4px;
+  color: var(--apple-footer-link);
+  text-decoration: none;
+  border-bottom: none;
+}
 .footer a:hover { text-decoration: underline; }
+
+@media (max-width: 1023px) {
+  .footer-inner {
+    grid-template: "copyright languages" "links links" / 1fr auto;
+    row-gap: 4px;
+  }
+}
+@media (max-width: 833px) {
+  .footer { padding-inline: 16px; }
+  .footer-inner {
+    grid-template: "languages" "copyright" "links" / 1fr;
+    row-gap: 8px;
+    padding: 17px 0;
+  }
+  .footer-languages { margin-bottom: 9px; }
+  .footer-list { row-gap: 8px; }
+}
 
 /* ---- Small screens ------------------------------------------------------- */
 @media (max-width: 768px) {
@@ -589,14 +624,6 @@ body:has(.main .profile) .main {
   }
   .buttons .button { font-size: 16px; margin: 0; }
   .buttons .button:first-child { padding: 10px 18px; }
-
-  .footer {
-    font-size: 11px;
-    padding: 10px 16px env(safe-area-inset-bottom);
-    line-height: 1.5;
-  }
-  .footer-inner { padding: 12px 0; gap: 6px 20px; }
-  .footer-copyright { flex-basis: 100%; }
 }
 
 /* Short desktop/laptop windows */
@@ -616,7 +643,6 @@ body:has(.main .profile) .main {
   .buttons { margin-top: 8px; }
   .buttons .button { font-size: 15px; }
   .buttons .button:first-child { padding: 8px 16px; }
-  .footer-inner { padding: 8px 0; gap: 4px 20px; }
 }
 
 /* ---- Perspectives: Start here / More essays / Personal ------------------- */
