@@ -301,10 +301,19 @@ h1, h2, h3, h4, h5, h6 {
   .search-panel { top: 0; height: 100vh; height: 100dvh; max-height: none; }
   .search-inner { min-height: 0; padding: 54px 36px 40px; }
   .search-close { position: absolute; top: 0; inset-inline-end: 12px; display: flex; padding: 12px; color: var(--apple-nav-link); }
-  .search-form { gap: 12px; }
+  /* Field and cross stay put while a long result list scrolls under them */
+  .search-form {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    gap: 12px;
+    margin: -54px -36px 0;
+    padding: 54px 36px 8px;
+    background: var(--apple-panel);
+  }
   .search-form .search-icon { width: 24px; height: 24px; }
   #search-input { font-size: 28px; }
-  .search-heading { margin: 40px 0 8px; font-size: 17px; line-height: 21px; }
+  .search-heading { margin: 32px 0 8px; font-size: 17px; line-height: 21px; }
   .header .search-list a { padding: 8px 8px 8px 36px; font-size: 17px; line-height: 24px; }
   .search-snippet { font-size: 14px; line-height: 20px; white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
 }
