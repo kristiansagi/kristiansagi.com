@@ -36,7 +36,7 @@ I advise a few technology companies on engineering organizations and product, an
 
 ### What's next
 
-I want to lead product companies where hardware and software come together, and where quality and craft matter. I'm open to senior technology leadership roles, from Director, Senior Director or VP of Engineering to CTO, and to CEO and management board roles. I'm based in Tallinn and open to relocation. If that sounds like your company, [get in touch](/contact/).
+I want to lead product companies where hardware and software come together, and where quality and craft matter. I'm open to senior technology leadership roles, from VP of Engineering to CTO and CEO. I'm based in Tallinn and open to relocation. If that sounds like your company, [get in touch](/contact/).
 
 ### What colleagues say
 
