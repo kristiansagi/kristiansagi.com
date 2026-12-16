@@ -8,7 +8,7 @@ seoDescription: "Track record of Kristian Sägi: former CEO of Entringo, Directo
 
 ## _Where I've worked and what we built._
 
-30 years in software, from engineer to CEO. Co-founded Playtech Mobile, where we grew to more than 100 people across engineering, QA, design and product, and to $120M a year in revenue. Co-founded Nevercode, where we created Codemagic, launched with Google at Flutter Live and now trusted by more than 150,000 developers. At Dynatrace, we grew the Tallinn R&D lab from 10 to more than 30 people and moved into our own 3,000 m² building.
+30 years in software, from engineer to CEO. Co-founded Playtech Mobile and grew it to more than 100 people across engineering, QA, design and product, and to $120M a year in revenue. Co-founded Nevercode and created Codemagic, launched with Google at Flutter Live and now trusted by more than 150,000 developers. Built Dynatrace's Tallinn R&D lab from 10 to more than 30 people and into its own 3,000 m² building.
 
 ---
 
