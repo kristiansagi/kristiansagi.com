@@ -12,11 +12,11 @@ alternates:
 
 ## _Technology Leader_
 
-I build products and the engineering organizations behind them, and I've done it from both sides: as a founder and as a leader inside listed companies. In 30 years I co-founded Playtech Mobile and grew it to more than 100 people and $120M a year in revenue, co-founded Codemagic, now trusted by more than 150,000 developers, built Dynatrace's R&D lab in Tallinn and, most recently, ran Entringo as CEO. Whatever the setting, I care about the same three things: the right product, a strong team and a business that works.
+I build products and the engineering organizations behind them, and I've done it from both sides: as a founder and as a leader inside listed companies. In 30 years I co-founded Playtech Mobile, where we grew to more than 100 people and $120M a year in revenue, co-founded Codemagic, now trusted by more than 150,000 developers, led Dynatrace's R&D lab in Tallinn and, most recently, was CEO of Entringo. Whatever the setting, I care about the same three things: the right product, a strong team and a business that works.
 
 ### Why hardware and software
 
-I studied engineering physics, and the products that interest me most are the ones you can hold: devices, sensors and machines where software meets the real world. They are harder to build, because a mistake in hardware can't be fixed with the next release, and that discipline makes the whole team better. As CEO of Entringo I led a company that builds parking, yard and traffic systems on its own software and hardware, and since 2016 I've mentored founders building their first prototypes at the Prototron Fund. That's where I want to build next.
+I studied engineering physics, and the products that interest me most are the ones you can hold: devices, sensors and machines where software meets the real world. They are harder to build, because a mistake in hardware can't be fixed with the next release, and that discipline makes the whole team better. At Entringo, where I was CEO, we built parking and truck-yard systems on our own software and hardware, used at Tallinn and Vilnius airports, and since 2016 I've mentored founders building their first prototypes at the Prototron Fund. That's where I want to build next.
 
 ### How I got here
 

@@ -8,16 +8,21 @@ seoDescription: "Track record of Kristian Sägi: former CEO of Entringo, Directo
 
 ## _Where I've worked and what we built._
 
-30 years in software, from engineer to CEO. Co-founded Playtech Mobile and grew it to more than 100 people across engineering, QA, design and product, and to $120M a year in revenue. Co-founded Nevercode and created Codemagic, launched with Google at Flutter Live and now trusted by more than 150,000 developers. Built Dynatrace's Tallinn R&D lab from 10 to more than 30 people and into its own 3,000 m² building.
+30 years in software, from engineer to CEO. Co-founded Playtech Mobile, where we grew to more than 100 people across engineering, QA, design and product, and to $120M a year in revenue. Co-founded Nevercode, where we created Codemagic, launched with Google at Flutter Live and now trusted by more than 150,000 developers. At Dynatrace, we grew the Tallinn R&D lab from 10 to more than 30 people and moved into our own 3,000 m² building.
 
 ---
 
 ### Entringo
 #### Chief Executive Officer · Apr–Nov 2026
 
-Entringo, part of Hansab Group, develops integrated systems for parking, vehicle access and traffic management. Its solutions combine number plate recognition, access control equipment, payment terminals and software, connecting physical infrastructure with the digital systems used to operate parking facilities and vehicle yards.
+Entringo, part of Hansab Group, designs, develops and produces parking and truck-yard systems in Estonia: ANPR cameras, barrier gates, payment terminals and displays, and the software that runs them. Its systems are live in 12 countries, including Tallinn and Vilnius airports, and the company is ISO 9001, 14001 and 27001 certified.
 
-As CEO, I led the business across its product, commercial and operational activities, working closely with the team and the wider group. The role broadened my experience from software-led products to technology businesses where hardware, software, deployment and ongoing service must work together as one.
+As CEO, I was responsible for product, commercial and operations. Together with the team and Hansab, we:
+
+- launched WebPayment, so drivers pay by QR code with no app, and the EVO series barrier gates
+- took Tallinn Airport's passenger parking ticketless, so all of the airport's parking now runs on one platform
+
+The role took me from software-led products to a business where hardware, software, deployment and service have to work as one. [See the Tallinn Airport project ›](https://entringo.com/references/tallinn-airport/)
 
 ***
 
