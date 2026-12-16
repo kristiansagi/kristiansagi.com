@@ -56,11 +56,11 @@ subtitle = "Engineering leader.\nHardware and software, one&nbsp;product."
 # below the other on phones: notice is the left column, noticeRight the right one
 notice = """I build products and the engineering organizations behind them.
 
-Co-founded Playtech Mobile and grew it from two people to more than 100 people across engineering, QA, design and product, and to $120M a year in revenue.
+Co-founded Playtech Mobile, where we grew from two people to more than 100 across engineering, QA, design and product, and to $120M a year in revenue.
 
-Co-founded Nevercode and created Codemagic, launched with Google and now used by more than 150,000 developers."""
+Co-founded Nevercode, where we created Codemagic, launched with Google and now used by more than 150,000 developers."""
 
-noticeRight = """Built Dynatrace's Tallinn R&D lab from 10 to more than 30 people, then ran Entringo as CEO.
+noticeRight = """At Dynatrace, we grew the Tallinn R&D lab from 10 to more than 30 people. Most recently CEO of Entringo, a Hansab Group company that designs and builds parking and truck-yard systems in Estonia, hardware and software together, used at Tallinn and Vilnius airports.
 
 Open to senior technology leadership roles, from VP of Engineering to CTO and CEO, in product companies where hardware and software come together. Based in Tallinn, open to relocation."""
 

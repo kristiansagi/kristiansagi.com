@@ -136,9 +136,9 @@ story = [
     h("Professional experience"),
     *job("Entringo  ·  Tallinn, Estonia", [
         ("Chief Executive Officer", "Apr–Nov 2026", [
-            "Led product, commercial and operations at a Hansab Group company building integrated parking, "
-            "vehicle access and traffic management systems, where hardware, software, deployment and service "
-            "work as one.",
+            "Responsible for product, commercial and operations at a Hansab Group company that designs and "
+            "produces parking and truck-yard systems in Estonia, hardware and software, live in 12 countries.",
+            "Launched WebPayment and the EVO barrier gates; took Tallinn Airport’s passenger parking ticketless.",
         ]),
     ]),
     *job("Dynatrace Inc  ·  Tallinn, Estonia", [
@@ -151,14 +151,14 @@ story = [
         ]),
     ]),
     *job("Nevercode Ltd / Codemagic  ·  London and Tallinn", [
+        ("Advisory Board Member", "2019–2022", [
+            "Advised leadership on scaling, product strategy, market positioning and investor relations.",
+        ]),
         ("Co-Founder &amp; CTO", "2017–2019", [
             "Co-founded Nevercode from its predecessor GreenhouseCI and created Codemagic, the first CI/CD "
             "service for Flutter apps, launched with Google at Flutter Live in London (December 2018).",
             "Raised $1.5M from London-based Venrex; Seedcamp alumnus. Became a contracted Google partner for Flutter.",
             "Led engineering and product teams through early-stage growth. Codemagic is now trusted by 150,000+ developers.",
-        ]),
-        ("Advisory Board Member", "2019–2022", [
-            "Advised leadership on scaling, product strategy, market positioning and investor relations.",
         ]),
     ]),
     *job("Playtech Mobile (Playtech plc)  ·  Estonia", [
@@ -252,7 +252,7 @@ def footer(canvas, doc):
 
 doc = SimpleDocTemplate(
     str(OUT), pagesize=A4,
-    leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=18 * mm,
+    leftMargin=20 * mm, rightMargin=20 * mm, topMargin=16 * mm, bottomMargin=16 * mm,
     title="Kristian Sägi, Résumé", author="Kristian Sägi",
     subject="Technology Leader", creator="kristiansagi.com",
     keywords="Kristian Sägi, CEO, Technology Leadership, Engineering Leadership",
