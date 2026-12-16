@@ -20,7 +20,7 @@ Entringo, part of Hansab Group, designs, develops and produces parking and truck
 As CEO, I was responsible for product, commercial and operations. Together with the team and Hansab, we:
 
 - launched WebPayment, so drivers pay by QR code with no app, and the EVO series barrier gates
-- took Tallinn Airport's passenger parking ticketless, so all of the airport's parking now runs on one platform
+- from August to November 2026, took Tallinn Airport's passenger parking ticketless, so all of the airport's parking now runs on one platform
 
 The role took me from software-led products to a business where hardware, software, deployment and service have to work as one. [See the Tallinn Airport project ›](https://entringo.com/references/tallinn-airport/)
 
