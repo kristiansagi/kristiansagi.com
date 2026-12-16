@@ -39,9 +39,9 @@ The role took me from software-led products to a business where hardware, softwa
 ***
 
 ### Nevercode / Codemagic
+#### Advisory Board · 2019–2022
 #### Co-Founder and CTO · 2017–2019
 #### Head of Business Development, GreenhouseCI · 2016–2017
-#### Advisory Board · 2019–2022
 
 + Joined GreenhouseCI, a mobile CI service born at Mobi Lab in Tartu, in 2016 and co-founded Nevercode from it in 2017 ([announcement](https://blog.codemagic.io/nevercode-partners-with-google-and-launches-a-dedicated-ci-cd-tool-for-flutter-apps/)).
 + Created Codemagic, the first CI/CD service built for Flutter apps. We launched it with Google at Flutter Live in London in December 2018, alongside Flutter 1.0.
@@ -73,8 +73,8 @@ The role took me from software-led products to a business where hardware, softwa
 ***
 
 ### Assert and Fujitsu Estonia
-#### Software Engineer · 1996–1997
 #### Product Manager for Persona · 1998–2004
+#### Software Engineer · 1996–1997
 
 + One of the original engineers who wrote the first version of **Persona**, the HR and payroll software still in daily use 30 years later. Later led the team that built Persona V2.
 

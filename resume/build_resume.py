@@ -151,14 +151,14 @@ story = [
         ]),
     ]),
     *job("Nevercode Ltd / Codemagic  ·  London and Tallinn", [
+        ("Advisory Board Member", "2019–2022", [
+            "Advised leadership on scaling, product strategy, market positioning and investor relations.",
+        ]),
         ("Co-Founder &amp; CTO", "2017–2019", [
             "Co-founded Nevercode from its predecessor GreenhouseCI and created Codemagic, the first CI/CD "
             "service for Flutter apps, launched with Google at Flutter Live in London (December 2018).",
             "Raised $1.5M from London-based Venrex; Seedcamp alumnus. Became a contracted Google partner for Flutter.",
             "Led engineering and product teams through early-stage growth. Codemagic is now trusted by 150,000+ developers.",
-        ]),
-        ("Advisory Board Member", "2019–2022", [
-            "Advised leadership on scaling, product strategy, market positioning and investor relations.",
         ]),
     ]),
     *job("Playtech Mobile (Playtech plc)  ·  Estonia", [
