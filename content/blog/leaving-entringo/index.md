@@ -10,6 +10,7 @@ tags: ["Career", "Leadership", "Entringo"]
 cover:
   image: "cover.webp"
   alt: "A raised parking barrier beside a wooden boardwalk through a misty bog at sunrise"
+  caption: "AI-generated illustration"
   relative: true
 ShowToc: true
 ShowReadingTime: true
