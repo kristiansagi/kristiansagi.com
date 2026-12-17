@@ -1,5 +1,5 @@
 ---
-title: "Leaving Entringo"
+title: "The Other Half of the Job"
 type: post
 date: 2026-11-24
 author: Kristian Sägi
