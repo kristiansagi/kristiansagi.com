@@ -37,6 +37,11 @@
   display: block;
 }
 
+/* PaperMod hides covers on tag/category pages; show them like the blog list */
+.list .tag-entry .entry-cover {
+  display: block;
+}
+
 /* Text column alignment */
 .list .post-entry .entry-header { align-self: start; }
 .list .post-entry .entry-content {
