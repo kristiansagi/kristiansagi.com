@@ -17,12 +17,13 @@ seoDescription: "Track record of Kristian Sägi: former CEO of Entringo, Directo
 
 Entringo, part of Hansab Group, designs, develops and produces parking and truck-yard systems in Estonia: ANPR cameras, barrier gates, payment terminals and displays, and the software that runs them. Its systems are live in 12 countries, including Tallinn and Vilnius airports, and the company is ISO 9001, 14001 and 27001 certified.
 
-As CEO, I was responsible for product, commercial and operations. Together with the team and Hansab, we:
+As CEO, I owned the full P&L and led a team of around ten across sales, delivery, service and finance. In seven months, together with the team, we:
 
-- launched WebPayment, so drivers pay by QR code with no app, and the EVO series barrier gates
-- from August to November 2026, took Tallinn Airport's passenger parking ticketless, so all of the airport's parking now runs on one platform
+- set a weekly operating rhythm and made each leader's responsibilities explicit, so a decision reached the whole team within a day
+- rebuilt after-sales service: new service contracts, automatic prioritisation of incoming requests, and a review cycle so nothing sat unanswered
+- shipped three launches in one autumn: ticketless passenger parking at Tallinn Airport, so all of the airport's parking now runs on one platform; WebPayment, so drivers pay by QR code with no app; and the EVO series barrier gates
 
-The role took me from software-led products to a business where hardware, software, deployment and service have to work as one. [See the Tallinn Airport project ›](https://entringo.com/references/tallinn-airport/)
+The role took me from software-led products to a business where hardware, software, deployment and service have to work as one. [Read what I learned ›](/blog/leaving-entringo/) · [See the Tallinn Airport project ›](https://entringo.com/references/tallinn-airport/)
 
 ***
 
