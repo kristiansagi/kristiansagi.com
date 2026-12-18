@@ -1226,6 +1226,3 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
   .post-content .threema-card { padding: 20px; }
   .post-content .threema-card__qr { display: none; }
 }
-
-/* PaperMod's "Draft" pencil icon (drafts only show on staging): not needed */
-.entry-hint { display: none; }
