@@ -99,11 +99,18 @@ body:has(.post-single.newsroom) .main {
   cursor: pointer;
   transition: color 0.2s ease, background-color 0.2s ease;
 }
-.post-single.newsroom .newsroom-share a:hover,
-.post-single.newsroom .newsroom-share button:hover {
-  color: var(--apple-link);
-  background: var(--apple-surface);
-  text-decoration: none;
+@media (hover: hover) {
+  .post-single.newsroom .newsroom-share a:hover:not(.hover-off),
+  .post-single.newsroom .newsroom-share button:hover:not(.hover-off) {
+    color: var(--apple-link);
+    background: var(--apple-surface);
+  }
+}
+.post-single.newsroom .newsroom-share a:hover { text-decoration: none; }
+.post-single.newsroom .newsroom-share a:focus-visible,
+.post-single.newsroom .newsroom-share button:focus-visible {
+  outline: 2px solid var(--apple-blue);
+  outline-offset: 1px;
 }
 .post-single.newsroom .newsroom-share svg { width: 18px; height: 18px; }
 .post-single.newsroom .newsroom-share__copied {

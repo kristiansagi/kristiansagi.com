@@ -2,6 +2,8 @@
 <script language="javascript" type="text/javascript" src="{{ $navMenu.RelPermalink }}"></script>
 {{ $search := resources.Get "js/extended/search.js" | js.Build "search.js" | minify | fingerprint }}
 <script src="{{ $search.RelPermalink }}" integrity="{{ $search.Data.Integrity }}" defer></script>
+{{ $hover := resources.Get "js/extended/hover-reset.js" | js.Build "hover-reset.js" | minify | fingerprint }}
+<script src="{{ $hover.RelPermalink }}" integrity="{{ $hover.Data.Integrity }}" defer></script>
 
 <!-- Cloudflare Web Analytics -->
  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "88827937d62542059f14366cb1408eaa"}'></script>

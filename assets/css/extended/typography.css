@@ -460,13 +460,21 @@ body:has(.main .profile) .main {
   background: var(--apple-blue);
   color: #ffffff;
 }
-.buttons .button:first-child:hover { background: var(--apple-blue-hover); border-color: var(--apple-blue-hover); }
+/* Hover only with a real mouse, and not while .hover-off is set right after a
+   click (see js/extended/hover-reset.js); keyboard focus gets a ring instead */
+@media (hover: hover) {
+  .buttons .button:first-child:hover:not(.hover-off) { background: var(--apple-blue-hover); border-color: var(--apple-blue-hover); }
+}
 
 .buttons .button:not(:first-child) {
   color: var(--apple-link);
   border-color: var(--apple-link);
 }
-.buttons .button:not(:first-child):hover { background: var(--apple-link); color: #ffffff; }
+@media (hover: hover) {
+  .buttons .button:not(:first-child):hover:not(.hover-off) { background: var(--apple-link); color: #ffffff; }
+}
+.buttons .button:focus { outline: none; }
+.buttons .button:focus-visible { outline: 2px solid var(--apple-blue); outline-offset: 3px; }
 
 /* ---- Articles: width and rhythm (kept from the previous lexend.css) ---- */
 .post-single .post-content { padding-top: 0.5rem; }
@@ -679,7 +687,9 @@ body:has(.main .profile) .main {
   height: auto;
   line-height: 1.4;
 }
-.post-tags a:hover { background: var(--apple-hairline); }
+@media (hover: hover) {
+  .post-tags a:hover:not(.hover-off) { background: var(--apple-hairline); }
+}
 
 .post-single figure { margin: 2em 0; text-align: center; }
 .post-single figure figcaption {
