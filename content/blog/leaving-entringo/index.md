@@ -38,7 +38,7 @@ Entringo designs, builds and supports smart parking and truck yard management sy
 
 My first job was to understand the whole business. Then we changed how it ran.
 
-I set a weekly rhythm — leadership on Monday, the whole team on Tuesday — so a decision reached everyone within a day, and I made each leader’s responsibilities explicit. I rebuilt what happens after a sale: new service contracts, automatic prioritisation of what came in, and a review cycle so nothing sat unanswered.
+I set a weekly rhythm: leadership met on Monday and the whole team on Tuesday, so a decision reached everyone within a day. I also made each leader’s responsibilities explicit. I rebuilt what happens after a sale: new service contracts, automatic prioritisation of what came in, and a review cycle so nothing sat unanswered.
 
 **We shipped.** In the autumn the team delivered ticketless parking at Tallinn Airport, launched a new app-free payment flow, and brought a new barrier gate series to market.
 
