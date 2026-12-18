@@ -1,8 +1,11 @@
-{{- /* Quote card. Usage: {{< testimonial name="…" role="…" >}}Quote text{{< /testimonial >}} */ -}}
+{{- /* Quote panel modelled on apple.com success stories (quote left, credit right).
+   Usage: {{< testimonial name="…" role="…" >}}Quote text{{< /testimonial >}} */ -}}
 <figure class="testimonial">
-  <blockquote>{{ .Inner | strings.TrimSpace | .Page.RenderString }}</blockquote>
-  <figcaption>
+  <div class="testimonial-quote">
+    <blockquote>{{ .Inner | strings.TrimSpace | .Page.RenderString (dict "display" "block") }}</blockquote>
+  </div>
+  <figcaption class="testimonial-credit">
     <span class="testimonial-name">{{ .Get "name" }}</span>
-    {{- with .Get "role" }}<span class="testimonial-role">{{ . }}</span>{{ end }}
+    {{- with .Get "role" }}{{ range split . " · " }}<span class="testimonial-role">{{ . }}</span>{{ end }}{{ end }}
   </figcaption>
 </figure>

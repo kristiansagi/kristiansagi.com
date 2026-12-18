@@ -908,36 +908,80 @@ body:has(.main .profile) .main {
 }
 .post-content .speaker-bio p:last-child { margin-bottom: 0; }
 
-/* ---- Testimonials (About page) ------------------------------------------ */
+/* ---- Testimonials (About page) ------------------------------------------
+   Modelled on the quote panel of apple.com success stories (Lloyds Banking
+   Group): flat #1d1d1f panel, quote in 6 of 12 columns after a 1-column
+   offset, credit in 3 columns after another offset, top-aligned. Quote in
+   SF Pro Display 28/32 (24/28 medium, 21/25 small) with a hanging opening
+   quote mark; credit 17/21, name semibold. The panel breaks out of the text
+   column to Apple's 980 / 692 px container. */
 .post-content .testimonial {
-  margin: 0 0 16px;
-  padding: 28px 32px;
-  border-radius: 18px;
-  background: var(--entry);
+  --t-wide: 980px;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 0;
+  align-items: start;
+  width: var(--t-wide);
+  max-width: none;
+  margin: 0 0 24px calc((100% - var(--t-wide)) / 2);
+  padding: 80px 0;
+  background: #f5f5f7;
+  color: #1d1d1f;
 }
+[data-theme="dark"] .post-content .testimonial {
+  background: #1d1d1f;
+  color: #d2d2d7;
+}
+.post-content :is(h2, h3) + .testimonial { margin-top: 28px; }
+.post-content .testimonial-quote { grid-column: 2 / span 6; }
+.post-content .testimonial-credit { grid-column: 9 / span 3; }
 .post-content .testimonial blockquote {
+  position: relative;
   margin: 0;
   padding: 0;
   border: none;
-  font-size: 17px;
+  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 28px;
   font-weight: 400;
-  line-height: 1.5;
-  letter-spacing: -0.012em;
-  color: var(--apple-text);
+  line-height: 32px;
+  letter-spacing: 0.007em;
+  color: inherit;
 }
-.post-content .testimonial blockquote p { margin: 0; }
+.post-content .testimonial blockquote p { margin: 0; color: inherit; font: inherit; letter-spacing: inherit; }
+.post-content .testimonial blockquote p + p { margin-top: 0.6em; }
+/* Hanging quote marks: the opening mark sits outside the text edge. */
+.post-content .testimonial blockquote p:first-child::before {
+  content: "\201C";
+  position: absolute;
+  left: 0;
+  transform: translateX(-100%);
+}
+.post-content .testimonial blockquote p:last-child::after { content: "\201D"; }
 .post-content .testimonial figcaption {
   display: flex;
   flex-direction: column;
-  margin-top: 16px;
-  font-size: 14px;
-  line-height: 1.4;
+  margin: 0;
+  font-size: 17px;
+  line-height: 21px;
+  letter-spacing: -0.022em;
+  color: inherit;
 }
-.post-content .testimonial .testimonial-name { font-weight: 600; color: var(--apple-text); }
-.post-content .testimonial .testimonial-role { font-weight: 400; color: var(--apple-subtle); }
-@media (max-width: 600px) {
-  .post-content .testimonial { padding: 22px 20px; }
-  .post-content .testimonial blockquote { font-size: 16px; }
+.post-content .testimonial .testimonial-name { font-weight: 600; color: inherit; }
+.post-content .testimonial .testimonial-role { font-weight: 400; color: inherit; hyphens: manual; }
+@media (max-width: 1068px) {
+  .post-content .testimonial { --t-wide: 692px; padding: 65px 0; }
+  .post-content .testimonial blockquote { font-size: 24px; line-height: 28px; letter-spacing: 0.009em; }
+}
+@media (max-width: 734px) {
+  .post-content .testimonial {
+    --t-wide: 100%;
+    display: block;
+    margin-left: 0;
+    padding: 48px 28px 48px 40px;
+  }
+  .post-content .testimonial blockquote { font-size: 21px; line-height: 25px; letter-spacing: 0.011em; }
+  .post-content .testimonial figcaption { margin-top: 24px; }
 }
 
 /* ---- Home: apple.com/leadership layout -----------------------------------
