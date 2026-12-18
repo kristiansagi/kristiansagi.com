@@ -121,25 +121,37 @@
 </script>
 {{- end }}
 
-{{- if (and (eq .Kind "page") (ne .Layout "archives") (ne .Layout "search") (.Param "ShowCodeCopyButtons")) }}
+{{- /* Also on section pages such as Contact (content/contact/_index.md) */ -}}
+{{- if (and (in (slice "page" "section") .Kind) (ne .Layout "archives") (ne .Layout "search") (.Param "ShowCodeCopyButtons")) }}
 <script>
     document.querySelectorAll('pre > code').forEach((codeblock) => {
         const container = codeblock.parentNode.parentNode;
 
         const copybutton = document.createElement('button');
         copybutton.classList.add('copy-code');
-        copybutton.innerHTML = '{{- i18n "code_copy" | default "copy" }}';
+        copybutton.type = 'button';
+        copybutton.textContent = 'Copy';
+
+        // Shell blocks copy the commands only: '# …' comment lines would fail
+        // when pasted into zsh (macOS Terminal), and no trailing newline, so
+        // nothing runs until the reader presses Return.
+        const isShell = /language-(sh|bash|shell|zsh|console)\b/.test(codeblock.className);
+        const commandText = () => isShell
+            ? codeblock.textContent.split('\n')
+                .filter((line) => !line.trim().startsWith('#')).join('\n').trim()
+            : codeblock.textContent;
+        copybutton.setAttribute('aria-label', isShell ? 'Copy command' : 'Copy to clipboard');
 
         function copyingDone() {
-            copybutton.innerHTML = '{{- i18n "code_copied" | default "copied!" }}';
+            copybutton.textContent = 'Copied';
             setTimeout(() => {
-                copybutton.innerHTML = '{{- i18n "code_copy" | default "copy" }}';
+                copybutton.textContent = 'Copy';
             }, 2000);
         }
 
         copybutton.addEventListener('click', (cb) => {
             if ('clipboard' in navigator) {
-                navigator.clipboard.writeText(codeblock.textContent);
+                navigator.clipboard.writeText(commandText());
                 copyingDone();
                 return;
             }

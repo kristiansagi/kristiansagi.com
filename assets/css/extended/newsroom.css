@@ -1,0 +1,233 @@
+/* ==========================================================================
+   Blog posts laid out like an Apple Newsroom article
+   (measured on apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/)
+
+                  page/cover  text    h1      subhead  body
+     1069px up    980         653     48/52   24/28    19/27
+     735-1068px   692         576     40/44   21/25    17/25
+     up to 734px  87.5%       87.5%   32/36   19/23    17/25
+
+   Selectors start with .post-single.newsroom so they beat typography.css,
+   which loads after this file.
+   ========================================================================== */
+:root {
+  --news-wide: 980px;
+  --news-text: 653px;
+}
+@media (max-width: 1068px) {
+  :root { --news-wide: 692px; --news-text: 576px; }
+}
+@media (max-width: 734px) {
+  :root { --news-wide: 87.5%; --news-text: 100%; }
+}
+
+/* The page is as wide as the cover; text sits in a narrower centred column */
+body:has(.post-single.newsroom) .main {
+  width: var(--news-wide);
+  padding-top: 0;
+}
+.post-single.newsroom .post-header,
+.post-single.newsroom .post-content,
+.post-single.newsroom .post-footer,
+.post-single.newsroom .entry-cover figcaption {
+  width: var(--news-text);
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ---- Header -------------------------------------------------------------- */
+.post-single.newsroom .post-header {
+  margin-top: 40px;
+  margin-bottom: 0;
+}
+.post-single.newsroom .newsroom-eyebrow {
+  margin-bottom: 20px;
+  color: var(--apple-subtle);
+}
+.post-single.newsroom .newsroom-eyebrow__category {
+  display: block;
+  font-size: 12px;
+  line-height: 1.33337;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+.post-single.newsroom .newsroom-eyebrow__date {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  line-height: 1.28577;
+  font-weight: 600;
+  letter-spacing: -0.016em;
+}
+.post-single.newsroom .post-title {
+  margin: 0;
+  font-weight: 700;
+}
+.post-single.newsroom .post-description {
+  margin-top: 16px;
+  font-size: 24px;
+  line-height: 1.16667;
+  font-weight: 500;
+  letter-spacing: 0.009em;
+  color: var(--apple-text);
+}
+
+/* ---- Share row: small grey icons, blue on hover ------------------------- */
+.post-single.newsroom .newsroom-share {
+  display: flex;
+  gap: 4px;
+  margin: 24px 0 0 -8px;
+  padding: 0;
+  list-style: none;
+}
+.post-single.newsroom .newsroom-share li { margin: 0; }
+.post-single.newsroom .newsroom-share a,
+.post-single.newsroom .newsroom-share button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--apple-text);
+  cursor: pointer;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+@media (hover: hover) {
+  .post-single.newsroom .newsroom-share a:hover:not(.hover-off),
+  .post-single.newsroom .newsroom-share button:hover:not(.hover-off) {
+    color: var(--apple-link);
+    background: var(--apple-surface);
+  }
+}
+.post-single.newsroom .newsroom-share a:hover { text-decoration: none; }
+.post-single.newsroom .newsroom-share a:focus-visible,
+.post-single.newsroom .newsroom-share button:focus-visible {
+  outline: 2px solid var(--apple-blue);
+  outline-offset: 1px;
+}
+.post-single.newsroom .newsroom-share svg { width: 18px; height: 18px; }
+.post-single.newsroom .newsroom-share__copied {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 4px);
+  transform: translateX(-50%);
+  padding: 4px 10px;
+  border-radius: 980px;
+  background: var(--apple-text);
+  color: var(--apple-bg);
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+.post-single.newsroom .newsroom-share__copy.is-copied .newsroom-share__copied { opacity: 1; }
+
+/* ---- Cover: full page width, caption small and grey under it ------------- */
+.post-single.newsroom .entry-cover {
+  margin: 36px 0 0;
+  text-align: left;
+}
+.post-single.newsroom .entry-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+}
+.post-single.newsroom .entry-cover figcaption {
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.33337;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--apple-subtle);
+  text-align: left;
+}
+
+/* ---- Body copy ----------------------------------------------------------- */
+.post-single.newsroom .post-content {
+  margin-top: 36px;
+  padding-top: 0;
+  font-size: 19px;
+  line-height: 1.42116;
+  letter-spacing: 0.012em;
+}
+.post-single.newsroom .post-content p { margin: 0 0 24px; }
+.post-single.newsroom .post-content h2 {
+  margin: 48px 0 16px;
+  font-size: 24px;
+  line-height: 1.16667;
+  font-weight: 700;
+  letter-spacing: 0.009em;
+}
+.post-single.newsroom .post-content h3 {
+  margin: 36px 0 12px;
+  font-size: 19px;
+  line-height: 1.21053;
+  font-weight: 700;
+  letter-spacing: 0.012em;
+}
+.post-single.newsroom .post-content strong { font-weight: 700; }
+.post-single.newsroom .post-content li { margin: 0.3em 0; }
+
+/* Photos inside the text break out to the full page width, like the cover */
+.post-single.newsroom .post-content .custom-figure {
+  width: var(--news-wide);
+  max-width: none;
+  margin: 36px 0 36px calc((var(--news-text) - var(--news-wide)) / 2);
+  text-align: left;
+}
+.post-single.newsroom .post-content .custom-figure img {
+  display: block;
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: none;
+  margin: 0;
+}
+.post-single.newsroom .post-content .custom-figure figcaption {
+  width: var(--news-text);
+  max-width: 100%;
+  margin: 12px auto 0;
+  font-size: 12px;
+  line-height: 1.33337;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--apple-subtle);
+  text-align: left;
+}
+
+/* ---- Footer: tags right under the text, a line, then "Share article" --- */
+.post-single.newsroom .post-footer { margin-top: 36px; }
+.post-single.newsroom .post-tags { margin: 0; }
+.post-single.newsroom .newsroom-share-footer {
+  margin-top: 36px;
+  padding-top: 32px;
+  border-top: 1px solid var(--apple-hairline);
+}
+.post-single.newsroom .newsroom-share-footer__title {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.23536;
+  font-weight: 700;
+}
+.post-single.newsroom .newsroom-share-footer .newsroom-share { margin-top: 8px; }
+
+/* ---- Medium and small screens ------------------------------------------- */
+@media (max-width: 1068px) {
+  .post-single.newsroom .post-description { font-size: 21px; line-height: 1.19048; letter-spacing: 0.011em; }
+  .post-single.newsroom .post-content { font-size: 17px; line-height: 1.47059; letter-spacing: -0.022em; }
+  .post-single.newsroom .post-content h2 { font-size: 21px; line-height: 1.19048; letter-spacing: 0.011em; }
+  .post-single.newsroom .post-content h3 { font-size: 17px; line-height: 1.23536; letter-spacing: -0.022em; }
+}
+@media (max-width: 734px) {
+  .post-single.newsroom .post-header { margin-top: 32px; }
+  .post-single.newsroom .post-description { font-size: 19px; line-height: 1.21053; letter-spacing: 0.012em; }
+  .post-single.newsroom .post-content .custom-figure { width: 100%; margin-left: 0; }
+}

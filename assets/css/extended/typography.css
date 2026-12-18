@@ -460,13 +460,21 @@ body:has(.main .profile) .main {
   background: var(--apple-blue);
   color: #ffffff;
 }
-.buttons .button:first-child:hover { background: var(--apple-blue-hover); border-color: var(--apple-blue-hover); }
+/* Hover only with a real mouse, and not while .hover-off is set right after a
+   click (see js/extended/hover-reset.js); keyboard focus gets a ring instead */
+@media (hover: hover) {
+  .buttons .button:first-child:hover:not(.hover-off) { background: var(--apple-blue-hover); border-color: var(--apple-blue-hover); }
+}
 
 .buttons .button:not(:first-child) {
   color: var(--apple-link);
   border-color: var(--apple-link);
 }
-.buttons .button:not(:first-child):hover { background: var(--apple-link); color: #ffffff; }
+@media (hover: hover) {
+  .buttons .button:not(:first-child):hover:not(.hover-off) { background: var(--apple-link); color: #ffffff; }
+}
+.buttons .button:focus { outline: none; }
+.buttons .button:focus-visible { outline: 2px solid var(--apple-blue); outline-offset: 3px; }
 
 /* ---- Articles: width and rhythm (kept from the previous lexend.css) ---- */
 .post-single .post-content { padding-top: 0.5rem; }
@@ -657,7 +665,29 @@ body:has(.main .profile) .main {
   font-size: 0.85em;
   font-weight: 500;
 }
-.copy-code { border-radius: 980px; background: var(--apple-bg); color: var(--apple-text); font-size: 12px; }
+/* Copy button: always shown in the top-right corner of a code block */
+.post-content .highlight,
+.post-content pre { position: relative; }
+.post-content .copy-code {
+  display: block;
+  top: 12px;
+  right: 12px;
+  padding: 4px 12px;
+  border-radius: 980px;
+  background: var(--apple-bg);
+  color: var(--apple-link);
+  font-family: var(--font-family);
+  font-size: 12px;
+  line-height: 1.33337;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  user-select: none;
+}
+@media (hover: hover) {
+  .post-content .copy-code:hover { text-decoration: underline; }
+}
+.post-content .copy-code:focus-visible { outline: 2px solid var(--apple-blue); outline-offset: 2px; }
 
 /* Table of contents & tags */
 .toc {
@@ -679,7 +709,9 @@ body:has(.main .profile) .main {
   height: auto;
   line-height: 1.4;
 }
-.post-tags a:hover { background: var(--apple-hairline); }
+@media (hover: hover) {
+  .post-tags a:hover:not(.hover-off) { background: var(--apple-hairline); }
+}
 
 .post-single figure { margin: 2em 0; text-align: center; }
 .post-single figure figcaption {
@@ -1119,3 +1151,100 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
   .profile--apple .kp-columns { grid-template-columns: 100%; }
 }
 
+
+/* ---- Threema card (Contact page) ----------------------------------------- */
+.post-content .threema-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin: 8px 0 24px;
+  padding: 24px 28px;
+  border-radius: 18px;
+  background: var(--entry);
+}
+.post-content .threema-card p { margin: 0; }
+.post-content .threema-card__label {
+  font-size: 12px;
+  line-height: 1.33337;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--apple-subtle);
+  text-transform: uppercase;
+}
+.post-content .threema-card__id-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 2px 0 16px;
+}
+.post-content .threema-card__id {
+  font-family: var(--font-display);
+  font-size: 28px;
+  line-height: 1.14286;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  font-variant-numeric: tabular-nums;
+  color: var(--apple-text);
+}
+.post-content .threema-card__copy {
+  position: relative;
+  padding: 4px 12px;
+  border: 0;
+  border-radius: 980px;
+  background: var(--apple-bg);
+  color: var(--apple-link);
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.42859;
+  cursor: pointer;
+}
+.post-content .threema-card__copied { display: none; }
+.post-content .threema-card__copy.is-copied .threema-card__copy-text { display: none; }
+.post-content .threema-card__copy.is-copied .threema-card__copied { display: inline; }
+/* apple.com text link: blue, no underline until hover, "›" after */
+.post-content a.threema-card__add {
+  display: inline-block;
+  color: var(--apple-link);
+  font-size: 17px;
+  line-height: 1.23536;
+  letter-spacing: -0.022em;
+  text-decoration: none;
+}
+.post-content a.threema-card__add::after { content: "\00a0›"; }
+@media (hover: hover) {
+  .post-content a.threema-card__add:hover { text-decoration: underline; }
+}
+.post-content .threema-card__add:focus-visible,
+.post-content .threema-card__copy:focus-visible { outline: 2px solid var(--apple-blue); outline-offset: 3px; }
+.post-content .threema-card__hint {
+  margin-top: 12px !important;
+  font-size: 14px;
+  line-height: 1.42859;
+  color: var(--apple-subtle);
+}
+.post-content .threema-card__qr {
+  flex: none;
+  margin: 0;
+  text-align: center;
+}
+.post-content .threema-card__qr img {
+  display: block;
+  width: 132px;
+  height: 132px;
+  padding: 8px;
+  border-radius: 12px;
+  background: #ffffff;           /* QR stays dark-on-white in dark mode too */
+  image-rendering: pixelated;
+}
+.post-content .threema-card__qr figcaption {
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.33337;
+  color: var(--apple-subtle);
+}
+/* Phones: no QR (you can't scan the screen you're holding) */
+@media (max-width: 734px) {
+  .post-content .threema-card { padding: 20px; }
+  .post-content .threema-card__qr { display: none; }
+}
