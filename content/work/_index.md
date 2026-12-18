@@ -3,7 +3,7 @@ title: "Track Record"
 slug: "work"
 weight: 20
 draft: false
-seoDescription: "Track record of Kristian Sägi: former CEO of Entringo, Director of Engineering at Dynatrace Tallinn, co-founder of Codemagic and Playtech Mobile, and the original Persona team."
+seoDescription: "Track record of Kristian Sägi: CEO of Entringo, Director of Engineering at Dynatrace Tallinn, co-founder of Codemagic and Playtech Mobile."
 ---
 
 ## _Where I've worked and what we built._
