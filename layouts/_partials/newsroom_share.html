@@ -1,6 +1,9 @@
 {{- /* Share row under a blog post's headline, like Apple Newsroom: small grey icons */ -}}
-{{- $url := .Permalink | urlquery }}
-{{- $title := .Title | urlquery }}
+{{- /* Plain values: Go templates percent-encode them once inside href query strings.
+       Encoding them here as well made %253A instead of %3A. */ -}}
+{{- /* Always share the live address, also from staging (same rule as the canonical link) */ -}}
+{{- $url := cond (ne site.Params.productionURL nil) (printf "%s%s" site.Params.productionURL .RelPermalink) .Permalink }}
+{{- $title := .Title }}
 <ul class="newsroom-share">
   <li>
     <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ $url }}" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn (opens in a new window)">
@@ -18,7 +21,7 @@
     </a>
   </li>
   <li>
-    <button type="button" class="newsroom-share__copy" data-url="{{ .Permalink }}" aria-label="Copy link"
+    <button type="button" class="newsroom-share__copy" data-url="{{ $url }}" aria-label="Copy link"
       onclick="navigator.clipboard.writeText(this.dataset.url).then(()=>{this.classList.add('is-copied');setTimeout(()=>this.classList.remove('is-copied'),1600)})">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M10 14a4.5 4.5 0 0 0 6.36 0l3.18-3.18a4.5 4.5 0 0 0-6.36-6.36L11.6 6.04M14 10a4.5 4.5 0 0 0-6.36 0l-3.18 3.18a4.5 4.5 0 0 0 6.36 6.36l1.58-1.58"/></svg>
       <span class="newsroom-share__copied" aria-live="polite">Link copied</span>
