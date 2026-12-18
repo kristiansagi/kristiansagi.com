@@ -1180,19 +1180,18 @@ body:has(.main .profile--apple) .main { justify-content: flex-start; }
 .post-content .threema-card__copied { display: none; }
 .post-content .threema-card__copy.is-copied .threema-card__copy-text { display: none; }
 .post-content .threema-card__copy.is-copied .threema-card__copied { display: inline; }
+/* apple.com text link: blue, no underline until hover, "›" after */
 .post-content a.threema-card__add {
   display: inline-block;
-  padding: 11px 21px;
-  border-radius: 980px;
-  background: var(--apple-blue);
-  color: #ffffff;
+  color: var(--apple-link);
   font-size: 17px;
-  line-height: 1.17648;
+  line-height: 1.23536;
+  letter-spacing: -0.022em;
   text-decoration: none;
-  transition: background 0.2s ease;
 }
+.post-content a.threema-card__add::after { content: "\00a0›"; }
 @media (hover: hover) {
-  .post-content a.threema-card__add:hover { background: var(--apple-blue-hover); text-decoration: none; }
+  .post-content a.threema-card__add:hover { text-decoration: underline; }
 }
 .post-content .threema-card__add:focus-visible,
 .post-content .threema-card__copy:focus-visible { outline: 2px solid var(--apple-blue); outline-offset: 3px; }
