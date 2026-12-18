@@ -203,9 +203,11 @@ body:has(.post-single.newsroom) .main {
   text-align: left;
 }
 
-/* ---- Footer: "Share article" again, then tags ---------------------------- */
-.post-single.newsroom .post-footer {
-  margin-top: 48px;
+/* ---- Footer: tags right under the text, a line, then "Share article" --- */
+.post-single.newsroom .post-footer { margin-top: 36px; }
+.post-single.newsroom .post-tags { margin: 0; }
+.post-single.newsroom .newsroom-share-footer {
+  margin-top: 36px;
   padding-top: 32px;
   border-top: 1px solid var(--apple-hairline);
 }
@@ -216,7 +218,6 @@ body:has(.post-single.newsroom) .main {
   font-weight: 700;
 }
 .post-single.newsroom .newsroom-share-footer .newsroom-share { margin-top: 8px; }
-.post-single.newsroom .post-tags { margin-top: 28px; }
 
 /* ---- Medium and small screens ------------------------------------------- */
 @media (max-width: 1068px) {

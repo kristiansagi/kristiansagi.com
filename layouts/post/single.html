@@ -1,7 +1,7 @@
 {{- /*
   Blog post — laid out like an Apple Newsroom article:
   eyebrow (section + date) → headline → subhead → share row → wide cover
-  with a small caption → narrower text column → tags.
+  with a small caption → narrower text column → tags → line → share again.
   Site override of PaperMod's single.html for blog posts (front matter type: post).
 */ -}}
 {{- define "main" }}
@@ -45,16 +45,16 @@
   {{- partial "extend_post_content.html" . }}
 
   <footer class="post-footer">
-    <div class="newsroom-share-footer">
-      <p class="newsroom-share-footer__title">Share article</p>
-      {{- partial "newsroom_share.html" . }}
-    </div>
     {{- $tags := .Language.Params.Taxonomies.tag | default "tags" }}
     <ul class="post-tags">
       {{- range ($.GetTerms $tags) }}
       <li><a href="{{ .Permalink }}">{{ .LinkTitle }}</a></li>
       {{- end }}
     </ul>
+    <div class="newsroom-share-footer">
+      <p class="newsroom-share-footer__title">Share article</p>
+      {{- partial "newsroom_share.html" . }}
+    </div>
   </footer>
 </article>
 
