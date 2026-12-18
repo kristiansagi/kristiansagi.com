@@ -1,11 +1,13 @@
 # Kristian Sägi
 
-> Kristian Sägi is a technology leader in Tallinn, Estonia. Most recently he was CEO of Entringo, a Hansab Group company that designs and produces parking and truck-yard systems in Estonia, hardware and software together, used at Tallinn and Vilnius airports. As CEO he was responsible for product, commercial and operations. He co-founded Playtech Mobile and scaled it to $120M in annual revenue, co-founded the mobile CI/CD platform Codemagic, and led and grew Dynatrace's Tallinn engineering hub.
+> Kristian Sägi is a technology leader in Tallinn, Estonia. Most recently he was CEO of Entringo, a Hansab Group company that designs and produces parking and truck-yard systems in Estonia, hardware and software together, used at Tallinn and Vilnius airports. As CEO he owned the full P&L across sales, delivery, service and finance. He co-founded Playtech Mobile and scaled it to $120M in annual revenue, co-founded the mobile CI/CD platform Codemagic, and led and grew Dynatrace's Tallinn engineering hub.
+
+Last updated: 18 December 2026.
 
 Key facts:
 
 - Looking for: senior technology leadership roles (VP of Engineering, CTO, CEO) in product companies where hardware and software come together. Open to relocation.
-- Entringo (Hansab Group), Chief Executive Officer (April–November 2026): responsible for product, commercial and operations. The team launched WebPayment and the EVO series barrier gates and took Tallinn Airport's passenger parking ticketless. Entringo systems are live in 12 countries.
+- Entringo (Hansab Group), Chief Executive Officer (April–November 2026): owned the full P&L across sales, delivery, service and finance and led a team of around ten. In seven months he set a weekly operating rhythm with explicit leadership responsibilities, rebuilt after-sales service (new service contracts, automatic prioritisation, a review cycle), and the team shipped three launches in one autumn: ticketless passenger parking at Tallinn Airport, app-free WebPayment and the EVO series barrier gates. Entringo systems are live in 12 countries. He wrote about the role in "The Other Half of the Job" (https://kristiansagi.com/blog/leaving-entringo/).
 - Dynatrace (NYSE: DT), Director of Engineering and Head of Tallinn Lab (2022–2025): took over the Tallinn R&D lab after Dynatrace acquired SpectX, grew it from 10 to 30+ people and opened a 3,000 m² lab in a historic telecommunications building in March 2024. The lab worked on the next generation of the Dynatrace platform and application security.
 - Nevercode / Codemagic, Co-Founder & CTO (2017–2019; before that Head of Business Development at its predecessor GreenhouseCI, 2016–2017), then Advisory Board member (2019–2022): created Codemagic, the first CI/CD service for Flutter apps, launched with Google at Flutter Live in London in December 2018. Nevercode raised $1.5M from Venrex and is a Seedcamp alumnus. Codemagic is now trusted by more than 150,000 developers.
 - Playtech Mobile (Playtech plc), Co-Founder & CTO, Mobile Division (2005–2015): grew the division from inception to $120M in annual revenue and an organization of 100+ people across engineering, QA, design and product, in regulated international markets with certification requirements. Owned the full stack, from apps on ~200 device models (J2ME, BlackBerry, HTML5, later iOS and Android) to backend, infrastructure, observability, DevOps and support.
@@ -25,6 +27,10 @@ Key facts:
 ## Writing and media
 
 - [Perspectives](https://kristiansagi.com/blog/): essays on engineering leadership and building companies
+- [The Other Half of the Job](https://kristiansagi.com/blog/leaving-entringo/): what he did as CEO of Entringo, what he learned, and what's next (November 2026)
+- [Building a Secure Contact Form](https://kristiansagi.com/blog/secure-contact-form/): an encrypted contact form with Hugo, Cloudflare Workers and OpenPGP.js (November 2025)
+- [A Quiet Return: From Stillness to Leadership](https://kristiansagi.com/blog/a-quiet-return-from-stillness-to-leadership/): nine months off after Dynatrace and what it taught him about leading (October 2025)
+- [Why I Left When Things Were Going Well](https://kristiansagi.com/blog/a-new-chapter-begins/): leaving Dynatrace after tripling the Tallinn lab (January 2025)
 - [To Build Fast, You Need To Be Slow](https://kristiansagi.com/blog/to-build-fast-you-need-to-be-slow/): keynote and essay, sTARTUp Day 2022
 - [Media](https://kristiansagi.com/media/): talks, podcasts, interviews and a speaker bio
 
