@@ -1,7 +1,7 @@
 {{- /*
   Threema contact card for the Contact page.
   Usage: {{< threema id="RY47BXU7" >}}
-  Shows the ID with a copy button, an "Add in Threema" button (threema://add
+  Shows the ID with a copy button, an "Add to Threema" button (threema://add
   opens the app straight on the add-contact screen; people without the app
   get a link to Threema's download page) and, on wider screens, a QR code for scanning
   with a phone camera. The QR is made by Hugo at build
@@ -21,7 +21,7 @@
         <span class="threema-card__copy-text">Copy</span><span class="threema-card__copied" aria-live="polite">Copied</span>
       </button>
     </div>
-    <a class="threema-card__add" href="{{ $add | safeURL }}">Add in Threema</a>
+    <a class="threema-card__add" href="{{ $add | safeURL }}">Add to Threema</a>
     <p class="threema-card__hint">Opens the Threema app. No Threema yet? <a href="https://threema.com/en/download/threema-private" target="_blank" rel="noopener noreferrer">Download it here</a>.</p>
   </div>
   <figure class="threema-card__qr">
