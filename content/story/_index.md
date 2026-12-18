@@ -48,6 +48,10 @@ Kristian is a shrewd, no-nonsense business person with the ability to excite eve
 Kristian joined to lead and grow the new Tallinn location when we acquired a team there a few years ago. He did it with dedication and passion, building up strong relationships with all of the newly arrived employees in the lab. … The Tallinn teams are highly skilled and engaged and will be an important part of our future growth.
 {{< /testimonial >}}
 
+{{< testimonial name="Magdalena Nalepa" role="Formerly Head of Research and Innovations, PLANET architects" >}}
+Kristian is a very direct person with a clear vision and determination. He doesn't accept half measures when he knows that the maximum is within his reach. … He cared for our collaboration equally much as for his relationship with each member of his team.
+{{< /testimonial >}}
+
 {{< testimonial name="Triin Agan" role="CEO, Eesti Loto · formerly Co-Founder & CEO, Nevercode" >}}
 Kristian is a visionary by nature who has mastered the ability to see strategy from both a business and a technology perspective. His out of the box thinking was a major factor that led to the successful launch of Codemagic together with the Google Flutter team back in 2018.
 {{< /testimonial >}}
