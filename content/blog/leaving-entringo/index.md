@@ -15,7 +15,7 @@ cover:
 ShowToc: true
 ShowReadingTime: true
 TocOpen: false
-draft: true
+draft: false
 hidden: false
 canonicalURL: ""
 ---
