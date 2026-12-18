@@ -3,7 +3,7 @@ title: "About"
 slug: "story"
 weight: 10
 draft: false
-seoDescription: "Kristian Sägi builds products and the engineering organizations behind them. Co-founder of Playtech Mobile ($120M annual revenue) and Codemagic, former head of Dynatrace's Tallinn R&D lab and former CEO of Entringo."
+seoDescription: "Kristian Sägi builds products and the engineering teams behind them. Co-founded Playtech Mobile and Codemagic, built Dynatrace's Tallinn lab, led Entringo."
 pageLang: en
 aliases: ["/now/"]
 alternates:

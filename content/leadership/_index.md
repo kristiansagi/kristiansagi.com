@@ -4,7 +4,7 @@ slug: "values"
 aliases: ["/leadership/"]
 weight: 30
 draft: false
-seoDescription: "What Kristian Sägi believes about leading: people first, hiring that sets the bar, the right product made right, engineering run as part of the business, hardware and software as one product, and a pace people can keep."
+seoDescription: "What Kristian Sägi believes about leading: people first, a high hiring bar, the right product made right, and hardware and software as one product."
 ---
 
 ## _What I've learned about building products, hardware and software, and the organizations behind them, mostly by getting it wrong first._
