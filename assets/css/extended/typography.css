@@ -665,7 +665,29 @@ body:has(.main .profile) .main {
   font-size: 0.85em;
   font-weight: 500;
 }
-.copy-code { border-radius: 980px; background: var(--apple-bg); color: var(--apple-text); font-size: 12px; }
+/* Copy button: always shown in the top-right corner of a code block */
+.post-content .highlight,
+.post-content pre { position: relative; }
+.post-content .copy-code {
+  display: block;
+  top: 12px;
+  right: 12px;
+  padding: 4px 12px;
+  border-radius: 980px;
+  background: var(--apple-bg);
+  color: var(--apple-link);
+  font-family: var(--font-family);
+  font-size: 12px;
+  line-height: 1.33337;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  user-select: none;
+}
+@media (hover: hover) {
+  .post-content .copy-code:hover { text-decoration: underline; }
+}
+.post-content .copy-code:focus-visible { outline: 2px solid var(--apple-blue); outline-offset: 2px; }
 
 /* Table of contents & tags */
 .toc {
