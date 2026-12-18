@@ -1,13 +1,15 @@
 {{- /*
   Threema contact card for the Contact page.
   Usage: {{< threema id="RY47BXU7" >}}
-  Shows the ID with a copy button, an "Add in Threema" button (threema.id opens
-  the app on a phone, or shows the download links without it) and, on wider
-  screens, a QR code for scanning with a phone. The QR is made by Hugo at build
+  Shows the ID with a copy button, an "Add in Threema" button (threema://add
+  opens the app straight on the add-contact screen; threema.id is the fallback
+  for people without the app) and, on wider screens, a QR code for scanning
+  with a phone camera. The QR is made by Hugo at build
   time, so no outside service sees who visits.
 */ -}}
 {{- $id := .Get "id" -}}
 {{- $url := printf "https://threema.id/%s" $id -}}
+{{- $add := printf "threema://add?id=%s" $id -}}
 {{- $qr := images.QR $url (dict "level" "medium" "scale" 4 "targetDir" "images/qr") -}}
 <div class="threema-card">
   <div class="threema-card__main">
@@ -19,8 +21,8 @@
         <span class="threema-card__copy-text">Copy</span><span class="threema-card__copied" aria-live="polite">Copied</span>
       </button>
     </div>
-    <a class="threema-card__add" href="{{ $url }}" target="_blank" rel="noopener noreferrer">Add in Threema</a>
-    <p class="threema-card__hint">On your phone, this opens Threema. No Threema yet? It shows where to get it.</p>
+    <a class="threema-card__add" href="{{ $add | safeURL }}">Add in Threema</a>
+    <p class="threema-card__hint">Opens the Threema app. No Threema yet? <a href="{{ $url }}" target="_blank" rel="noopener noreferrer">Get it here</a>.</p>
   </div>
   <figure class="threema-card__qr">
     <img src="{{ $qr.RelPermalink }}" width="{{ $qr.Width }}" height="{{ $qr.Height }}" alt="QR code that adds Threema ID {{ $id }}">
