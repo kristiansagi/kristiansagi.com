@@ -73,12 +73,12 @@ def rule(space_before=10, space_after=0):
     return HRFlowable(width="100%", thickness=0.5, color=RULE, spaceBefore=space_before, spaceAfter=space_after)
 
 
-def bullets(items):
+def bullets(items, before=2, after=2):
     return ListFlowable(
         [ListItem(Paragraph(t, S["bullet"]), leftIndent=11, value="•", bulletFontName="Inter",
                   bulletColor=MUTED, bulletFontSize=6.5) for t in items],
         bulletType="bullet", start="•", bulletFontName="Inter", bulletFontSize=6.5,
-        bulletColor=MUTED, leftIndent=11, bulletOffsetY=-1.2, spaceBefore=2, spaceAfter=2,
+        bulletColor=MUTED, leftIndent=11, bulletOffsetY=-1.2, spaceBefore=before, spaceAfter=after,
     )
 
 
@@ -100,10 +100,12 @@ def job(org, roles):
     for i, (title, period, items) in enumerate(roles):
         block = [role_line(title, period)]
         if items:
-            block.append(bullets(items))
+            block.append(bullets(items[:1], after=0 if len(items) > 1 else 2))  # heading stays with its first bullet; the rest may break to the next page
         if i == 0:
             block.insert(0, Paragraph(org, S["org"]))  # keep the company name with its first role
         flow.append(KeepTogether(block))
+        if len(items) > 1:
+            flow.append(bullets(items[1:], before=0))
     return flow
 
 
@@ -136,9 +138,13 @@ story = [
     h("Professional experience"),
     *job("Entringo  ·  Tallinn, Estonia", [
         ("Chief Executive Officer", "Apr–Nov 2026", [
-            "Responsible for product, commercial and operations at a Hansab Group company that designs and "
-            "produces parking and truck-yard systems in Estonia, hardware and software, live in 12 countries.",
-            "Launched WebPayment and the EVO barrier gates; took Tallinn Airport’s passenger parking ticketless.",
+            "Led a Hansab Group company that designs and produces parking and truck-yard systems, hardware and "
+            "software, live in 12 countries. Owned the full P&amp;L across sales, delivery, service and finance, "
+            "with a team of around ten.",
+            "Introduced a weekly operating rhythm and clear leadership responsibilities. Rebuilt after-sales "
+            "service with new service contracts, automatic prioritisation and a review cycle.",
+            "Delivered three launches in one autumn: ticketless passenger parking at Tallinn Airport, app-free "
+            "WebPayment and the EVO barrier gate series.",
         ]),
     ]),
     *job("Dynatrace Inc  ·  Tallinn, Estonia", [
